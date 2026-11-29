@@ -13,7 +13,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 ## 📑 Quick Jump by Domain
 
 - [🧠 AI & Machine Learning](#ai-ml) (131 articles)
-- [☁️ Software Engineering](#engineering) (24 articles)
+- [☁️ Software Engineering](#engineering) (25 articles)
 - [⛓️ Blockchain & DLT](#blockchain) (17 articles)
 - [⚛️ Quantum Computing](#quantumcomputing) (5 articles)
 - [📄 Research Papers](#papers) (19 articles)
@@ -241,6 +241,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 ### 🏗️ Architecture
 - [HTTP QUERY Method RFC 10008 Nov 2026](Engineering/Architecture/HTTP-QUERY-Method-RFC-10008-Nov-2026.md)
 - [PHP Migration Static React Java And Go Oct 2026](Engineering/Architecture/PHP-Migration-Static-React-Java-And-Go-Oct-2026.md)
+- [SAML vs OpenID Connect Architecture Nov 2026](Engineering/Architecture/SAML-vs-OpenID-Connect-Architecture-Nov-2026.md)
 - [Scaling Cpp Services To 1 Million RPS 2026](Engineering/Architecture/Scaling-Cpp-Services-To-1-Million-RPS-2026.md)
 - [Scaling Java Services To 1 Million RPS 2026](Engineering/Architecture/Scaling-Java-Services-To-1-Million-RPS-2026.md)
 

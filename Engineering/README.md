@@ -17,6 +17,7 @@ Deep dives into high-throughput backend systems, modern runtime internals, distr
 ## 🏗️ Architecture
 - [HTTP QUERY Method RFC 10008 Nov 2026](Architecture/HTTP-QUERY-Method-RFC-10008-Nov-2026.md)
 - [PHP Migration Static React Java And Go Oct 2026](Architecture/PHP-Migration-Static-React-Java-And-Go-Oct-2026.md)
+- [SAML vs OpenID Connect Architecture Nov 2026](Architecture/SAML-vs-OpenID-Connect-Architecture-Nov-2026.md)
 - [Scaling Cpp Services To 1 Million RPS 2026](Architecture/Scaling-Cpp-Services-To-1-Million-RPS-2026.md)
 - [Scaling Java Services To 1 Million RPS 2026](Architecture/Scaling-Java-Services-To-1-Million-RPS-2026.md)
 

@@ -589,6 +589,7 @@ Researched in response to backend architectural challenges surrounding URI query
 ---
 
 **Related:**
+- [SAML 2.0 vs. OpenID Connect Architecture](SAML-vs-OpenID-Connect-Architecture-Nov-2026.md) — Enterprise authentication protocols, identity tokens, and secure API authorization models.
 - [Scaling-Java-Services-To-1-Million-RPS-2026](Scaling-Java-Services-To-1-Million-RPS-2026.md) — Architectural patterns for high-throughput Java and JVM request handling.
 - [Migrating PHP: Static React, Java or Go](PHP-Migration-Static-React-Java-And-Go-Oct-2026.md) — Backend framework selection, HTTP handling, and edge deployment trade-offs.
 - [Deno Joins Cloudflare](../Languages/Deno-Joins-Cloudflare-Adoption-And-Runtime-Lessons-Oct-2026.md) — Edge compute runtimes and modern CDN request processing architectures.

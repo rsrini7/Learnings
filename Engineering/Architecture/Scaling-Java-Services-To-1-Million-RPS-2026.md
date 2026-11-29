@@ -205,3 +205,4 @@ Reworked from collected repository notes using official Java, PostgreSQL, Redis 
 - [Java-Plugin-Architecture-And-Dynamic-Classloaders-2026](../JVM/Java-Plugin-Architecture-And-Dynamic-Classloaders-2026.md) — Explains extension contracts and execution boundaries within and outside a JVM.
 - [Java and Go Runtime Comparison](../Languages/comparisons/Java-25-vs-Go-1.25-Performance-Analysis-2026.md) — Provides wider language/runtime context without replacing workload-specific measurements.
 - [HTTP QUERY Method](HTTP-QUERY-Method-RFC-10008-Nov-2026.md) — Discusses request semantics, cache keys and retry behavior relevant to query APIs.
+- [SAML 2.0 vs. OpenID Connect Architecture](SAML-vs-OpenID-Connect-Architecture-Nov-2026.md) — Covers enterprise identity federation, token verification overhead, and auth gateway architectures.

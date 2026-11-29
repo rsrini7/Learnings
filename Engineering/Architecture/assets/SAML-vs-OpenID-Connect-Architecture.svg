@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <style>
+      .bg { fill: #0b0f19; }
+      .card-dark { fill: #111827; stroke: #1e293b; stroke-width: 1.5; rx: 8px; }
+      .card-inner { fill: #1e293b; stroke: #334155; stroke-width: 1; rx: 6px; }
+      .card-saml { fill: #151c2e; stroke: #3b82f6; stroke-width: 1.5; rx: 8px; }
+      .card-oidc { fill: #10221c; stroke: #10b981; stroke-width: 1.5; rx: 8px; }
+      .card-matrix { fill: #0f172a; stroke: #6366f1; stroke-width: 1.5; rx: 8px; }
+
+      .text-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .text-subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .text-badge-saml { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 10px; font-weight: 700; fill: #60a5fa; letter-spacing: 1px; }
+      .text-badge-oidc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 10px; font-weight: 700; fill: #34d399; letter-spacing: 1px; }
+
+      .card-header { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 14px; font-weight: 700; fill: #f1f5f9; }
+      .card-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11px; font-weight: 600; fill: #cbd5e1; }
+      .body-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .body-text-warn { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11px; fill: #fca5a5; }
+      .body-text-emerald { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11px; fill: #86efac; }
+      .body-text-cyan { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11px; fill: #38bdf8; }
+      .code-text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; fill: #e2e8f0; }
+
+      .arrow-blue { stroke: #3b82f6; stroke-width: 1.5; marker-end: url(#arrow-blue-head); }
+      .arrow-emerald { stroke: #10b981; stroke-width: 1.5; marker-end: url(#arrow-emerald-head); }
+    </style>
+
+    <marker id="arrow-blue-head" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#3b82f6" />
+    </marker>
+    <marker id="arrow-emerald-head" markerWidth="7" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0, 7 2.5, 0 5" fill="#10b981" />
+    </marker>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="1200" height="840" class="bg" />
+
+  <!-- TOP HEADER BLOCK -->
+  <g transform="translate(40, 20)">
+    <rect x="0" y="0" width="1120" height="74" class="card-dark" />
+    <rect x="18" y="10" width="370" height="18" rx="4" fill="#1e3a8a" fill-opacity="0.3" stroke="#3b82f6" stroke-width="1" />
+    <text x="26" y="22" class="text-badge-saml">ENTERPRISE FEDERATION · SAML 2.0 VS. OPENID CONNECT</text>
+    <text x="18" y="44" class="text-title">Architectural Primitives, Cryptography &amp; Trust Models</text>
+    <text x="18" y="62" class="text-subtitle">Comparing XML Assertions with JSON/JWT Authorization Code Flow + PKCE</text>
+  </g>
+
+  <!-- PANEL 1: SAML 2.0 (LEFT COLUMN) -->
+  <g transform="translate(40, 105)">
+    <!-- Container Card -->
+    <rect x="0" y="0" width="550" height="510" class="card-saml" />
+    <rect x="18" y="14" width="220" height="20" rx="4" fill="#1e3a8a" fill-opacity="0.4" stroke="#3b82f6" stroke-width="1" />
+    <text x="26" y="28" class="text-badge-saml">OASIS STANDARD · RATIFIED 2005</text>
+    <text x="18" y="56" class="card-header" fill="#93c5fd">SAML 2.0 Web Browser SSO Profile</text>
+    <text x="18" y="74" class="body-text">Front-channel HTTP POST / Redirect binding via browser agent</text>
+
+    <!-- Actor Sub-Cards -->
+    <rect x="18" y="90" width="155" height="60" class="card-inner" />
+    <text x="28" y="110" class="card-sub" fill="#93c5fd">User Agent (Browser)</text>
+    <text x="28" y="126" class="body-text">Submits HTML forms</text>
+    <text x="28" y="140" class="body-text">Holds session cookies</text>
+
+    <rect x="195" y="90" width="155" height="60" class="card-inner" />
+    <text x="205" y="110" class="card-sub" fill="#93c5fd">Service Provider (SP)</text>
+    <text x="205" y="126" class="body-text">SaaS / Enterprise App</text>
+    <text x="205" y="140" class="body-text">ACS Endpoint receiver</text>
+
+    <rect x="372" y="90" width="160" height="60" class="card-inner" />
+    <text x="382" y="110" class="card-sub" fill="#93c5fd">Identity Provider (IdP)</text>
+    <text x="382" y="126" class="body-text">ADFS / Okta / Ping</text>
+    <text x="382" y="140" class="body-text">Signs XML Assertions</text>
+
+    <!-- Flow Steps Box -->
+    <rect x="18" y="165" width="514" height="175" class="card-inner" />
+    <text x="30" y="186" class="card-sub" fill="#60a5fa">Protocol Flow (SP-Initiated Web SSO)</text>
+    <text x="30" y="206" class="body-text">1. User requests protected web resource on SP</text>
+    <text x="30" y="224" class="body-text">2. SP generates &lt;samlp:AuthnRequest&gt; &amp; 302 redirects browser to IdP</text>
+    <text x="30" y="242" class="body-text">3. User authenticates directly with IdP (Kerberos / MFA / Password)</text>
+    <text x="30" y="260" class="body-text">4. IdP creates signed &lt;samlp:Response&gt; containing &lt;saml:Assertion&gt;</text>
+    <text x="30" y="278" class="body-text">5. IdP returns auto-submitting HTML form; browser POSTs to SP ACS</text>
+    <text x="30" y="296" class="body-text">6. SP verifies XML-DSig with IdP X.509 cert; sets app session cookie</text>
+    <text x="30" y="322" class="code-text" fill="#93c5fd">&lt;Assertion ID="_abc"&gt; &lt;Subject&gt;&lt;NameID&gt;user@co.org&lt;/NameID&gt;...&lt;/Assertion&gt;</text>
+
+    <!-- Architecture & Threat Characteristics -->
+    <rect x="18" y="352" width="514" height="142" class="card-inner" />
+    <text x="30" y="372" class="card-sub" fill="#f87171">Architectural Constraints &amp; Failure Modes</text>
+    <text x="30" y="392" class="body-text">• Payload: Heavy XML (3KB–8KB base64 encoded payload)</text>
+    <text x="30" y="410" class="body-text">• Key Management: Static X.509 certificates; prone to outage on expiry</text>
+    <text x="30" y="428" class="body-text">• API / Mobile: Unsuited for native mobile apps or headless REST APIs</text>
+    <text x="30" y="446" class="body-text-warn">• XML Signature Wrapping (XSW 1–8) and XML Comment Injection</text>
+    <text x="30" y="464" class="body-text-warn">• Complex XML Canonicalization (C14N) parsing attack surface</text>
+    <text x="30" y="482" class="body-text">• Federation: Static XML metadata exchange (metadata.xml)</text>
+  </g>
+
+  <!-- PANEL 2: OPENID CONNECT (RIGHT COLUMN) -->
+  <g transform="translate(610, 105)">
+    <!-- Container Card -->
+    <rect x="0" y="0" width="550" height="510" class="card-oidc" />
+    <rect x="18" y="14" width="220" height="20" rx="4" fill="#064e3b" fill-opacity="0.4" stroke="#10b981" stroke-width="1" />
+    <text x="26" y="28" class="text-badge-oidc">OPENID FOUNDATION · OAUTH 2.1 BCP</text>
+    <text x="18" y="56" class="card-header" fill="#6ee7b7">OpenID Connect Core 1.0 (PKCE Flow)</text>
+    <text x="18" y="74" class="body-text">RESTful JSON/JWT identity layer on OAuth 2.0 with back-channel exchange</text>
+
+    <!-- Actor Sub-Cards -->
+    <rect x="18" y="90" width="155" height="60" class="card-inner" />
+    <text x="28" y="110" class="card-sub" fill="#6ee7b7">Client (SPA / Native)</text>
+    <text x="28" y="126" class="body-text">Relying Party (RP)</text>
+    <text x="28" y="140" class="body-text">Generates PKCE verifier</text>
+
+    <rect x="195" y="90" width="155" height="60" class="card-inner" />
+    <text x="205" y="110" class="card-sub" fill="#6ee7b7">OpenID Provider (OP)</text>
+    <text x="205" y="126" class="body-text">Auth0 / Keycloak / IdP</text>
+    <text x="205" y="140" class="body-text">Issues JWT ID Tokens</text>
+
+    <rect x="372" y="90" width="160" height="60" class="card-inner" />
+    <text x="382" y="110" class="card-sub" fill="#6ee7b7">Resource Server (API)</text>
+    <text x="382" y="126" class="body-text">Microservices / Mesh</text>
+    <text x="382" y="140" class="body-text">Validates Bearer tokens</text>
+
+    <!-- Flow Steps Box -->
+    <rect x="18" y="165" width="514" height="175" class="card-inner" />
+    <text x="30" y="186" class="card-sub" fill="#34d399">Protocol Flow (Authorization Code + PKCE)</text>
+    <text x="30" y="206" class="body-text">1. Client generates code_verifier and code_challenge (SHA-256)</text>
+    <text x="30" y="224" class="body-text">2. Client calls /authorize with challenge, scope=openid, and state</text>
+    <text x="30" y="242" class="body-text">3. OP authenticates user; returns short-lived authorization code</text>
+    <text x="30" y="260" class="body-text">4. Client POSTs code + original code_verifier directly to /token (TLS)</text>
+    <text x="30" y="278" class="body-text">5. OP verifies PKCE hash; returns id_token (JWT) and access_token</text>
+    <text x="30" y="296" class="body-text">6. Client verifies JWT (iss, aud, exp, at_hash) via cached JWKS keys</text>
+    <text x="30" y="322" class="code-text" fill="#6ee7b7">ID Token: {"iss":"https://auth.org","sub":"usr_92","aud":"client_id"}</text>
+
+    <!-- Architecture & Threat Characteristics -->
+    <rect x="18" y="352" width="514" height="142" class="card-inner" />
+    <text x="30" y="372" class="card-sub" fill="#34d399">Architectural Strengths &amp; Threat Surface</text>
+    <text x="30" y="392" class="body-text">• Payload: Compact JSON Web Tokens (&lt;1KB compact JWS representation)</text>
+    <text x="30" y="410" class="body-text">• Key Management: Dynamic JWKS key rotation (kid) with HTTP caching</text>
+    <text x="30" y="428" class="body-text">• API / Mobile: Native first-class support for SPAs, iOS, Android &amp; APIs</text>
+    <text x="30" y="446" class="body-text-emerald">• PKCE (RFC 7636) prevents authorization code interception</text>
+    <text x="30" y="464" class="body-text-warn">• Threat: Alg: none stripping, key confusion, loose redirect URIs</text>
+    <text x="30" y="482" class="body-text">• Discovery: Standard /.well-known/openid-configuration (RFC 8414)</text>
+  </g>
+
+  <!-- BOTTOM COMPARISON MATRIX -->
+  <g transform="translate(40, 630)">
+    <rect x="0" y="0" width="1120" height="185" class="card-matrix" />
+    <text x="24" y="26" class="card-header" fill="#c7d2fe">Architectural Trade-Off &amp; Selection Matrix</text>
+
+    <!-- Column Headers -->
+    <rect x="24" y="38" width="1072" height="26" rx="4" fill="#1e1b4b" fill-opacity="0.6" stroke="#4338ca" stroke-width="1" />
+    <text x="36" y="55" class="card-sub" fill="#a5b4fc">DIMENSION</text>
+    <text x="250" y="55" class="card-sub" fill="#93c5fd">SAML 2.0 (ENTERPRISE LEGACY)</text>
+    <text x="650" y="55" class="card-sub" fill="#6ee7b7">OPENID CONNECT 1.0 (MODERN STANDARD)</text>
+
+    <!-- Row 1 -->
+    <text x="36" y="80" class="body-text" font-weight="600">Payload Format</text>
+    <text x="250" y="80" class="body-text">XML Documents (3KB–8KB base64 encoded)</text>
+    <text x="650" y="80" class="body-text">JSON Web Tokens (JWT / JWS / JWE &lt;1KB)</text>
+
+    <!-- Row 2 -->
+    <text x="36" y="104" class="body-text" font-weight="600">Transport &amp; Binding</text>
+    <text x="250" y="104" class="body-text">Browser redirects &amp; hidden HTML auto-submit forms</text>
+    <text x="650" y="104" class="body-text">Direct RESTful back-channel HTTP POST / TLS</text>
+
+    <!-- Row 3 -->
+    <text x="36" y="128" class="body-text" font-weight="600">Key Management</text>
+    <text x="250" y="128" class="body-text">Static X.509 certs in metadata.xml (downtime risk)</text>
+    <text x="650" y="128" class="body-text">Dynamic JWKS endpoint with automated kid rotation</text>
+
+    <!-- Row 4 -->
+    <text x="36" y="152" class="body-text" font-weight="600">Target Environments</text>
+    <text x="250" y="152" class="body-text">Internal enterprise portals, legacy vendor SaaS, ADFS</text>
+    <text x="650" y="152" class="body-text">Single-page apps, mobile clients, REST/gRPC APIs, BFF</text>
+
+    <!-- Row 5 -->
+    <text x="36" y="174" class="body-text" font-weight="600">Authorization Link</text>
+    <text x="250" y="174" class="body-text">Authentication only (Requires XACML or RFC 7522 bridge)</text>
+    <text x="650" y="174" class="body-text">Built directly on OAuth 2.0 (Issues ID + Access tokens)</text>
+  </g>
+</svg>
