@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 720" width="100%" height="auto" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24" />
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="720" fill="#0b0f19" rx="12" />
+
+  <!-- Header -->
+  <text x="560" y="42" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="700">The Nov 2026 RSA-2048 Rumor vs. Anthropic's Lattice Research</text>
+  <text x="560" y="66" text-anchor="middle" fill="#94a3b8" font-size="13">Separating viral "Factoring in P" speculation from Lean 4-verified asymptotic quantum bounds</text>
+
+  <!-- Left Panel: The Viral Rumor -->
+  <rect x="30" y="92" width="510" height="285" rx="10" fill="#111827" stroke="#f43f5e" stroke-width="1.5" />
+  <rect x="30" y="92" width="510" height="36" rx="10" fill="#3b0d1b" />
+  <text x="50" y="115" fill="#fda4af" font-size="14" font-weight="700">THE RUMOR: "RSA-2048 Cracked via Factoring in P"</text>
+
+  <!-- Rumor Step 1 -->
+  <rect x="50" y="146" width="470" height="54" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="66" y="167" fill="#fbbf24" font-size="12" font-weight="700">1. Origin (Nov 24, 2026): Blog Comment</text>
+  <text x="66" y="186" fill="#cbd5e1" font-size="11.5">Scott Aaronson notes unverified rumors of "Factoring in P"</text>
+
+  <line x1="285" y1="200" x2="285" y2="218" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arrow-amber)" />
+
+  <!-- Rumor Step 2 -->
+  <rect x="50" y="220" width="470" height="54" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="66" y="241" fill="#fbbf24" font-size="12" font-weight="700">2. Social Media Telephone Game</text>
+  <text x="66" y="260" fill="#cbd5e1" font-size="11.5">Caveats stripped; viral posts claim AI broke RSA-2048</text>
+
+  <line x1="285" y1="274" x2="285" y2="292" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arrow-amber)" />
+
+  <!-- Rumor Reality -->
+  <rect x="50" y="294" width="470" height="66" rx="6" fill="#1c1917" stroke="#f43f5e" stroke-width="1" />
+  <text x="66" y="315" fill="#fda4af" font-size="12" font-weight="700">VERDICT: FALSE (Debunked by CIRG &amp; Cryptographers)</text>
+  <text x="66" y="334" fill="#e2e8f0" font-size="11.5">No classical or quantum break of RSA-2048 exists.</text>
+  <text x="66" y="350" fill="#94a3b8" font-size="11">Anthropic's papers do not target integer factoring or RSA.</text>
+
+  <!-- Right Panel: The Actual Release -->
+  <rect x="580" y="92" width="510" height="285" rx="10" fill="#111827" stroke="#38bdf8" stroke-width="1.5" />
+  <rect x="580" y="92" width="510" height="36" rx="10" fill="#0c2d48" />
+  <text x="600" y="115" fill="#7dd3fc" font-size="14" font-weight="700">THE REALITY: Anthropic Lattice Papers (Nov 30, 2026)</text>
+
+  <!-- Reality Step 1 -->
+  <rect x="600" y="146" width="470" height="54" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="616" y="167" fill="#38bdf8" font-size="12" font-weight="700">1. AI-Discovered, Lean 4-Verified (anthropics/formal-math)</text>
+  <text x="616" y="186" fill="#cbd5e1" font-size="11.5">4 papers; 132 main theorems checked via Comparator &amp; nanoda</text>
+
+  <line x1="835" y1="200" x2="835" y2="218" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#arrow-cyan)" />
+
+  <!-- Reality Step 2 -->
+  <rect x="600" y="220" width="470" height="66" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="616" y="241" fill="#38bdf8" font-size="12" font-weight="700">2. Paper 1: Quantum Quasi-Polynomial Algorithm</text>
+  <text x="616" y="260" fill="#cbd5e1" font-size="11.5">Targets Ring-LWE &amp; Module-LWE over Z[X]/(X^n + 1)</text>
+  <text x="616" y="276" fill="#94a3b8" font-size="11">Runtime: 2^(c * k^8 * (log2 n)^2) for fixed rank k, large n</text>
+
+  <line x1="835" y1="286" x2="835" y2="304" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#arrow-cyan)" />
+
+  <!-- Reality Step 3 -->
+  <rect x="600" y="306" width="470" height="54" rx="6" fill="#1e293b" stroke="#334155" />
+  <text x="616" y="327" fill="#4ade80" font-size="12" font-weight="700">3. Papers 2-4: Unstructured Lattice Foundations</text>
+  <text x="616" y="346" fill="#cbd5e1" font-size="11.5">Strengthen reductions (SVP to SIS/LWE) &amp; GapSVP PKE</text>
+
+  <!-- Bottom Panel: Practical Security Impact -->
+  <rect x="30" y="400" width="1060" height="295" rx="10" fill="#111827" stroke="#4ade80" stroke-width="1.5" />
+  <rect x="30" y="400" width="1060" height="36" rx="10" fill="#064e3b" />
+  <text x="50" y="423" fill="#6ee7b7" font-size="14" font-weight="700">PRACTICAL IMPACT &amp; CIRG STATEMENT 1 ASSESSMENT</text>
+
+  <!-- Sub-card A: Structured Lattices -->
+  <rect x="50" y="454" width="320" height="220" rx="8" fill="#1e293b" stroke="#334155" />
+  <text x="68" y="480" fill="#fbbf24" font-size="13" font-weight="700">Structured Lattices (ML-KEM / ML-DSA)</text>
+  <text x="68" y="506" fill="#e2e8f0" font-size="11.5">NIST standards fix ring degree n = 256</text>
+  <text x="68" y="524" fill="#e2e8f0" font-size="11.5">and scale security via module rank k.</text>
+  <text x="68" y="550" fill="#cbd5e1" font-size="11.5">New attack scales asymptotically in n,</text>
+  <text x="68" y="568" fill="#cbd5e1" font-size="11.5">not k, with "galactic" constant factors.</text>
+  <text x="68" y="596" fill="#4ade80" font-size="11.5" font-weight="700">Cost: &gt; 2^1000 quantum ops (ML-KEM-512)</text>
+  <text x="68" y="618" fill="#94a3b8" font-size="11">Status: Safe today; watch future</text>
+  <text x="68" y="634" fill="#94a3b8" font-size="11">optimizations of the algebraic attack.</text>
+
+  <!-- Sub-card B: Unstructured Lattices -->
+  <rect x="390" y="454" width="320" height="220" rx="8" fill="#1e293b" stroke="#334155" />
+  <text x="408" y="480" fill="#4ade80" font-size="13" font-weight="700">Unstructured Lattices &amp; RSA</text>
+  <text x="408" y="506" fill="#e2e8f0" font-size="11.5">No classical or quantum speedup found</text>
+  <text x="408" y="524" fill="#e2e8f0" font-size="11.5">for unstructured lattice problems.</text>
+  <text x="408" y="550" fill="#cbd5e1" font-size="11.5">Papers 2-4 tighten worst-case to</text>
+  <text x="408" y="568" fill="#cbd5e1" font-size="11.5">average-case reductions (SVP / LWE).</text>
+  <text x="408" y="596" fill="#4ade80" font-size="11.5" font-weight="700">RSA-2048: Completely unaffected</text>
+  <text x="408" y="618" fill="#94a3b8" font-size="11">Still vulnerable only to future large</text>
+  <text x="408" y="634" fill="#94a3b8" font-size="11">fault-tolerant quantum (Shor's algo).</text>
+
+  <!-- Sub-card C: Engineering Action -->
+  <rect x="730" y="454" width="340" height="220" rx="8" fill="#1e293b" stroke="#334155" />
+  <text x="748" y="480" fill="#38bdf8" font-size="13" font-weight="700">Engineering Blueprint</text>
+  <text x="748" y="506" fill="#e2e8f0" font-size="11.5">1. Continue PQC migration; do not pause</text>
+  <text x="748" y="524" fill="#94a3b8" font-size="11">   (delaying extends Shor/HNDL exposure).</text>
+  <text x="748" y="550" fill="#e2e8f0" font-size="11.5">2. Deploy hybrid schemes (X25519+ML-KEM)</text>
+  <text x="748" y="568" fill="#94a3b8" font-size="11">   and choose highest supported levels.</text>
+  <text x="748" y="594" fill="#e2e8f0" font-size="11.5">3. Enforce crypto-agility to swap</text>
+  <text x="748" y="612" fill="#94a3b8" font-size="11">   primitives if algebraic attacks improve.</text>
+  <text x="748" y="638" fill="#38bdf8" font-size="11" font-weight="700">4. Diversify beyond single math families.</text>
+</svg>

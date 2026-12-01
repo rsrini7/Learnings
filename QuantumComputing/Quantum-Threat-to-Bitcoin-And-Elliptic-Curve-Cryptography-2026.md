@@ -374,3 +374,4 @@ Phase 4: Consensus Enforcement & Sunset (2033+)
 - [blockchain-Hedera-Hashgraph](../Blockchain/development/blockchain-Hedera-Hashgraph.md) — Explores aBFT asynchronous consensus and post-quantum cryptographic resilience.
 - [Crypto-Supercycle-and-Ethereum](../Blockchain/ethereum/Crypto-Supercycle-and-Ethereum.md) — Analyzes Ethereum's post-quantum roadmap and account abstraction migration.
 - [Blockchain-by-2035](../Blockchain/reference/Blockchain-by-2035.md) — Evaluates the long-term geopolitical and cryptographic sustainability of distributed ledgers.
+- [Anthropic-Lattice-Cryptography-And-RSA-Rumor-Dec-2026](../News/Security/Anthropic-Lattice-Cryptography-And-RSA-Rumor-Dec-2026.md) — Debunks the late-2026 RSA-2048 rumor and examines Anthropic's Lean 4–verified quantum bounds on structured lattices.
