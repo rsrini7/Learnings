@@ -50,6 +50,7 @@ Exhaustive root-cause security advisories, major cloud outage postmortems, and t
 - [Polymarket DebugBear Supply Chain Attack Oct 2026](Security/Polymarket-DebugBear-Supply-Chain-Attack-Oct-2026.md)
 - [React Server Components RCE GHSA xqc2 xf4c x3h3 Oct 2026](Security/React-Server-Components-RCE-GHSA-xqc2-xf4c-x3h3-Oct-2026.md)
 - [React2Shell CVE 2025 55182 Flight Protocol RCE 2026](Security/React2Shell-CVE-2025-55182-Flight-Protocol-RCE-2026.md)
+- [TLS Post Quantum ClientHello Fragmentation And DPI Dec 2026](Security/TLS-Post-Quantum-ClientHello-Fragmentation-And-DPI-Dec-2026.md)
 - [Ubuntu Server CVE 2026 98432 Kernel UAF And Patch Lag Nov 2026](Security/Ubuntu-Server-CVE-2026-98432-Kernel-UAF-And-Patch-Lag-Nov-2026.md)
 - [WhatsApp Contact Enumeration And Data Leak 2026](Security/WhatsApp-Contact-Enumeration-And-Data-Leak-2026.md)
 - [Wireless Device Security WhisperPair CVE 2025 36911 2026](Security/Wireless-Device-Security-WhisperPair-CVE-2025-36911-2026.md)
