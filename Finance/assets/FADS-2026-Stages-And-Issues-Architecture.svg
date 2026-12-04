@@ -255,12 +255,12 @@
 
 
   <text x="426" y="509" fill="#E2E8F0" font-size="12" font-weight="600">
-    • Sets initial payment due date (e.g.,
+    • Sets initial due date (2 mos from month-end)
   </text>
 
 
   <text x="426" y="526" fill="#E2E8F0" font-size="12" font-weight="400">
-    28-Feb-2027) without extra interest.
+    + 2 mos @ 1%/mo.
   </text>
 
 
@@ -425,22 +425,22 @@
 
 
   <text x="1182" y="427" fill="#E2E8F0" font-size="12" font-weight="600">
-    • Part-C: Auto-fetches synced ITNS 289 challan
-  </text>
-
-
-  <text x="1182" y="444" fill="#E2E8F0" font-size="12" font-weight="400">
-    (BSR, Date, Sl. No.); Save.
-  </text>
-
-
-  <text x="1182" y="468" fill="#E2E8F0" font-size="12" font-weight="600">
     • Part-B: ₹0.00 if paid on time; else 1%/mo
   </text>
 
 
-  <text x="1182" y="485" fill="#E2E8F0" font-size="12" font-weight="400">
+  <text x="1182" y="444" fill="#E2E8F0" font-size="12" font-weight="400">
     Sec. 135 interest.
+  </text>
+
+
+  <text x="1182" y="468" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Part-C: Auto-fetches synced ITNS 289 challan
+  </text>
+
+
+  <text x="1182" y="485" fill="#E2E8F0" font-size="12" font-weight="400">
+    (BSR, Date, Sl. No.).
   </text>
 
 
@@ -558,7 +558,7 @@
     Form 4 Immunity Certificate
   </text>
   <text x="1568" y="641" fill="#94A3B8" font-size="10.8" font-weight="500">
-    Timeline: Within 1 Month from Month-End
+    Timeline: Within 1 Mo (Often Same-Day via CPC)
   </text>
 
 
@@ -700,12 +700,12 @@
 
 
   <text x="774" y="894" fill="#E2E8F0" font-size="12" font-weight="500">
-    Part-C auto-queries OLTAS/TIN 2.0 on form initialization; open
+    Manual: wait 30 mins &amp; contact support; open draft may not
   </text>
 
 
   <text x="684" y="910" fill="#E2E8F0" font-size="12" font-weight="500">
-    drafts do NOT live-refresh.
+    refresh.
   </text>
 
 
@@ -716,22 +716,17 @@
 
 
   <text x="692" y="966" fill="#DCFCE7" font-size="11.8" font-weight="600">
-    1. NEVER pay a duplicate challan (ITNS 289 payments are non-refundable).
+    1. NEVER pay a duplicate challan (ITNS 289 cannot be refunded/corrected).
   </text>
 
 
   <text x="692" y="986" fill="#DCFCE7" font-size="11.8" font-weight="600">
-    2. Wait ~30 mins &amp; confirm &#x27;Paid&#x27; status under e-Pay Tax → Payment History.
+    2. Wait 30+ mins &amp; confirm &#x27;Paid&#x27; under e-Pay Tax → Payment History.
   </text>
 
 
   <text x="692" y="1006" fill="#DCFCE7" font-size="11.8" font-weight="600">
-    3. Discard the stale Form 3 draft and click &#x27;File Now&#x27; fresh to force a CPC
-  </text>
-
-
-  <text x="692" y="1022" fill="#DCFCE7" font-size="11.8" font-weight="400">
-       fetch.
+    3. Contact portal support (primary), or open a fresh Form 3 session.
   </text>
 
 
@@ -779,12 +774,12 @@
 
 
   <text x="1404" y="894" fill="#E2E8F0" font-size="12" font-weight="500">
-    Row 2(iv) pulls paid tax strictly from Part-C; before Part-C
+    Either late-payment Sec. 135 interest is due, or Part-C needs
   </text>
 
 
   <text x="1314" y="910" fill="#E2E8F0" font-size="12" font-weight="500">
-    syncs, Row 2(iv) evaluates to ₹0.00.
+    saving.
   </text>
 
 
@@ -858,12 +853,12 @@
 
 
   <text x="144" y="1248" fill="#E2E8F0" font-size="12" font-weight="500">
-    Pasting or SMS autofill into the 6 split Angular boxes skips
+    Pasting or autofill into split OTP boxes may skip client-side
   </text>
 
 
   <text x="54" y="1264" fill="#E2E8F0" font-size="12" font-weight="500">
-    keyup/change state listeners.
+    input listeners.
   </text>
 
 
@@ -937,12 +932,12 @@
 
 
   <text x="774" y="1248" fill="#E2E8F0" font-size="12" font-weight="500">
-    Having an older eportal.incometax.gov.in tab open in the same
+    Bank SSO with an older portal tab open may trigger Access Denied /
   </text>
 
 
   <text x="684" y="1264" fill="#E2E8F0" font-size="12" font-weight="500">
-    browser invalidates SSO cookies.
+    timeout.
   </text>
 
 

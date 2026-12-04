@@ -5,9 +5,9 @@ Daily learning · Dec 4, 2026
 
 > **Core Idea:** The Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 (FADS 2026) provides a four-form statutory pathway (`Form 1 → Form 2 → ITNS 289 → Form 3 → Form 4`) to regularize eligible undisclosed foreign assets or foreign-sourced income and obtain immunity from penalty and prosecution under the Black Money Act, 2015. Completing it on the Income Tax e-Filing portal requires navigating statutory eligibility thresholds (Section 133), Section 135 payment deadlines and late-payment interest, corporate vs. non-corporate challan heads (`0020/115` vs. `0021/116`), asynchronous OLTAS / TIN 2.0 settlement, and single-submission Form 3 rules.
 
-**Statutory Basis:** [Chapter IV of the Finance Act, 2026 (Sections 130–144)](https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=73) & FADS Rules, 2026  
-**Payment Instrument:** Challan ITNS 289 — Major/Minor Head `0021` / `116` (Non-Corporate PANs) or `0020` / `115` (Corporate PANs)  
-**Portal:** Income Tax e-Filing Portal (`eportal.incometax.gov.in`)
+* **Statutory Basis:** [Chapter IV of the Finance Act, 2026 (Sections 130–144)](https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=73) & FADS Rules, 2026
+* **Payment Instrument:** Challan ITNS 289 — Major/Minor Head `0021` / `116` (Non-Corporate PANs) or `0020` / `115` (Corporate PANs)
+* **Portal:** Income Tax e-Filing Portal (`eportal.incometax.gov.in`)
 
 ---
 
@@ -94,8 +94,8 @@ Under [Section 133 of the Finance Act, 2026](https://egazette.gov.in/WriteReadDa
   1. **Part-A (*Basic Information*):** Verify pre-filled PAN, name, and address details, then click **Save**.
   2. **Part-B (*Timeline of Payment*) & Part-C (*Intimation of Payment*):**
      * The official **Form 3 User Manual** presents **Part-B** followed by **Part-C** (confirming the settled ITNS 289 challan row with `BSR Code`, `Date of Deposit`, `Sl. No. of Challan`, and `Amount Paid`).
-     * **Timely Payment (on or before Initial Due Date):** When full payment is made by the initial due date, Row `2(iv)` (*Amount paid on or before initial due date*) reflects the settled ITNS 289 challan(s), reducing Row `2(v)` (*Initial Outstanding Amount*) and Row `3` (*Interest u/s 135*) to **`₹0.00`**.
-     * **Late Payment (within the 2-month extended window):** Per the **Form 3 User Manual**, Row `2(v)` displays a **nonzero** initial outstanding amount and Row `3` computes **1% per month or part-month** interest on that unpaid balance. Your ITNS 289 challan(s) in Part-C must cover **both the unpaid demand and that Row 3 interest** before submitting Form 3.
+     * **Timely Payment (on or before Initial Due Date):** When full payment is made by the initial due date, Row `2(iv)` (*Amount paid on or before initial due date*) reflects the settled ITNS 289 challan(s), reducing Row `2(v)` (labeled **`Outstanding Amount`** on the live portal) and Row `3` (labeled **`Outstanding Amount / Additional Interest`** on the live portal) to **`₹0.00`**.
+     * **Late Payment (within the 2-month extended window):** Per the **Form 3 User Manual**, Row `2(v)` (**`Outstanding Amount`**) displays a **nonzero** initial outstanding amount and Row `3` (**`Outstanding Amount / Additional Interest`**) computes **1% per month or part-month** interest under Section 135 on that unpaid balance. Your ITNS 289 challan(s) in Part-C must cover **both the unpaid demand and that Row 3 interest** before submitting Form 3.
      * *(Practitioner UI note: If Row `2(iv)` still shows `₹0.00` in an active browser session after your challan has synced, see Issue #3 below for saving Part-C before re-opening Part-B.)*
   3. **Declaration:** Verify the linked Form 2 Order DIN (`CPC/2026/FADS/XXXXXXX`), Place, and Date, then click **Save → Preview → Proceed to E-Verify**.
 * **Recommended Verification Method:** Select **Through Bank Account (EVC)** using a pre-validated, EVC-enabled bank account.
@@ -107,6 +107,7 @@ Under [Section 133 of the Finance Act, 2026](https://egazette.gov.in/WriteReadDa
 
 * **Channel:** Issued by the Prescribed Authority / CPC on the e-Filing portal and sent to the registered email address.
 * **Statutory Timeline:** Within **1 month from the end of the month** in which Form 3 is furnished.
+* **Practical Issuance Note:** For clean, fully reconciled CPC cases with zero balance due, **automated Form 4 issuance can occur within minutes of Form 3 e-Verification** (same-day issuance).
 * **Key Actions:**
   1. CPC reconciles the Form 3 intimation against settled OLTAS / TIN 2.0 challan credits and confirms zero balance outstanding against Form 2.
   2. Issues **Form No. 4 (Certificate of Declaration)**, conferring statutory immunity from penalty and prosecution under the Black Money Act, 2015 in respect of the declared asset/income.
@@ -166,11 +167,11 @@ Under [Section 133 of the Finance Act, 2026](https://egazette.gov.in/WriteReadDa
 
 ### Issue #5 — Bank NetBanking Redirect Throws `Session has Expired` or `Access Denied!`
 
-* **Symptom:** Jumping from Bank NetBanking SSO into the Income Tax portal lands on `Access Denied!` or terminates the session within minutes.
-* **Unverified Troubleshooting Possibility:** Having an older `eportal.incometax.gov.in` tab open in the same browser profile may coincide with premature session invalidation during bank-initiated SSO redirects.
+* **Symptom:** Clicking **`Login to Income Tax e-Filing`** from Bank NetBanking first lands on an **`Access Denied!`** page (even while the top portal menu bar appears authenticated) and subsequently hits **`Session has Expired`**, discarding any unsubmitted draft.
+* **Unverified Troubleshooting Possibility:** Having an older `eportal.incometax.gov.in` tab open in the same browser profile can coincide with an immediate **`Access Denied!`** landing on the bank SSO route followed by premature session invalidation.
 * **Resolution:**
   1. Close **all** open `eportal.incometax.gov.in` tabs first.
-  2. Log in directly at `eportal.incometax.gov.in` using **PAN + Password** rather than bank-initiated SSO.
+  2. Log in directly at `eportal.incometax.gov.in` using **PAN + Password** rather than bank-initiated SSO to avoid both `Access Denied!` and premature session expiry.
   3. Trigger **Through Bank Account (EVC)** from inside the direct portal session to receive an EVC code on your registered mobile and email.
 
 ---
