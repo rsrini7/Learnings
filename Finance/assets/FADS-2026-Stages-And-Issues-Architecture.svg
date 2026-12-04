@@ -1,0 +1,1061 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1532" width="1920" height="1532" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, 'DejaVu Sans', sans-serif">
+  <defs>
+    <!-- Dark-Theme Native Background & Header Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+
+    <!-- Drop Shadows -->
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="110%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <filter id="headerShadow" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+
+    <!-- Arrowhead Markers -->
+    <marker id="arrowCyan" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1920" height="1532" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Section Divider Lines -->
+  <g stroke="#1E293B" stroke-width="1">
+    <line x1="32" y1="162" x2="1888" y2="162"/>
+    <line x1="32" y1="694" x2="1888" y2="694"/>
+    <line x1="32" y1="1440" x2="1888" y2="1440"/>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 1. TOP HEADER BANNER                                                  -->
+  <!-- ===================================================================== -->
+  <g filter="url(#headerShadow)">
+    <rect x="32" y="22" width="1856" height="124" rx="16" fill="url(#headerGrad)" stroke="#334155" stroke-width="1.2"/>
+  </g>
+  <rect x="32" y="22" width="10" height="124" rx="5" fill="#38BDF8"/>
+
+  <!-- Title & Subtitle -->
+  <text x="64" y="64" fill="#F8FAFC" font-size="27" font-weight="700" letter-spacing="-0.3">
+    Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 (FADS 2026)
+  </text>
+  <text x="64" y="95" fill="#CBD5E1" font-size="15.5" font-weight="400">
+    End-to-End Statutory Lifecycle (Form 1 → Form 4), e-Pay Tax Settlement &amp; Income Tax Portal Troubleshooting Architecture
+  </text>
+  <text x="64" y="124" fill="#7DD3FC" font-size="13" font-weight="600" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace">
+    STATUTORY BASIS: Finance Act, 2026 (Chapter IV) &amp; FADS Rules, 2026   |   CHALLAN: ITNS 289 (Major Head 0021 / Minor Head 116)
+  </text>
+
+  <!-- Right Metadata Pill Box -->
+  <rect x="1510" y="40" width="356" height="88" rx="12" fill="#0B0F19" fill-opacity="0.75" stroke="#334155" stroke-width="1.2"/>
+  <text x="1530" y="66" fill="#38BDF8" font-size="12" font-weight="700" letter-spacing="0.8">
+    WORKFLOW &amp; DIAGNOSTIC BLUEPRINT
+  </text>
+  <text x="1530" y="90" fill="#F1F5F9" font-size="13.5" font-weight="600">
+    5 Statutory Stages  •  6 Portal Failure Modes
+  </text>
+  <text x="1530" y="113" fill="#94A3B8" font-size="12.5">
+    Architecture by Srinivasan Ragothaman (@rsrini7)
+  </text>
+
+  <!-- ===================================================================== -->
+  <!-- 2. SECTION 1 HEADER: STATUTORY LIFECYCLE FLOW                         -->
+  <!-- ===================================================================== -->
+  <rect x="32" y="176" width="6" height="24" rx="3" fill="#38BDF8"/>
+  <text x="48" y="194" fill="#F8FAFC" font-size="18.5" font-weight="700" letter-spacing="0.3">
+    PART I — END-TO-END STATUTORY WORKFLOW (FORM 1 TO FORM 4)
+  </text>
+
+  <!-- Actor Legend Pills (Right-Aligned) -->
+  <rect x="1448" y="174" width="180" height="26" rx="13" fill="#172554" stroke="#3B82F6" stroke-width="1"/>
+  <text x="1538" y="191" text-anchor="middle" fill="#93C5FD" font-size="11.5" font-weight="700">
+    TAXPAYER ACTION
+  </text>
+  <rect x="1640" y="174" width="248" height="26" rx="13" fill="#291F0B" stroke="#F59E0B" stroke-width="1"/>
+  <text x="1764" y="191" text-anchor="middle" fill="#FCD34D" font-size="11.5" font-weight="700">
+    CPC / PRESCRIBED AUTHORITY
+  </text>
+
+
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="214" width="344" height="446" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  </g>
+  <!-- Top Header Band -->
+  <path d="M 46 214 H 362 Q 376 214 376 228 V 292 H 32 V 228 Q 32 214 46 214 Z" fill="#111C33"/>
+  <rect x="32" y="214" width="344" height="5" rx="2.5" fill="#38BDF8"/>
+
+  <!-- Stage Badge & Actor Pill -->
+  <text x="48" y="242" fill="#38BDF8" font-size="12" font-weight="800" letter-spacing="0.8">
+    STAGE 1 • FORM NO. 1
+  </text>
+  <rect x="238" y="226" width="124" height="22" rx="11" fill="#172554" stroke="#3B82F6" stroke-width="1"/>
+  <text x="300" y="241" text-anchor="middle" fill="#93C5FD" font-size="10.2" font-weight="700">
+    TAXPAYER
+  </text>
+
+  <!-- Stage Title -->
+  <text x="48" y="272" fill="#F8FAFC" font-size="17.5" font-weight="700">
+    Declaration of Foreign Asset
+  </text>
+  <line x1="32" y1="292" x2="376" y2="292" stroke="#334155" stroke-width="1"/>
+
+  <!-- Portal Navigation Box (generous height for 2-line monospace wrap) -->
+  <rect x="46" y="302" width="316" height="62" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="56" y="319" fill="#94A3B8" font-size="10" font-weight="700" letter-spacing="0.6">
+    PORTAL PATH / CHANNEL
+  </text>
+
+
+  <text x="56" y="336" fill="#E2E8F0" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace">
+    e-File → Income Tax Forms → Forms as per
+  </text>
+
+
+  <text x="56" y="351" fill="#E2E8F0" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace">
+    other Acts → Form 1 of FADS 2026
+  </text>
+
+
+  <text x="48" y="386" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Disclose undisclosed foreign asset / income
+  </text>
+
+
+  <text x="48" y="403" fill="#E2E8F0" font-size="12" font-weight="400">
+    (e.g., CY 2024 foreign dividend).
+  </text>
+
+
+  <text x="48" y="427" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Enter asset valuation, country,
+  </text>
+
+
+  <text x="48" y="444" fill="#E2E8F0" font-size="12" font-weight="400">
+    account/custodian &amp; INR conversion.
+  </text>
+
+
+  <text x="48" y="468" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Attach supporting statements (Foreign Asset
+  </text>
+
+
+  <text x="48" y="485" fill="#E2E8F0" font-size="12" font-weight="400">
+    / Income statement).
+  </text>
+
+
+  <text x="48" y="509" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Complete e-Verification (Aadhaar OTP / Bank
+  </text>
+
+
+  <text x="48" y="526" fill="#E2E8F0" font-size="12" font-weight="400">
+    EVC / NetBanking).
+  </text>
+
+
+  <line x1="46" y1="580" x2="362" y2="580" stroke="#334155" stroke-width="1"/>
+  <rect x="46" y="590" width="316" height="58" rx="8" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="56" y="607" fill="#38BDF8" font-size="10" font-weight="800" letter-spacing="0.6">
+    OUTPUT ARTIFACT
+  </text>
+  <text x="56" y="625" fill="#F8FAFC" font-size="12.5" font-weight="700">
+    Filed Form 1 PDF + ARN Receipt
+  </text>
+  <text x="56" y="641" fill="#94A3B8" font-size="10.8" font-weight="500">
+    Timeline: Within Scheme Window (Rule 4)
+  </text>
+
+
+  <line x1="380" y1="437" x2="406" y2="437" stroke="#38BDF8" stroke-width="3" marker-end="url(#arrowCyan)"/>
+
+
+  <g filter="url(#cardShadow)">
+    <rect x="410" y="214" width="344" height="446" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  </g>
+  <!-- Top Header Band -->
+  <path d="M 424 214 H 740 Q 754 214 754 228 V 292 H 410 V 228 Q 410 214 424 214 Z" fill="#1F1A12"/>
+  <rect x="410" y="214" width="344" height="5" rx="2.5" fill="#FBBF24"/>
+
+  <!-- Stage Badge & Actor Pill -->
+  <text x="426" y="242" fill="#FBBF24" font-size="12" font-weight="800" letter-spacing="0.8">
+    STAGE 2 • FORM NO. 2
+  </text>
+  <rect x="616" y="226" width="124" height="22" rx="11" fill="#291F0B" stroke="#F59E0B" stroke-width="1"/>
+  <text x="678" y="241" text-anchor="middle" fill="#FCD34D" font-size="10.2" font-weight="700">
+    CPC / AUTHORITY
+  </text>
+
+  <!-- Stage Title -->
+  <text x="426" y="272" fill="#F8FAFC" font-size="17.5" font-weight="700">
+    Order of Determination
+  </text>
+  <line x1="410" y1="292" x2="754" y2="292" stroke="#334155" stroke-width="1"/>
+
+  <!-- Portal Navigation Box (generous height for 2-line monospace wrap) -->
+  <rect x="424" y="302" width="316" height="62" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="434" y="319" fill="#94A3B8" font-size="10" font-weight="700" letter-spacing="0.6">
+    PORTAL PATH / CHANNEL
+  </text>
+
+
+  <text x="434" y="336" fill="#E2E8F0" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace">
+    Issued by Prescribed Authority / CPC
+  </text>
+
+
+  <text x="434" y="351" fill="#E2E8F0" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace">
+    (Email + Portal Worklist)
+  </text>
+
+
+  <text x="426" y="386" fill="#E2E8F0" font-size="12" font-weight="600">
+    • CPC / Authority validates Form 1 disclosures
+  </text>
+
+
+  <text x="426" y="403" fill="#E2E8F0" font-size="12" font-weight="400">
+    &amp; eligibility criteria.
+  </text>
+
+
+  <text x="426" y="427" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Computes exact Tax (Sec. 133 Sl. 1), Fee
+  </text>
+
+
+  <text x="426" y="444" fill="#E2E8F0" font-size="12" font-weight="400">
+    (Sl. 2) &amp; Interest (Sec. 135).
+  </text>
+
+
+  <text x="426" y="468" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Issues formal statutory demand order
+  </text>
+
+
+  <text x="426" y="485" fill="#E2E8F0" font-size="12" font-weight="400">
+      (CPC/2026/FADS/...).
+  </text>
+
+
+  <text x="426" y="509" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Sets initial payment due date (e.g.,
+  </text>
+
+
+  <text x="426" y="526" fill="#E2E8F0" font-size="12" font-weight="400">
+    28-Feb-2027) without extra interest.
+  </text>
+
+
+  <line x1="424" y1="580" x2="740" y2="580" stroke="#334155" stroke-width="1"/>
+  <rect x="424" y="590" width="316" height="58" rx="8" fill="#1F1A12" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="434" y="607" fill="#FBBF24" font-size="10" font-weight="800" letter-spacing="0.6">
+    OUTPUT ARTIFACT
+  </text>
+  <text x="434" y="625" fill="#F8FAFC" font-size="12.5" font-weight="700">
+    Form 2 Order + Demand Amount
+  </text>
+  <text x="434" y="641" fill="#94A3B8" font-size="10.8" font-weight="500">
+    Timeline: Automated / Authority Processing
+  </text>
+
+
+  <line x1="758" y1="437" x2="784" y2="437" stroke="#38BDF8" stroke-width="3" marker-end="url(#arrowCyan)"/>
+
+
+  <g filter="url(#cardShadow)">
+    <rect x="788" y="214" width="344" height="446" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  </g>
+  <!-- Top Header Band -->
+  <path d="M 802 214 H 1118 Q 1132 214 1132 228 V 292 H 788 V 228 Q 788 214 802 214 Z" fill="#0C211B"/>
+  <rect x="788" y="214" width="344" height="5" rx="2.5" fill="#34D399"/>
+
+  <!-- Stage Badge & Actor Pill -->
+  <text x="804" y="242" fill="#34D399" font-size="12" font-weight="800" letter-spacing="0.8">
+    STAGE 2A • ITNS 289
+  </text>
+  <rect x="994" y="226" width="124" height="22" rx="11" fill="#06281E" stroke="#10B981" stroke-width="1"/>
+  <text x="1056" y="241" text-anchor="middle" fill="#6EE7B7" font-size="10.2" font-weight="700">
+    TAXPAYER
+  </text>
+
+  <!-- Stage Title -->
+  <text x="804" y="272" fill="#F8FAFC" font-size="17.5" font-weight="700">
+    e-Pay Tax Settlement
+  </text>
+  <line x1="788" y1="292" x2="1132" y2="292" stroke="#334155" stroke-width="1"/>
+
+  <!-- Portal Navigation Box (generous height for 2-line monospace wrap) -->
+  <rect x="802" y="302" width="316" height="62" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="812" y="319" fill="#94A3B8" font-size="10" font-weight="700" letter-spacing="0.6">
+    PORTAL PATH / CHANNEL
+  </text>
+
+
+  <text x="812" y="336" fill="#E2E8F0" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace">
+    e-File → e-Pay Tax → + New Payment →
+  </text>
+
+
+  <text x="812" y="351" fill="#E2E8F0" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace">
+    FADS 2026 [Challan ITNS 289]
+  </text>
+
+
+  <text x="804" y="386" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Major Head: 0021 (Income Tax) | Minor Head:
+  </text>
+
+
+  <text x="804" y="403" fill="#E2E8F0" font-size="12" font-weight="400">
+    116 (FADS 2026).
+  </text>
+
+
+  <text x="804" y="427" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Enter exact Form 2 figures in (a) Tax, (b)
+  </text>
+
+
+  <text x="804" y="444" fill="#E2E8F0" font-size="12" font-weight="400">
+    Fee, (c) Interest.
+  </text>
+
+
+  <text x="804" y="468" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Pay via NetBanking, UPI, or Debit Card
+  </text>
+
+
+  <text x="804" y="485" fill="#E2E8F0" font-size="12" font-weight="400">
+    (Note: Non-refundable).
+  </text>
+
+
+  <text x="804" y="509" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Save Challan Receipt immediately for CIN,
+  </text>
+
+
+  <text x="804" y="526" fill="#E2E8F0" font-size="12" font-weight="400">
+    BSR Code &amp; Sl. No.
+  </text>
+
+
+  <line x1="802" y1="580" x2="1118" y2="580" stroke="#334155" stroke-width="1"/>
+  <rect x="802" y="590" width="316" height="58" rx="8" fill="#0C211B" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="812" y="607" fill="#34D399" font-size="10" font-weight="800" letter-spacing="0.6">
+    OUTPUT ARTIFACT
+  </text>
+  <text x="812" y="625" fill="#F8FAFC" font-size="12.5" font-weight="700">
+    Challan Receipt (CIN + BSR + Date)
+  </text>
+  <text x="812" y="641" fill="#94A3B8" font-size="10.8" font-weight="500">
+    Timeline: On or Before Form 2 Due Date
+  </text>
+
+
+  <line x1="1136" y1="437" x2="1162" y2="437" stroke="#34D399" stroke-width="3" marker-end="url(#arrowEmerald)"/>
+
+
+  <g filter="url(#cardShadow)">
+    <rect x="1166" y="214" width="344" height="446" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  </g>
+  <!-- Top Header Band -->
+  <path d="M 1180 214 H 1496 Q 1510 214 1510 228 V 292 H 1166 V 228 Q 1166 214 1180 214 Z" fill="#181736"/>
+  <rect x="1166" y="214" width="344" height="5" rx="2.5" fill="#818CF8"/>
+
+  <!-- Stage Badge & Actor Pill -->
+  <text x="1182" y="242" fill="#818CF8" font-size="12" font-weight="800" letter-spacing="0.8">
+    STAGE 3 • FORM NO. 3
+  </text>
+  <rect x="1372" y="226" width="124" height="22" rx="11" fill="#1E1B4B" stroke="#818CF8" stroke-width="1"/>
+  <text x="1434" y="241" text-anchor="middle" fill="#C7D2FE" font-size="10.2" font-weight="700">
+    TAXPAYER
+  </text>
+
+  <!-- Stage Title -->
+  <text x="1182" y="272" fill="#F8FAFC" font-size="17.5" font-weight="700">
+    Intimation of Payment
+  </text>
+  <line x1="1166" y1="292" x2="1510" y2="292" stroke="#334155" stroke-width="1"/>
+
+  <!-- Portal Navigation Box (generous height for 2-line monospace wrap) -->
+  <rect x="1180" y="302" width="316" height="62" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1190" y="319" fill="#94A3B8" font-size="10" font-weight="700" letter-spacing="0.6">
+    PORTAL PATH / CHANNEL
+  </text>
+
+
+  <text x="1190" y="336" fill="#E2E8F0" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace">
+    e-File → Income Tax Forms → Forms as per
+  </text>
+
+
+  <text x="1190" y="351" fill="#E2E8F0" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace">
+    other Acts → Form 3 of FADS 2026
+  </text>
+
+
+  <text x="1182" y="386" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Part-A: Verify PAN &amp; declarant profile;
+  </text>
+
+
+  <text x="1182" y="403" fill="#E2E8F0" font-size="12" font-weight="400">
+      Save.
+  </text>
+
+
+  <text x="1182" y="427" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Part-C: Auto-fetches synced ITNS 289 challan
+  </text>
+
+
+  <text x="1182" y="444" fill="#E2E8F0" font-size="12" font-weight="400">
+    (BSR, Date, Sl. No.); Save.
+  </text>
+
+
+  <text x="1182" y="468" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Part-B: Auto-recalculates Outstanding Amount
+  </text>
+
+
+  <text x="1182" y="485" fill="#E2E8F0" font-size="12" font-weight="400">
+    = ₹0.00; Save.
+  </text>
+
+
+  <text x="1182" y="509" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Declaration: Link Form 2 Order DIN, Preview
+  </text>
+
+
+  <text x="1182" y="526" fill="#E2E8F0" font-size="12" font-weight="400">
+    &amp; e-Verify (Bank EVC).
+  </text>
+
+
+  <line x1="1180" y1="580" x2="1496" y2="580" stroke="#334155" stroke-width="1"/>
+  <rect x="1180" y="590" width="316" height="58" rx="8" fill="#181736" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="1190" y="607" fill="#818CF8" font-size="10" font-weight="800" letter-spacing="0.6">
+    OUTPUT ARTIFACT
+  </text>
+  <text x="1190" y="625" fill="#F8FAFC" font-size="12.5" font-weight="700">
+    Form 3 ARN + Transaction ID
+  </text>
+  <text x="1190" y="641" fill="#94A3B8" font-size="10.8" font-weight="500">
+    Timeline: After Challan Syncs to CPC
+  </text>
+
+
+  <line x1="1514" y1="437" x2="1540" y2="437" stroke="#38BDF8" stroke-width="3" marker-end="url(#arrowCyan)"/>
+
+
+  <g filter="url(#cardShadow)">
+    <rect x="1544" y="214" width="344" height="446" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  </g>
+  <!-- Top Header Band -->
+  <path d="M 1558 214 H 1874 Q 1888 214 1888 228 V 292 H 1544 V 228 Q 1544 214 1558 214 Z" fill="#0E2323"/>
+  <rect x="1544" y="214" width="344" height="5" rx="2.5" fill="#2DD4BF"/>
+
+  <!-- Stage Badge & Actor Pill -->
+  <text x="1560" y="242" fill="#2DD4BF" font-size="12" font-weight="800" letter-spacing="0.8">
+    STAGE 4 • FORM NO. 4
+  </text>
+  <rect x="1750" y="226" width="124" height="22" rx="11" fill="#0D2928" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="1812" y="241" text-anchor="middle" fill="#99F6E4" font-size="10.2" font-weight="700">
+    CPC / AUTHORITY
+  </text>
+
+  <!-- Stage Title -->
+  <text x="1560" y="272" fill="#F8FAFC" font-size="17.5" font-weight="700">
+    Certificate of Declaration
+  </text>
+  <line x1="1544" y1="292" x2="1888" y2="292" stroke="#334155" stroke-width="1"/>
+
+  <!-- Portal Navigation Box (generous height for 2-line monospace wrap) -->
+  <rect x="1558" y="302" width="316" height="62" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="1568" y="319" fill="#94A3B8" font-size="10" font-weight="700" letter-spacing="0.6">
+    PORTAL PATH / CHANNEL
+  </text>
+
+
+  <text x="1568" y="336" fill="#E2E8F0" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace">
+    Issued by Prescribed Authority / CPC
+  </text>
+
+
+  <text x="1568" y="351" fill="#E2E8F0" font-size="10.5" font-weight="600" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace">
+    (Portal + Registered Email)
+  </text>
+
+
+  <text x="1560" y="386" fill="#E2E8F0" font-size="12" font-weight="600">
+    • CPC reconciles Form 3 intimation with
+  </text>
+
+
+  <text x="1560" y="403" fill="#E2E8F0" font-size="12" font-weight="400">
+    OLTAS/TIN 2.0 challan credit.
+  </text>
+
+
+  <text x="1560" y="427" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Confirms zero balance outstanding against
+  </text>
+
+
+  <text x="1560" y="444" fill="#E2E8F0" font-size="12" font-weight="400">
+    Form 2 order.
+  </text>
+
+
+  <text x="1560" y="468" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Grants statutory immunity from penalty &amp;
+  </text>
+
+
+  <text x="1560" y="485" fill="#E2E8F0" font-size="12" font-weight="400">
+    prosecution under Black Money Act.
+  </text>
+
+
+  <text x="1560" y="509" fill="#E2E8F0" font-size="12" font-weight="600">
+    • Archive Form 4 alongside Forms 1–3 &amp; Challan
+  </text>
+
+
+  <text x="1560" y="526" fill="#E2E8F0" font-size="12" font-weight="400">
+    for permanent audit trail.
+  </text>
+
+
+  <line x1="1558" y1="580" x2="1874" y2="580" stroke="#334155" stroke-width="1"/>
+  <rect x="1558" y="590" width="316" height="58" rx="8" fill="#0E2323" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="1568" y="607" fill="#2DD4BF" font-size="10" font-weight="800" letter-spacing="0.6">
+    FINAL OUTCOME
+  </text>
+  <text x="1568" y="625" fill="#F8FAFC" font-size="12.5" font-weight="700">
+    Form 4 Immunity Certificate
+  </text>
+  <text x="1568" y="641" fill="#94A3B8" font-size="10.8" font-weight="500">
+    Timeline: Within 1 Month from Month-End
+  </text>
+
+
+  <rect x="954" y="666" width="390" height="20" rx="10" fill="#06281E" stroke="#10B981" stroke-width="1"/>
+  <text x="1149" y="679.5" text-anchor="middle" fill="#6EE7B7" font-size="10.5" font-weight="700">
+    OLTAS / TIN 2.0 Challan Sync (~30 mins) → Fresh Form 3 Fetch
+  </text>
+
+
+  <rect x="32" y="702" width="6" height="24" rx="3" fill="#F87171"/>
+  <text x="48" y="720" fill="#F8FAFC" font-size="18.5" font-weight="700" letter-spacing="0.3">
+    PART II — REAL-WORLD PORTAL ISSUES, ROOT CAUSES &amp; PROVEN RESOLUTIONS
+  </text>
+  <text x="1888" y="720" text-anchor="end" fill="#94A3B8" font-size="13" font-weight="600">
+    Field-Tested Edge Cases Across e-Pay Tax, Form 3 Draft Sync &amp; e-Verification
+  </text>
+
+
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="740" width="596" height="332" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  </g>
+  <!-- Left Accent Bar -->
+  <rect x="32" y="740" width="7" height="332" rx="3.5" fill="#F87171"/>
+
+  <!-- Issue Header Row -->
+  <text x="54" y="768" fill="#F87171" font-size="12" font-weight="800" letter-spacing="0.8">
+    ISSUE #1
+  </text>
+  <rect x="394" y="752" width="216" height="22" rx="11" fill="#1E1B4B" stroke="#818CF8" stroke-width="1"/>
+  <text x="502" y="767" text-anchor="middle" fill="#C7D2FE" font-size="10.2" font-weight="700">
+    STAGE 3 • NAVIGATION
+  </text>
+
+  <!-- Issue Title -->
+  <text x="54" y="794" fill="#F8FAFC" font-size="16" font-weight="700">
+    Opening the Wrong &#x27;Form No. 3&#x27; (Equalisation Levy)
+  </text>
+  <line x1="52" y1="806" x2="608" y2="806" stroke="#334155" stroke-width="1"/>
+
+  <!-- Symptom Box -->
+  <rect x="52" y="816" width="556" height="58" rx="8" fill="#2A1215" stroke="#7F1D1D" stroke-width="1"/>
+  <text x="62" y="834" fill="#FCA5A5" font-size="10.2" font-weight="800" letter-spacing="0.6">
+    SYMPTOM / ERROR
+  </text>
+
+
+  <text x="62" y="851" fill="#FECACA" font-size="11.8" font-weight="500">
+    Form header reads &#x27;Appeal to CIT(A) [Equalisation Levy Rules, 2016] [Form No.
+  </text>
+
+
+  <text x="62" y="867" fill="#FECACA" font-size="11.8" font-weight="500">
+    3]&#x27; instead of FADS.
+  </text>
+
+
+  <text x="54" y="894" fill="#94A3B8" font-size="10.5" font-weight="800" letter-spacing="0.6">
+    ROOT CAUSE:
+  </text>
+
+
+  <text x="144" y="894" fill="#E2E8F0" font-size="12" font-weight="500">
+    Multiple Indian tax rules use the identifier &#x27;Form No. 3&#x27; across
+  </text>
+
+
+  <text x="54" y="910" fill="#E2E8F0" font-size="12" font-weight="500">
+    different portal tabs.
+  </text>
+
+
+  <rect x="52" y="926" width="556" height="130" rx="8" fill="#07241A" stroke="#14532D" stroke-width="1"/>
+  <text x="62" y="946" fill="#4ADE80" font-size="10.2" font-weight="800" letter-spacing="0.6">
+    PROVEN RESOLUTION &amp; WORKAROUND
+  </text>
+
+
+  <text x="62" y="966" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    1. Do NOT use general search or business/appeal form lists.
+  </text>
+
+
+  <text x="62" y="986" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    2. Go to: e-File → Income Tax Forms → File Income Tax Forms → &#x27;Forms as per
+  </text>
+
+
+  <text x="62" y="1002" fill="#DCFCE7" font-size="11.8" font-weight="400">
+    other Acts&#x27;.
+  </text>
+
+
+  <text x="62" y="1022" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    3. Select &#x27;Form 3 of FADS 2026&#x27; (marked NEW) under Rule 7 of FADS Rules, 2026.
+  </text>
+
+
+  <g filter="url(#cardShadow)">
+    <rect x="662" y="740" width="596" height="332" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  </g>
+  <!-- Left Accent Bar -->
+  <rect x="662" y="740" width="7" height="332" rx="3.5" fill="#FBBF24"/>
+
+  <!-- Issue Header Row -->
+  <text x="684" y="768" fill="#FBBF24" font-size="12" font-weight="800" letter-spacing="0.8">
+    ISSUE #2
+  </text>
+  <rect x="1024" y="752" width="216" height="22" rx="11" fill="#06281E" stroke="#10B981" stroke-width="1"/>
+  <text x="1132" y="767" text-anchor="middle" fill="#6EE7B7" font-size="10.2" font-weight="700">
+    STAGE 3 • PART-C CHALLAN SYNC
+  </text>
+
+  <!-- Issue Title -->
+  <text x="684" y="794" fill="#F8FAFC" font-size="16" font-weight="700">
+    &#x27;No Records Added&#x27; in Part-C Right After Paying ₹257
+  </text>
+  <line x1="682" y1="806" x2="1238" y2="806" stroke="#334155" stroke-width="1"/>
+
+  <!-- Symptom Box -->
+  <rect x="682" y="816" width="556" height="58" rx="8" fill="#2A1215" stroke="#7F1D1D" stroke-width="1"/>
+  <text x="692" y="834" fill="#FCA5A5" font-size="10.2" font-weight="800" letter-spacing="0.6">
+    SYMPTOM / ERROR
+  </text>
+
+
+  <text x="692" y="851" fill="#FECACA" font-size="11.8" font-weight="500">
+    Part-C shows &#x27;If payment has already been made... wait 30 minutes&#x27; with no
+  </text>
+
+
+  <text x="692" y="867" fill="#FECACA" font-size="11.8" font-weight="500">
+    manual Add button.
+  </text>
+
+
+  <text x="684" y="894" fill="#94A3B8" font-size="10.5" font-weight="800" letter-spacing="0.6">
+    ROOT CAUSE:
+  </text>
+
+
+  <text x="774" y="894" fill="#E2E8F0" font-size="12" font-weight="500">
+    Part-C auto-queries OLTAS/TIN 2.0 on form initialization; open
+  </text>
+
+
+  <text x="684" y="910" fill="#E2E8F0" font-size="12" font-weight="500">
+    drafts do NOT live-refresh.
+  </text>
+
+
+  <rect x="682" y="926" width="556" height="130" rx="8" fill="#07241A" stroke="#14532D" stroke-width="1"/>
+  <text x="692" y="946" fill="#4ADE80" font-size="10.2" font-weight="800" letter-spacing="0.6">
+    PROVEN RESOLUTION &amp; WORKAROUND
+  </text>
+
+
+  <text x="692" y="966" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    1. NEVER pay a duplicate challan (ITNS 289 payments are non-refundable).
+  </text>
+
+
+  <text x="692" y="986" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    2. Wait ~30 mins &amp; confirm &#x27;Paid&#x27; status under e-Pay Tax → Payment History.
+  </text>
+
+
+  <text x="692" y="1006" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    3. Discard the stale Form 3 draft and click &#x27;File Now&#x27; fresh to force a CPC
+  </text>
+
+
+  <text x="692" y="1022" fill="#DCFCE7" font-size="11.8" font-weight="400">
+       fetch.
+  </text>
+
+
+  <g filter="url(#cardShadow)">
+    <rect x="1292" y="740" width="596" height="332" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  </g>
+  <!-- Left Accent Bar -->
+  <rect x="1292" y="740" width="7" height="332" rx="3.5" fill="#F87171"/>
+
+  <!-- Issue Header Row -->
+  <text x="1314" y="768" fill="#F87171" font-size="12" font-weight="800" letter-spacing="0.8">
+    ISSUE #3
+  </text>
+  <rect x="1654" y="752" width="216" height="22" rx="11" fill="#291F0B" stroke="#F59E0B" stroke-width="1"/>
+  <text x="1762" y="767" text-anchor="middle" fill="#FCD34D" font-size="10.2" font-weight="700">
+    STAGE 3 • PART-B VALIDATION
+  </text>
+
+  <!-- Issue Title -->
+  <text x="1314" y="794" fill="#F8FAFC" font-size="16" font-weight="700">
+    Red Validation Error on &#x27;Outstanding Amount&#x27; in Part-B
+  </text>
+  <line x1="1312" y1="806" x2="1868" y2="806" stroke="#334155" stroke-width="1"/>
+
+  <!-- Symptom Box -->
+  <rect x="1312" y="816" width="556" height="58" rx="8" fill="#2A1215" stroke="#7F1D1D" stroke-width="1"/>
+  <text x="1322" y="834" fill="#FCA5A5" font-size="10.2" font-weight="800" letter-spacing="0.6">
+    SYMPTOM / ERROR
+  </text>
+
+
+  <text x="1322" y="851" fill="#FECACA" font-size="11.8" font-weight="500">
+    Part-B blocks Save because Row 2(v) shows Outstanding &gt; ₹0 while Row 3 (late
+  </text>
+
+
+  <text x="1322" y="867" fill="#FECACA" font-size="11.8" font-weight="500">
+    payment) is ₹0.
+  </text>
+
+
+  <text x="1314" y="894" fill="#94A3B8" font-size="10.5" font-weight="800" letter-spacing="0.6">
+    ROOT CAUSE:
+  </text>
+
+
+  <text x="1404" y="894" fill="#E2E8F0" font-size="12" font-weight="500">
+    Row 2(iv) pulls paid tax strictly from Part-C; before Part-C
+  </text>
+
+
+  <text x="1314" y="910" fill="#E2E8F0" font-size="12" font-weight="500">
+    syncs, Row 2(iv) evaluates to ₹0.00.
+  </text>
+
+
+  <rect x="1312" y="926" width="556" height="130" rx="8" fill="#07241A" stroke="#14532D" stroke-width="1"/>
+  <text x="1322" y="946" fill="#4ADE80" font-size="10.2" font-weight="800" letter-spacing="0.6">
+    PROVEN RESOLUTION &amp; WORKAROUND
+  </text>
+
+
+  <text x="1322" y="966" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    1. Do not try to manually override Row 2(iv) or enter figures into Row 3.
+  </text>
+
+
+  <text x="1322" y="986" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    2. Complete &amp; Save Part-C first once your ITNS 289 challan appears.
+  </text>
+
+
+  <text x="1322" y="1006" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    3. Re-open Part-B: Row 2(iv) updates automatically and Outstanding drops to
+  </text>
+
+
+  <text x="1322" y="1022" fill="#DCFCE7" font-size="11.8" font-weight="400">
+       ₹0.00.
+  </text>
+
+
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="1094" width="596" height="332" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  </g>
+  <!-- Left Accent Bar -->
+  <rect x="32" y="1094" width="7" height="332" rx="3.5" fill="#F87171"/>
+
+  <!-- Issue Header Row -->
+  <text x="54" y="1122" fill="#F87171" font-size="12" font-weight="800" letter-spacing="0.8">
+    ISSUE #4
+  </text>
+  <rect x="394" y="1106" width="216" height="22" rx="11" fill="#2A1215" stroke="#EF4444" stroke-width="1"/>
+  <text x="502" y="1121" text-anchor="middle" fill="#FCA5A5" font-size="10.2" font-weight="700">
+    STAGE 3 • AADHAAR OTP
+  </text>
+
+  <!-- Issue Title -->
+  <text x="54" y="1148" fill="#F8FAFC" font-size="16" font-weight="700">
+    Aadhaar OTP Rejected with &#x27;Please Enter Valid Values&#x27;
+  </text>
+  <line x1="52" y1="1160" x2="608" y2="1160" stroke="#334155" stroke-width="1"/>
+
+  <!-- Symptom Box -->
+  <rect x="52" y="1170" width="556" height="58" rx="8" fill="#2A1215" stroke="#7F1D1D" stroke-width="1"/>
+  <text x="62" y="1188" fill="#FCA5A5" font-size="10.2" font-weight="800" letter-spacing="0.6">
+    SYMPTOM / ERROR
+  </text>
+
+
+  <text x="62" y="1205" fill="#FECACA" font-size="11.8" font-weight="500">
+    Correct 6-digit UIDAI SMS OTP is entered, yet &#x27;Validate&#x27; stays disabled with a
+  </text>
+
+
+  <text x="62" y="1221" fill="#FECACA" font-size="11.8" font-weight="500">
+    red error.
+  </text>
+
+
+  <text x="54" y="1248" fill="#94A3B8" font-size="10.5" font-weight="800" letter-spacing="0.6">
+    ROOT CAUSE:
+  </text>
+
+
+  <text x="144" y="1248" fill="#E2E8F0" font-size="12" font-weight="500">
+    Pasting or SMS autofill into the 6 split Angular boxes skips
+  </text>
+
+
+  <text x="54" y="1264" fill="#E2E8F0" font-size="12" font-weight="500">
+    keyup/change state listeners.
+  </text>
+
+
+  <rect x="52" y="1280" width="556" height="130" rx="8" fill="#07241A" stroke="#14532D" stroke-width="1"/>
+  <text x="62" y="1300" fill="#4ADE80" font-size="10.2" font-weight="800" letter-spacing="0.6">
+    PROVEN RESOLUTION &amp; WORKAROUND
+  </text>
+
+
+  <text x="62" y="1320" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    1. Click the 6th digit box, press Backspace, and re-type the final digit
+  </text>
+
+
+  <text x="62" y="1336" fill="#DCFCE7" font-size="11.8" font-weight="400">
+       manually.
+  </text>
+
+
+  <text x="62" y="1356" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    2. Ensure you use the latest SMS if UIDAI sent two OTP messages.
+  </text>
+
+
+  <text x="62" y="1376" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    3. Best Alternative: Skip Aadhaar OTP and use &#x27;Through Bank Account (EVC)&#x27;.
+  </text>
+
+
+  <g filter="url(#cardShadow)">
+    <rect x="662" y="1094" width="596" height="332" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  </g>
+  <!-- Left Accent Bar -->
+  <rect x="662" y="1094" width="7" height="332" rx="3.5" fill="#F87171"/>
+
+  <!-- Issue Header Row -->
+  <text x="684" y="1122" fill="#F87171" font-size="12" font-weight="800" letter-spacing="0.8">
+    ISSUE #5
+  </text>
+  <rect x="1024" y="1106" width="216" height="22" rx="11" fill="#0D2928" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="1132" y="1121" text-anchor="middle" fill="#99F6E4" font-size="10.2" font-weight="700">
+    STAGE 3 • SSO &amp; SESSION
+  </text>
+
+  <!-- Issue Title -->
+  <text x="684" y="1148" fill="#F8FAFC" font-size="16" font-weight="700">
+    Bank NetBanking Redirect Throws &#x27;Session Expired&#x27;
+  </text>
+  <line x1="682" y1="1160" x2="1238" y2="1160" stroke="#334155" stroke-width="1"/>
+
+  <!-- Symptom Box -->
+  <rect x="682" y="1170" width="556" height="58" rx="8" fill="#2A1215" stroke="#7F1D1D" stroke-width="1"/>
+  <text x="692" y="1188" fill="#FCA5A5" font-size="10.2" font-weight="800" letter-spacing="0.6">
+    SYMPTOM / ERROR
+  </text>
+
+
+  <text x="692" y="1205" fill="#FECACA" font-size="11.8" font-weight="500">
+    Redirecting from Bank NetBanking lands on &#x27;Access Denied!&#x27; or expires within
+  </text>
+
+
+  <text x="692" y="1221" fill="#FECACA" font-size="11.8" font-weight="500">
+    minutes.
+  </text>
+
+
+  <text x="684" y="1248" fill="#94A3B8" font-size="10.5" font-weight="800" letter-spacing="0.6">
+    ROOT CAUSE:
+  </text>
+
+
+  <text x="774" y="1248" fill="#E2E8F0" font-size="12" font-weight="500">
+    Having an older eportal.incometax.gov.in tab open in the same
+  </text>
+
+
+  <text x="684" y="1264" fill="#E2E8F0" font-size="12" font-weight="500">
+    browser invalidates SSO cookies.
+  </text>
+
+
+  <rect x="682" y="1280" width="556" height="130" rx="8" fill="#07241A" stroke="#14532D" stroke-width="1"/>
+  <text x="692" y="1300" fill="#4ADE80" font-size="10.2" font-weight="800" letter-spacing="0.6">
+    PROVEN RESOLUTION &amp; WORKAROUND
+  </text>
+
+
+  <text x="692" y="1320" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    1. Close ALL open Income Tax portal tabs in Chrome first.
+  </text>
+
+
+  <text x="692" y="1340" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    2. Log in directly at eportal.incometax.gov.in using PAN + Password.
+  </text>
+
+
+  <text x="692" y="1360" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    3. Use a pre-validated, EVC-enabled bank account for instant e-Verification.
+  </text>
+
+
+  <g filter="url(#cardShadow)">
+    <rect x="1292" y="1094" width="596" height="332" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+  </g>
+  <!-- Left Accent Bar -->
+  <rect x="1292" y="1094" width="7" height="332" rx="3.5" fill="#38BDF8"/>
+
+  <!-- Issue Header Row -->
+  <text x="1314" y="1122" fill="#38BDF8" font-size="12" font-weight="800" letter-spacing="0.8">
+    ISSUE #6
+  </text>
+  <rect x="1654" y="1106" width="216" height="22" rx="11" fill="#0F172A" stroke="#38BDF8" stroke-width="1"/>
+  <text x="1762" y="1121" text-anchor="middle" fill="#7DD3FC" font-size="10.2" font-weight="700">
+    ALL STAGES • AUDIT &amp; DRAFTS
+  </text>
+
+  <!-- Issue Title -->
+  <text x="1314" y="1148" fill="#F8FAFC" font-size="16" font-weight="700">
+    Draft Loss on Timeout &amp; Permanent Audit Documentation
+  </text>
+  <line x1="1312" y1="1160" x2="1868" y2="1160" stroke="#334155" stroke-width="1"/>
+
+  <!-- Symptom Box -->
+  <rect x="1312" y="1170" width="556" height="58" rx="8" fill="#2A1215" stroke="#7F1D1D" stroke-width="1"/>
+  <text x="1322" y="1188" fill="#FCA5A5" font-size="10.2" font-weight="800" letter-spacing="0.6">
+    SYMPTOM / ERROR
+  </text>
+
+
+  <text x="1322" y="1205" fill="#FECACA" font-size="11.8" font-weight="500">
+    Unsubmitted Form 3 draft vanishes after session timeout, or compliance files are
+  </text>
+
+
+  <text x="1322" y="1221" fill="#FECACA" font-size="11.8" font-weight="500">
+    scattered.
+  </text>
+
+
+  <text x="1314" y="1248" fill="#94A3B8" font-size="10.5" font-weight="800" letter-spacing="0.6">
+    ROOT CAUSE:
+  </text>
+
+
+  <text x="1404" y="1248" fill="#E2E8F0" font-size="12" font-weight="500">
+    Portal purges unverified Form 3 drafts upon timeout; Form 4
+  </text>
+
+
+  <text x="1314" y="1264" fill="#E2E8F0" font-size="12" font-weight="500">
+    immunity requires clean records.
+  </text>
+
+
+  <rect x="1312" y="1280" width="556" height="130" rx="8" fill="#07241A" stroke="#14532D" stroke-width="1"/>
+  <text x="1322" y="1300" fill="#4ADE80" font-size="10.2" font-weight="800" letter-spacing="0.6">
+    PROVEN RESOLUTION &amp; WORKAROUND
+  </text>
+
+
+  <text x="1322" y="1320" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    1. If Form 3 draft vanishes, click &#x27;File Now&#x27; — synced challans auto-populate
+  </text>
+
+
+  <text x="1322" y="1336" fill="#DCFCE7" font-size="11.8" font-weight="400">
+       cleanly.
+  </text>
+
+
+  <text x="1322" y="1356" fill="#DCFCE7" font-size="11.8" font-weight="600">
+    2. Maintain a dedicated folder with all 5 PDFs: Form 1 (Filed + ARN), Form 2
+  </text>
+
+
+  <text x="1322" y="1372" fill="#DCFCE7" font-size="11.8" font-weight="400">
+    Order, ITNS 289 Challan Receipt (CIN), Form 3 (Filed + ARN), and Form 4
+  </text>
+
+
+  <text x="1322" y="1388" fill="#DCFCE7" font-size="11.8" font-weight="400">
+       Certificate.
+  </text>
+
+
+  <rect x="32" y="1456" width="1856" height="54" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2"/>
+  <text x="54" y="1488" fill="#38BDF8" font-size="13" font-weight="800" letter-spacing="0.6">
+    GOLDEN COMPLIANCE RULES:
+  </text>
+  <text x="292" y="1488" fill="#F8FAFC" font-size="13" font-weight="500">
+    ① Never pay duplicate ITNS 289 challans (non-refundable)   •   ② Always Save Part-C before Part-B   •   ③ Prefer Bank Account EVC over Aadhaar OTP   •   ④ Archive Forms 1–4 + Challan CIN
+  </text>
+</svg>

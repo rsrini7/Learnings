@@ -21,6 +21,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [✍️ Content Creation](#content) (43 articles)
 - [📰 News & Updates](#news) (77 articles)
 - [📚 References & Guides](#references) (3 articles)
+- [💼 Finance & Tax Compliance](#finance) (1 articles)
 
 ---
 
@@ -591,6 +592,21 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [Academic Research Paper Discovery And Retrieval 2026](References/Academic-Research-Paper-Discovery-And-Retrieval-2026.md)
 - [Gang Of Four Design Patterns In Functional Programming 2026](References/Gang-Of-Four-Design-Patterns-In-Functional-Programming-2026.md)
 - [Passkeys WebAuthn Authentication And Security 2026](References/Passkeys-WebAuthn-Authentication-And-Security-2026.md)
+
+
+[↑ Back to Quick Jump](#quick-jump) · [← Back to Root Hub](README.md)
+
+---
+
+<a id="finance"></a>
+
+## 💼 Finance & Tax Compliance
+
+*Structured guides and architectural troubleshooting blueprints for personal finance, cross-border asset reporting, Indian tax compliance, statutory disclosure schemes (FADS 2026), and regulatory portal workflows.*
+
+[📂 Open Dedicated Domain Hub (Finance/README.md)](Finance/README.md)
+
+- [FADS 2026 Disclosure Workflow Guide](Finance/FADS-2026-Disclosure-Workflow-Guide.md)
 
 
 [↑ Back to Quick Jump](#quick-jump) · [← Back to Root Hub](README.md)

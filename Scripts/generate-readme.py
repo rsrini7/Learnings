@@ -394,6 +394,16 @@ def build_references_content(rel_to='.', emitted=None, h_offset=0):
     return content
 
 
+def build_finance_content(rel_to='.', emitted=None, h_offset=0):
+    files = get_md_files('Finance', recursive=True)
+    content = ""
+    for f in files:
+        full_repo = f"Finance/{f}"
+        content += make_file_link(full_repo, rel_to=rel_to, emitted=emitted)
+    content += "\n"
+    return content
+
+
 # ==============================================================================
 # Domain Hub Metadata Configuration
 # ==============================================================================
@@ -517,6 +527,18 @@ DOMAINS = [
             'Enduring software engineering design patterns, modern identity protocols, and academic literature discovery: '
             'Gang of Four (GoF) object-oriented design patterns, Passkeys and WebAuthn credential flows, and research '
             'paper retrieval workflows.'
+        ),
+    },
+    {
+        'id': 'Finance',
+        'name': 'Finance & Tax Compliance',
+        'icon': '💼',
+        'hub_file': 'Finance/README.md',
+        'builder': build_finance_content,
+        'summary': 'Personal finance, cross-border tax compliance, statutory disclosure schemes (FADS 2026), and regulatory workflows.',
+        'desc': (
+            'Structured guides and architectural troubleshooting blueprints for personal finance, cross-border asset '
+            'reporting, Indian tax compliance, statutory disclosure schemes (FADS 2026), and regulatory portal workflows.'
         ),
     },
 ]
@@ -687,6 +709,7 @@ Explore focused technical hubs with dedicated roadmaps, architecture diagrams, a
 | ✍️ **Content Creation** | [Content/README.md](Content/README.md) | {DOMAINS[6]['summary']} | {domain_counts['Content']} |
 | 📰 **News & Updates** | [News/README.md](News/README.md) | {DOMAINS[7]['summary']} | {domain_counts['News']} |
 | 📚 **References & Guides** | [References/README.md](References/README.md) | {DOMAINS[8]['summary']} | {domain_counts['References']} |
+| 💼 **Finance & Tax Compliance** | [Finance/README.md](Finance/README.md) | {DOMAINS[9]['summary']} | {domain_counts['Finance']} |
 
 > 📖 **Prefer a single-page list for searching?**  
 > Open the **[Complete Repository Index (INDEX.md)](INDEX.md)** to browse or search (`Ctrl+F` / `Cmd+F`) all {len(inventory)} articles across all domains.
@@ -754,6 +777,7 @@ Learnings/
 ├── Content/                     # Structured prompts & technical writing ({domain_counts['Content']} articles)
 ├── News/                        # Security advisories, outages & weekly updates ({domain_counts['News']} articles)
 ├── References/                  # Quick references, GoF, Passkeys ({domain_counts['References']} articles)
+├── Finance/                     # Personal finance, tax compliance & regulatory workflows ({domain_counts['Finance']} articles)
 ├── Scripts/                     # Utility scripts & verification tools
 └── assets/                      # Shared styling & chart libraries
 ```
