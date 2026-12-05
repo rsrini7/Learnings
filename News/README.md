@@ -48,6 +48,7 @@ Exhaustive root-cause security advisories, major cloud outage postmortems, and t
 - [PHP2Shell History UAF And ASLR Oct 2026](Security/PHP2Shell-History-UAF-And-ASLR-Oct-2026.md)
 - [PHP2Shell Steal My Bitcoin Challenge Oct 2026](Security/PHP2Shell-Steal-My-Bitcoin-Challenge-Oct-2026.md)
 - [Polymarket DebugBear Supply Chain Attack Oct 2026](Security/Polymarket-DebugBear-Supply-Chain-Attack-Oct-2026.md)
+- [Post Quantum Cryptography Migration NSA CISA Advisory Dec 2026](Security/Post-Quantum-Cryptography-Migration-NSA-CISA-Advisory-Dec-2026.md)
 - [React Server Components RCE GHSA xqc2 xf4c x3h3 Oct 2026](Security/React-Server-Components-RCE-GHSA-xqc2-xf4c-x3h3-Oct-2026.md)
 - [React2Shell CVE 2025 55182 Flight Protocol RCE 2026](Security/React2Shell-CVE-2025-55182-Flight-Protocol-RCE-2026.md)
 - [TLS Post Quantum ClientHello Fragmentation And DPI Dec 2026](Security/TLS-Post-Quantum-ClientHello-Fragmentation-And-DPI-Dec-2026.md)

@@ -19,7 +19,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [📄 Research Papers](#papers) (19 articles)
 - [🛠️ Development Setup](#devsetup) (8 articles)
 - [✍️ Content Creation](#content) (43 articles)
-- [📰 News & Updates](#news) (77 articles)
+- [📰 News & Updates](#news) (78 articles)
 - [📚 References & Guides](#references) (3 articles)
 - [💼 Finance & Tax Compliance](#finance) (1 articles)
 
@@ -527,6 +527,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [PHP2Shell History UAF And ASLR Oct 2026](News/Security/PHP2Shell-History-UAF-And-ASLR-Oct-2026.md)
 - [PHP2Shell Steal My Bitcoin Challenge Oct 2026](News/Security/PHP2Shell-Steal-My-Bitcoin-Challenge-Oct-2026.md)
 - [Polymarket DebugBear Supply Chain Attack Oct 2026](News/Security/Polymarket-DebugBear-Supply-Chain-Attack-Oct-2026.md)
+- [Post Quantum Cryptography Migration NSA CISA Advisory Dec 2026](News/Security/Post-Quantum-Cryptography-Migration-NSA-CISA-Advisory-Dec-2026.md)
 - [React Server Components RCE GHSA xqc2 xf4c x3h3 Oct 2026](News/Security/React-Server-Components-RCE-GHSA-xqc2-xf4c-x3h3-Oct-2026.md)
 - [React2Shell CVE 2025 55182 Flight Protocol RCE 2026](News/Security/React2Shell-CVE-2025-55182-Flight-Protocol-RCE-2026.md)
 - [TLS Post Quantum ClientHello Fragmentation And DPI Dec 2026](News/Security/TLS-Post-Quantum-ClientHello-Fragmentation-And-DPI-Dec-2026.md)

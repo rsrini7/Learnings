@@ -140,3 +140,4 @@ openssl s_client -connect 162.159.135.232:443 -servername cloudflare.com -groups
 - [Quantum-Threat-to-Bitcoin-And-Elliptic-Curve-Cryptography-2026](../../QuantumComputing/Quantum-Threat-to-Bitcoin-And-Elliptic-Curve-Cryptography-2026.md) — Explains Shor's algorithm and the Harvest-Now-Decrypt-Later motivation behind PQC migration.
 - [HTTP-Egress-Credential-Proxies-Vs-MCP-Gateways-Nov-2026](HTTP-Egress-Credential-Proxies-Vs-MCP-Gateways-Nov-2026.md) — Examines TLS/HTTP middlebox inspection patterns and proxy boundaries.
 - [EMudhra-Weak-CA-Keys-And-PKI-Trust-Oct-2026](EMudhra-Weak-CA-Keys-And-PKI-Trust-Oct-2026.md) — Contrasts TLS handshake/PKI trust mechanics with key-exchange cryptography.
+- [Post-Quantum-Cryptography-Migration-NSA-CISA-Advisory-Dec-2026](Post-Quantum-Cryptography-Migration-NSA-CISA-Advisory-Dec-2026.md) — Covers the Dec 2026 NSA/CISA PQC advisories, CNSA 2.0 roadmap, and OpenSSL 3.5 / NGINX / OpenSSH 10.0 hybrid deployment.

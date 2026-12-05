@@ -172,3 +172,4 @@ bash ../.github/scripts/comparator-check.sh
 - [EMudhra-Weak-CA-Keys-And-PKI-Trust-Oct-2026](EMudhra-Weak-CA-Keys-And-PKI-Trust-Oct-2026.md) — Real-world PKI trust failures vs. mathematical cryptanalysis.
 - [OpenAI-948-Linux-Kernel-LPEs-Autonomous-Exploits-Nov-2026](OpenAI-948-Linux-Kernel-LPEs-Autonomous-Exploits-Nov-2026.md) — Another late-2026 frontier AI security milestone and responsible disclosure case study.
 - [TLS-Post-Quantum-ClientHello-Fragmentation-And-DPI-Dec-2026](TLS-Post-Quantum-ClientHello-Fragmentation-And-DPI-Dec-2026.md) — Practical networking side effects of deploying `X25519MLKEM768` in TLS 1.3 and why oversized `ClientHello` packets break legacy DPI middleboxes.
+- [Post-Quantum-Cryptography-Migration-NSA-CISA-Advisory-Dec-2026](Post-Quantum-Cryptography-Migration-NSA-CISA-Advisory-Dec-2026.md) — Covers the Dec 2026 NSA/CISA PQC advisories, CNSA 2.0 timeline, and OpenSSL 3.5 / NGINX / OpenSSH 10.0 hybrid deployment.
