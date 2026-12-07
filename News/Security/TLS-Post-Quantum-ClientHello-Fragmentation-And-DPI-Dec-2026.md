@@ -21,8 +21,16 @@ Unlike classical elliptic-curve Diffie-Hellman (`X25519`), whose public key is j
 | **`X25519MLKEM768` (`0x11EC`)** | Hybrid TLS 1.3 named group combining classical 32-byte X25519 with 1,184-byte ML-KEM-768 key encapsulation (1,216 bytes of raw public key material). |
 | **MTU / TCP MSS** | Maximum Transmission Unit (typically 1,500 bytes on Ethernet) and TCP Maximum Segment Size (1,460 bytes over IPv4 without options). TCP options can reduce the data carried per segment; for example, a 1,400-byte MSS with 12 bytes of options leaves 1,388 bytes of payload. |
 | **TLS Extension Shuffling** | BoringSSL / Chrome behavior that randomizes the order of TLS extensions in `ClientHello` to prevent middlebox ossification on fixed extension layouts. |
-| **Deep Packet Inspection (DPI)** | Inline network appliances (e.g., commercial ISP traffic shapers/AppLogic boxes or enterprise NGFWs) that inspect L7 protocol headers inside TCP payloads without terminating TLS. |
+| **DPI** | Deep Packet Inspection—inline network appliances (e.g., commercial ISP traffic shapers/AppLogic boxes or enterprise NGFWs) that inspect L7 protocol headers inside TCP payloads without terminating TLS. |
 | **Fail-Open vs. Fail-Closed** | **Fail-open** forwards traffic when the parser encounters a split or malformed payload; **fail-closed** drops the packet or injects `TCP RST` (`ERR_CONNECTION_RESET`). |
+
+### Intuitive Mental Model: Why a Bigger Key Splits the Handshake
+
+If the byte-level mechanics below feel dense, three simple ideas explain the whole phenomenon:
+
+1. **The first TLS message is an unencrypted "envelope":** Before an HTTPS connection can encrypt anything, the browser sends a `ClientHello` message containing the target hostname (`SNI`) in plaintext so the server knows which TLS certificate to present. Censors read that `SNI` field to decide whether to block the connection.
+2. **Post-quantum keys are ~37× larger:** A classical `X25519` public key is only **32 bytes**, so the entire `ClientHello` (~300–500 bytes) fits comfortably inside a single ~1,400-byte TCP packet. A hybrid `ML-KEM-768` key is **1,184 bytes**, which pushes `ClientHello` past one packet's limit and forces the OS to split it across **two TCP packets**.
+3. **Shuffling + a mid-header cut confuses the scanner:** Chrome randomizes the order of `ClientHello` extensions so middleboxes cannot rely on fixed offsets. Roughly 1 in 15 times, the huge `key_share` lands first and leaves **3 bytes** at the end of Packet 1 for the *next* extension's 4-byte `[type (2 B) | length (2 B)]` header. Splitting that 2-byte length field across Packet 1 and Packet 2 trips a parser bug in the DPI box, causing it to **fail open** and forward the connection instead of blocking it.
 
 ---
 
