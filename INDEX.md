@@ -15,7 +15,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [🧠 AI & Machine Learning](#ai-ml) (131 articles)
 - [☁️ Software Engineering](#engineering) (25 articles)
 - [⛓️ Blockchain & DLT](#blockchain) (17 articles)
-- [⚛️ Quantum Computing](#quantumcomputing) (5 articles)
+- [⚛️ Quantum Computing](#quantumcomputing) (6 articles)
 - [📄 Research Papers](#papers) (19 articles)
 - [🛠️ Development Setup](#devsetup) (8 articles)
 - [✍️ Content Creation](#content) (43 articles)
@@ -330,6 +330,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 [📂 Open Dedicated Domain Hub (QuantumComputing/README.md)](QuantumComputing/README.md)
 
 - [Google Willow Quantum Chip And Quantum Echoes 2026](QuantumComputing/Google-Willow-Quantum-Chip-And-Quantum-Echoes-2026.md)
+- [P Equals BQP Rumor Shor Algorithm And Quantum Advantage Dec 2026](QuantumComputing/P-Equals-BQP-Rumor-Shor-Algorithm-And-Quantum-Advantage-Dec-2026.md)
 - [QuantWare VIO 40K 10K Qubit QPU Architecture 2026](QuantumComputing/QuantWare-VIO-40K-10K-Qubit-QPU-Architecture-2026.md)
 - [Quantum AI Decision Makers 2026](QuantumComputing/Quantum-AI-Decision-Makers-2026.md)
 - [Quantum Computing Foundations And State Mechanics 2026](QuantumComputing/Quantum-Computing-Foundations-And-State-Mechanics-2026.md)

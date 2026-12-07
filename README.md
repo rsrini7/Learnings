@@ -15,7 +15,7 @@ Explore focused technical hubs with dedicated roadmaps, architecture diagrams, a
 | 🧠 **AI & Machine Learning** | [AI-ML/README.md](AI-ML/README.md) | Autonomous agents, scalar autograd (microGPT), KV caching, prompt tokenomics, multimodal RAG, and MCP protocols. | 131 |
 | ☁️ **Software Engineering** | [Engineering/README.md](Engineering/README.md) | High-scale systems (1M RPS), HTTP QUERY (RFC 10008), JVM internals (Babylon & Panama), and Kafka 4.0 KRaft. | 25 |
 | ⛓️ **Blockchain & DLT** | [Blockchain/README.md](Blockchain/README.md) | Ethereum L1/L2, RWA tokenization rails (ERC-20/721/1400), Hardhat testnets, and macro crypto cycles. | 17 |
-| ⚛️ **Quantum Computing** | [QuantumComputing/README.md](QuantumComputing/README.md) | Qubit state mechanics, Bloch sphere geometry, Google Willow benchmarks, and post-quantum cryptography. | 5 |
+| ⚛️ **Quantum Computing** | [QuantumComputing/README.md](QuantumComputing/README.md) | Qubit state mechanics, Bloch sphere geometry, Google Willow benchmarks, and post-quantum cryptography. | 6 |
 | 📄 **Research Papers** | [Papers/README.md](Papers/README.md) | DeepSeek-V3/R1 co-design (MLA, DualPipe), recursive reasoning models, and VL-JEPA vision. | 19 |
 | 🛠️ **Development Setup** | [DevSetup/README.md](DevSetup/README.md) | Workstation environments, local model runners (llama.cpp), and Headroom / RTK multi-agent caching. | 8 |
 | ✍️ **Content Creation** | [Content/README.md](Content/README.md) | Systematic LLM prompts for software development, technical diagramming, and concise writing. | 43 |
@@ -24,7 +24,7 @@ Explore focused technical hubs with dedicated roadmaps, architecture diagrams, a
 | 💼 **Finance & Tax Compliance** | [Finance/README.md](Finance/README.md) | Personal finance, cross-border tax compliance, statutory disclosure schemes (FADS 2026), and regulatory workflows. | 1 |
 
 > 📖 **Prefer a single-page list for searching?**  
-> Open the **[Complete Repository Index (INDEX.md)](INDEX.md)** to browse or search (`Ctrl+F` / `Cmd+F`) all 330 articles across all domains.
+> Open the **[Complete Repository Index (INDEX.md)](INDEX.md)** to browse or search (`Ctrl+F` / `Cmd+F`) all 331 articles across all domains.
 
 ---
 
@@ -83,7 +83,7 @@ Learnings/
 │   ├── development/             # Hedera, payment rails
 │   └── reference/               # Ecosystem guides, taxonomies
 │
-├── QuantumComputing/            # Quantum computing & state mechanics (5 articles)
+├── QuantumComputing/            # Quantum computing & state mechanics (6 articles)
 ├── DevSetup/                    # Workstation & AI developer tooling (8 articles)
 ├── Papers/                      # Research papers & critical reviews (19 articles)
 ├── Content/                     # Structured prompts & technical writing (43 articles)
