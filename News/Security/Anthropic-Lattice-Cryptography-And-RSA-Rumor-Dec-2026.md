@@ -1,6 +1,6 @@
 # The November 2026 RSA-2048 Rumor vs. Anthropic's Lattice Cryptography Papers
 
-Daily learning · December 1, 2026
+Daily learning · December 1, 2026 (Updated December 12, 2026)
 *By Srinivasan Ragothaman ([@rsrini7](https://github.com/rsrini7))*
 
 > **Core idea:** In late November 2026, viral social media rumors claimed an AI lab had cracked RSA-2048 in classical polynomial time ("Factoring in P"). In reality, RSA-2048 remains unbroken. On November 30, 2026, Anthropic released four Lean 4–formalized papers (`anthropics/formal-math`) presenting a *quantum* quasi-polynomial-time algorithm targeting *structured* module lattices (Ring-LWE and Module-LWE over power-of-two cyclotomic rings)—the mathematical foundation of NIST's post-quantum standards ML-KEM and ML-DSA—whose "galactic" resource cost leaves deployed systems safe today while raising long-term asymptotic questions.
@@ -19,6 +19,8 @@ The actual research, disclosed privately to cryptographers on November 16 and pu
 |---|---|
 | **Anthropic** | Frontier AI lab whose internal research Claude model discovered four theoretical results on lattice cryptography, released with Lean 4 formalizations in [`anthropics/formal-math`](https://github.com/anthropics/formal-math). |
 | **Scott Aaronson** | Theoretical computer scientist (*Shtetl-Optimized*) who replied to reader comments on [November 24](https://scottaaronson.blog/?p=10362) noting he had heard unverified rumors of "Factoring in P" (while cautioning he did not know how much to credit them), an exchange he later recounted in [his November 30 post](https://scottaaronson.blog/?p=10405) as the RSA rumor spread online. |
+| **Leonard Adleman** | RSA co-inventor (2002 Turing Award) and Number Field Sieve pioneer who publicly addressed the late-2026 RSA-2048 rumors, noting that after 50+ years no fast classical factoring algorithm exists while recognizing how AI + Lean 4 is transforming formal mathematics. |
+| **Levent Alpöge & Lean FRO** | Mathematician who released a ~17M-line Lean 4 formal proof of the Riemann Hypothesis (with Claude) on November 20, 2026—verified by Lean FRO and Mathlib on November 21—which primed public speculation about prime numbers and RSA despite having no factoring impact. |
 | **CIRG (`cirg.org`)** | Cryptography Incident Review Group—an independent collective of 21 cryptographers (including Dan Boneh, Matthew Green, Yael Tauman Kalai, Chris Peikert, and Vinod Vaikuntanathan) that issued [Statement 1](https://cirg.org/statements/1/) on November 30 evaluating Anthropic's findings. |
 | **NIST (FIPS 203 / 204)** | U.S. standards body behind **ML-KEM** (key encapsulation) and **ML-DSA** (digital signatures), both built on structured Module-LWE/Module-SIS lattices. |
 
@@ -88,6 +90,17 @@ Rather than asking the cryptographic community to manually audit hundreds of pag
 - **`Challenge/` vs. `Solution/`:** `Challenge/` contains theorem signatures with `sorry`; `Solution/` imports the proofs from `proof/QL/` with no extra axioms.
 - **`Comparator` & `nanoda`:** Replays the compiled proofs in Lean's kernel and the independent `nanoda` kernel, verifying that every theorem depends only on Lean's three standard axioms: `propext`, `Classical.choice`, and `Quot.sound`.
 
+### Why Neither the Riemann Hypothesis Nor Lattice Research Breaks RSA-2048
+
+Public panic in late November 2026 conflated three distinct mathematical domains: **prime distribution** (the Riemann Hypothesis), **integer factorization** (RSA-2048), and **structured lattice problems** (ML-KEM / ML-DSA).
+
+1. **Riemann Hypothesis $\neq$ Factoring in P:** The Riemann Hypothesis (and Generalized Riemann Hypothesis) bounds the error term in prime distribution ($\pi(x) = \text{Li}(x) + O(\sqrt{x}\log x)$). While GRH implies conditional bounds for deterministic *primality testing* (Miller, 1976)—a problem already proven to be in $\text{P}$ unconditionally by Agrawal–Kayal–Saxena (AKS) in 2002—knowing how primes are distributed globally does **not** yield a polynomial-time algorithm to factor a specific 2048-bit semiprime $N = p \cdot q$.
+2. **Classical factoring remains sub-exponential:** As RSA co-inventor Leonard Adleman emphasized in late 2026, more than 50 years of number theory has produced no classical polynomial-time factoring algorithm. The fastest known classical method—the **General Number Field Sieve (GNFS)**, whose foundations Adleman helped pioneer—runs in sub-exponential $L$-notation complexity:
+
+$$L_N\left[\frac{1}{3}, \sqrt[3]{\frac{64}{9}}\right] = \exp\!\left(\left(\sqrt[3]{\frac{64}{9}} + o(1)\right)(\ln N)^{1/3}(\ln\ln N)^{2/3}\right)$$
+
+3. **Concrete record vs. 2048-bit keys:** The largest public RSA modulus factored to date is **RSA-250** (829 bits / 250 decimal digits), completed in February 2020 by Boudot et al. using CADO-NFS at a cost of ~2,700 CPU core-years. Scaling GNFS to **RSA-2048** (617 decimal digits) still requires roughly $2^{112}$ classical operations—leaving Shor's quantum algorithm, not classical AI or prime-distribution proofs, as the actual existential threat to RSA.
+
 ---
 
 ## 3. Common Claims vs. Technical Realities
@@ -98,6 +111,7 @@ Rather than asking the cryptographic community to manually audit hundreds of pag
 | **"Classical computers can now break post-quantum encryption."** | **False.** Paper 1 is a *quantum* algorithm requiring large-scale fault-tolerant quantum hardware. Anthropic's work found no improvement in classical attacks on mainstream lattice cryptosystems (separate from recent slightly subexponential-time classical attacks on structured lattices linked to OpenAI's ETH refutation). |
 | **"ML-KEM and ML-DSA are broken and migration should stop."** | **False.** Under CIRG's AI-assisted cost estimates (even with assumptions favorable to the attacker), $2^{1000}$ quantum operations is far below the attack's cost for ML-KEM-512 and ML-DSA-44. Pausing PQC migration prolongs exposure to Shor's algorithm and Harvest-Now-Decrypt-Later (HNDL) attacks. |
 | **"AI solved an open problem with unverified hand-waving."** | **False.** All 132 main theorems and 190 supporting statements are machine-checked in Lean 4 and replayable via `Comparator` and `nanoda` (with documented departures in `docs/departures.md` and prose-to-Lean correspondence left for readers to verify). |
+| **"A proof of the Riemann Hypothesis breaks RSA-2048."** | **False.** RH/GRH bounds prime distribution and conditional primality/sieve heuristics, not integer factorization. Classical factoring via GNFS remains sub-exponential ($L_N[1/3, (64/9)^{1/3}]$), with the largest public RSA record at 829 bits (RSA-250). |
 | **"Lattice cryptography is uniformly weakened."** | **False.** Paper 1 exploits *structured* cyclotomic ring geometry; Papers 2–4 actually *strengthen* theoretical reductions for *unstructured* lattices. |
 
 ---
@@ -144,11 +158,13 @@ bash ../.github/scripts/comparator-check.sh
 ## 5. Timeline and Current State
 
 - **November 16, 2026:** Anthropic privately shares its lattice cryptography results with a group of cryptographers for responsible review.
+- **November 20–21, 2026:** Mathematician Levent Alpöge releases a ~17-million-line Lean 4 formal proof of the Riemann Hypothesis (and GRH) developed with an internal Claude model; the Lean FRO and Mathlib Initiative verify compilation and axiom soundness on November 21. Though unrelated to factoring, the milestone primes public expectations around AI and prime-number cryptography.
 - **November 24, 2026:** In the comment section of his *Shtetl-Optimized* post ([*I've been drinking wine in my kitchen*](https://scottaaronson.blog/?p=10362)), Scott Aaronson replies to a reader by noting unverified rumors of "Factoring in P" while cautioning that details may have been distorted—an exchange he later recounted in [*Now It Can Be Told*](https://scottaaronson.blog/?p=10405) as the RSA-2048 rumor spread on social media.
 - **November 25–29, 2026:** Speculation escalates into claims that RSA-2048 is broken, while cryptographers push back to clarify that the forthcoming work does not concern RSA.
 - **November 30, 2026:** Anthropic publicly releases the four lattice papers and Lean 4 formalizations in `anthropics/formal-math`. Simultaneously, the 21-member Cryptography Incident Review Group (`cirg.org`) publishes **Statement 1**, confirming that NIST's lattice standards ML-KEM and ML-DSA remain secure in practice.
 - **December 2, 2026:** Following responsible disclosures from frontier AI labs, the U.S. National Security Agency (NSA) publishes [its advisory urging immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) (PP-26-4956, *Immediate Actions to Push Toward Post-Quantum*), calling on National Security Systems and critical infrastructure to accelerate migration to NIST PQC / CNSA 2.0 standards. Separately, eight major technology companies—**Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle**—issue a [joint statement on post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) supporting U.S. government guidance and committing to accelerate NIST PQC migration across the internet.
-- **Current State (December 2026):** Deployed PQC standards remain intact. Cryptographers are actively studying whether Paper 1's algebraic techniques can be tightened, while governments and major cloud providers are accelerating PQC migration and diversifying post-quantum alternatives beyond structured lattices.
+- **December 5, 2026:** Anthropic and OpenAI issue a [joint cryptography statement](https://www.anthropic.com/news/joint-statement-cryptography) disclosing that unreleased models independently found pre-existing weaknesses in certain classical internet cryptography (pulling internal PQC migration forward to H1 2027), while OpenAI researchers and Scott Aaronson debunk a separate viral rumor claiming $\text{P} = \text{BQP}$.
+- **Current State (December 2026):** Deployed PQC standards and RSA-2048 remain unbroken classically. Cryptographers are actively studying whether Paper 1's algebraic techniques can be tightened, while governments and major cloud providers are accelerating PQC migration and diversifying post-quantum alternatives beyond structured lattices.
 
 ---
 
@@ -164,6 +180,8 @@ bash ../.github/scripts/comparator-check.sh
 8. [SavvyNik: The NSA Just Issued an Urgent Warning About Encryption…](https://www.youtube.com/watch?v=lpC1oMiHrYw) — Video summary covering NSA's December 2, 2026 PQC advisory and the eight-company joint statement.
 9. [NSA: Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (Dec. 2, 2026)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) — Primary NSA press release and advisory (PP-26-4956) urging immediate acceleration toward NIST PQC / CNSA 2.0 standards.
 10. [OpenAI et al.: Joint Statement on Post-Quantum Cryptography (Dec. 2, 2026)](https://openai.com/index/joint-statement-post-quantum-cryptography/) — Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backing U.S. government PQC migration guidance.
+11. [Ted Hesser Podcast: Has AI Cracked RSA? A Conversation with Len Adleman](https://www.youtube.com/watch?v=F_amnD9Hw80) — Interview with RSA co-inventor Leonard Adleman examining the late-2026 RSA-2048 rumors, the lack of any fast classical factoring algorithm after 50+ years, prime numbers, and AI-assisted formal proofs in Lean.
+12. [Boudot et al. (2020): Factorization of RSA-250 (CADO-NFS)](https://sympa.inria.fr/sympa/arc/cado-nfs/2020-02/msg00001.html) — Primary announcement of the 829-bit (250-digit) RSA-250 factorization (~2,700 CPU core-years via GNFS), the largest public RSA challenge factored to date.
 
 ---
 
