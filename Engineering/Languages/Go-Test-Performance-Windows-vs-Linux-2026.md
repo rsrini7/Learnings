@@ -380,3 +380,4 @@ If developers or CI pipelines cannot refactor legacy tests immediately, running 
 - [TypeScript-Rust-Port-TSRS-Architecture-Nov-2026](TypeScript-Rust-Port-TSRS-Architecture-Nov-2026.md) — Analyzes compiler performance, process memory footprint, and toolchain porting trade-offs.
 - [PHP-Migration-Static-React-Java-And-Go](../Architecture/PHP-Migration-Static-React-Java-And-Go-Oct-2026.md) — Enterprise migration patterns, CLI toolchain harnesses, and CLI automation pipelines.
 - [AI-Coding-Loops](../../AI-ML/Agents/development/AI-Coding-Loops.md) — Fast feedback loops in developer agent harnesses and test execution latency constraints.
+- [Desktop-Linux-OEM-Enablement-And-OS-Migration-2026](../Linux/Desktop-Linux-OEM-Enablement-And-OS-Migration-2026.md) — OEM Ubuntu 26.04 LTS hardware enablement, kernel/Mesa stack modernization, and Windows-to-Linux migration realities.

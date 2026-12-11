@@ -51,6 +51,9 @@ Deep dives into high-throughput backend systems, modern runtime internals, distr
 - [Java 25 vs Go 1.25 Performance Analysis 2026](Languages/comparisons/Java-25-vs-Go-1.25-Performance-Analysis-2026.md)
 - [Rust vs C Systems Programming And Memory Safety 2026](Languages/comparisons/Rust-vs-C-Systems-Programming-And-Memory-Safety-2026.md)
 
+## 🐧 Linux & Desktop Systems
+- [Desktop Linux OEM Enablement And OS Migration 2026](Linux/Desktop-Linux-OEM-Enablement-And-OS-Migration-2026.md)
+
 ---
 
 [← Back to Root Hub](../README.md) · [📖 Complete Repository Index](../INDEX.md)

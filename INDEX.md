@@ -13,7 +13,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 ## 📑 Quick Jump by Domain
 
 - [🧠 AI & Machine Learning](#ai-ml) (131 articles)
-- [☁️ Software Engineering](#engineering) (25 articles)
+- [☁️ Software Engineering](#engineering) (26 articles)
 - [⛓️ Blockchain & DLT](#blockchain) (17 articles)
 - [⚛️ Quantum Computing](#quantumcomputing) (6 articles)
 - [📄 Research Papers](#papers) (19 articles)
@@ -275,6 +275,9 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [Go SIMD vs NumPy vs Java Vector API 2026](Engineering/Languages/comparisons/Go-SIMD-vs-NumPy-vs-Java-Vector-API-2026.md)
 - [Java 25 vs Go 1.25 Performance Analysis 2026](Engineering/Languages/comparisons/Java-25-vs-Go-1.25-Performance-Analysis-2026.md)
 - [Rust vs C Systems Programming And Memory Safety 2026](Engineering/Languages/comparisons/Rust-vs-C-Systems-Programming-And-Memory-Safety-2026.md)
+
+### 🐧 Linux & Desktop Systems
+- [Desktop Linux OEM Enablement And OS Migration 2026](Engineering/Linux/Desktop-Linux-OEM-Enablement-And-OS-Migration-2026.md)
 
 
 [↑ Back to Quick Jump](#quick-jump) · [← Back to Root Hub](README.md)

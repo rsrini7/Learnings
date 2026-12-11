@@ -13,7 +13,7 @@ Explore focused technical hubs with dedicated roadmaps, architecture diagrams, a
 | Domain | Hub | Scope / Focus | Articles |
 |:---|:---|:---|:---:|
 | 🧠 **AI & Machine Learning** | [AI-ML/README.md](AI-ML/README.md) | Autonomous agents, scalar autograd (microGPT), KV caching, prompt tokenomics, multimodal RAG, and MCP protocols. | 131 |
-| ☁️ **Software Engineering** | [Engineering/README.md](Engineering/README.md) | High-scale systems (1M RPS), HTTP QUERY (RFC 10008), JVM internals (Babylon & Panama), and Kafka 4.0 KRaft. | 25 |
+| ☁️ **Software Engineering** | [Engineering/README.md](Engineering/README.md) | High-scale systems (1M RPS), HTTP QUERY (RFC 10008), JVM internals (Babylon & Panama), and Kafka 4.0 KRaft. | 26 |
 | ⛓️ **Blockchain & DLT** | [Blockchain/README.md](Blockchain/README.md) | Ethereum L1/L2, RWA tokenization rails (ERC-20/721/1400), Hardhat testnets, and macro crypto cycles. | 17 |
 | ⚛️ **Quantum Computing** | [QuantumComputing/README.md](QuantumComputing/README.md) | Qubit state mechanics, Bloch sphere geometry, Google Willow benchmarks, and post-quantum cryptography. | 6 |
 | 📄 **Research Papers** | [Papers/README.md](Papers/README.md) | DeepSeek-V3/R1 co-design (MLA, DualPipe), recursive reasoning models, and VL-JEPA vision. | 19 |
@@ -24,7 +24,7 @@ Explore focused technical hubs with dedicated roadmaps, architecture diagrams, a
 | 💼 **Finance & Tax Compliance** | [Finance/README.md](Finance/README.md) | Personal finance, cross-border tax compliance, statutory disclosure schemes (FADS 2026), and regulatory workflows. | 2 |
 
 > 📖 **Prefer a single-page list for searching?**  
-> Open the **[Complete Repository Index (INDEX.md)](INDEX.md)** to browse or search (`Ctrl+F` / `Cmd+F`) all 335 articles across all domains.
+> Open the **[Complete Repository Index (INDEX.md)](INDEX.md)** to browse or search (`Ctrl+F` / `Cmd+F`) all 336 articles across all domains.
 
 ---
 
@@ -68,7 +68,7 @@ Learnings/
 │   ├── Tabular-ML/              # Tabular / structured-data models
 │   └── Algorithms/              # Recommendation algorithms
 │
-├── Engineering/                 # Software Engineering (25 articles)
+├── Engineering/                 # Software Engineering (26 articles)
 │   ├── Architecture/            # System design, scaling, RFCs
 │   ├── JVM/                     # Java, Panama, Babylon, JDWP
 │   ├── Databases/               # Graph DB, PostgreSQL

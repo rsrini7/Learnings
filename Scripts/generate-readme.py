@@ -248,6 +248,7 @@ def build_engineering_content(rel_to='.', emitted=None, h_offset=0):
         'Middleware': '📞 Middleware',
         'Cloud': '☁️ Cloud',
         'Languages': '💻 Languages',
+        'Linux': '🐧 Linux & Desktop Systems',
     }
     eng_discovered = list_subdirs('Engineering')
     for folder in ([f for f in eng_sections if f in eng_discovered] +
