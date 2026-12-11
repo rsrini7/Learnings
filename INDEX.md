@@ -19,7 +19,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [📄 Research Papers](#papers) (19 articles)
 - [🛠️ Development Setup](#devsetup) (8 articles)
 - [✍️ Content Creation](#content) (43 articles)
-- [📰 News & Updates](#news) (79 articles)
+- [📰 News & Updates](#news) (80 articles)
 - [📚 References & Guides](#references) (3 articles)
 - [💼 Finance & Tax Compliance](#finance) (2 articles)
 
@@ -509,6 +509,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [GitLab Regex Compiler RCE Oct 2026](News/Security/GitLab-Regex-Compiler-RCE-Oct-2026.md)
 - [Grok Build Passive DNS Data Exposure Nov 2026](News/Security/Grok-Build-Passive-DNS-Data-Exposure-Nov-2026.md)
 - [HTTP Egress Credential Proxies Vs MCP Gateways Nov 2026](News/Security/HTTP-Egress-Credential-Proxies-Vs-MCP-Gateways-Nov-2026.md)
+- [HashiCorp CI Bot Compromise And HCP Terraform Outage Dec 2026](News/Security/HashiCorp-CI-Bot-Compromise-And-HCP-Terraform-Outage-Dec-2026.md)
 - [India Spam Calls DND And TRAI Enforcement Oct 2026](News/Security/India-Spam-Calls-DND-And-TRAI-Enforcement-Oct-2026.md)
 - [Java4Shell OpenJDK Base64 AVX512 RCE CVE 2026 114938 Nov 2026](News/Security/Java4Shell-OpenJDK-Base64-AVX512-RCE-CVE-2026-114938-Nov-2026.md)
 - [Linux Kernel ZDI Public Reports KSMBD Oct 2026](News/Security/Linux-Kernel-ZDI-Public-Reports-KSMBD-Oct-2026.md)

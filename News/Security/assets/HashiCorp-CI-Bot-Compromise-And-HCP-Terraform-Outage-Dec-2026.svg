@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 740" width="100%" height="auto" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, monospace">
+  <defs>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="740" rx="12" fill="#0b0f19"/>
+
+  <!-- Header -->
+  <text x="40" y="44" font-size="21" font-weight="700" fill="#f8fafc">HashiCorp CI Bot Compromise &amp; HCP Terraform Incident (HCSEC-2026-64)</text>
+  <text x="40" y="68" font-size="13" fill="#94a3b8">Dec 5–11, 2026: Adaptive GitHub Actions exfiltration, signing credential exposure, and SaaS containment</text>
+
+  <!-- Phase 1: Initial Access -->
+  <rect x="40" y="96" width="320" height="190" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+  <text x="58" y="122" font-size="14" font-weight="700" fill="#f87171">1. Machine-User Account Hijack</text>
+  <text x="58" y="146" font-size="12" fill="#e2e8f0">Compromised long-lived GitHub bots:</text>
+  <text x="58" y="168" font-size="11.5" fill="#38bdf8">&#x2022; hc-github-team-secure-vault-core</text>
+  <text x="58" y="186" font-size="11.5" fill="#38bdf8">&#x2022; hashibot-web</text>
+  <text x="58" y="210" font-size="11.5" fill="#94a3b8">Anomalous @ibm.com commit author</text>
+  <text x="58" y="228" font-size="11.5" fill="#94a3b8">emails pushed 34 commits across</text>
+  <text x="58" y="246" font-size="11.5" fill="#94a3b8">12 public HashiCorp repositories.</text>
+  <text x="58" y="268" font-size="11" fill="#fbbf24">Default &amp; release branches untouched</text>
+
+  <!-- Phase 2: Adaptive 80-Min CI Attack -->
+  <rect x="400" y="96" width="340" height="190" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="418" y="122" font-size="14" font-weight="700" fill="#fbbf24">2. Seven Payloads in 80 Minutes</text>
+  <text x="418" y="146" font-size="11.5" fill="#e2e8f0">&#x2022; Wave 1: Tunnel POST (app.lhr.life)</text>
+  <text x="418" y="165" font-size="11.5" fill="#e2e8f0">&#x2022; Wave 2: OIDC mint + Go init() test</text>
+  <text x="430" y="182" font-size="11" fill="#94a3b8">Bypassed workflow-zizmor via PR tests</text>
+  <text x="418" y="201" font-size="11.5" fill="#e2e8f0">&#x2022; Wave 3: Self-hosted &amp; CI Vault probe</text>
+  <text x="418" y="220" font-size="11.5" fill="#e2e8f0">&#x2022; Canary: "echo hello" approval check</text>
+  <text x="418" y="239" font-size="11.5" fill="#e2e8f0">&#x2022; Pivot: Base64/hex logs &amp; artifacts</text>
+  <text x="418" y="258" font-size="11.5" fill="#e2e8f0">&#x2022; Reuse: vault-enterprise secrets:inherit</text>
+
+  <!-- Phase 3: Exfiltrated Credentials -->
+  <rect x="780" y="96" width="300" height="190" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="798" y="122" font-size="14" font-weight="700" fill="#38bdf8">3. CI Secrets Exposed (6+ Repos)</text>
+  <text x="798" y="146" font-size="11.5" fill="#e2e8f0">&#x2022; HC_RELEASES_KEY_PROD / STAGING</text>
+  <text x="798" y="166" font-size="11.5" fill="#e2e8f0">&#x2022; SIGNORE_CLIENT_ID / SECRET</text>
+  <text x="798" y="186" font-size="11.5" fill="#e2e8f0">&#x2022; Terraform Registry sync tokens</text>
+  <text x="798" y="206" font-size="11.5" fill="#e2e8f0">&#x2022; Artifactory &amp; GitHub tokens</text>
+  <text x="798" y="226" font-size="11.5" fill="#e2e8f0">&#x2022; Vercel dev-portal API token</text>
+  <text x="798" y="250" font-size="11" fill="#4ade80">Root key Signore1: no exfiltration</text>
+  <text x="798" y="266" font-size="11" fill="#4ade80">evidence found (Dec 8 HCSEC update)</text>
+
+  <!-- Connectors Phase 1 -> 2 -> 3 -->
+  <line x1="360" y1="191" x2="394" y2="191" stroke="#f87171" stroke-width="2" marker-end="url(#arrow-red)"/>
+  <line x1="740" y1="191" x2="774" y2="191" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)"/>
+
+  <!-- Middle Row: Blast Radius & Containment -->
+  <rect x="40" y="330" width="500" height="175" rx="10" fill="#111827" stroke="#f87171" stroke-width="1.5"/>
+  <text x="58" y="356" font-size="14" font-weight="700" fill="#f87171">4. Escalation to HCP Terraform (Dec 9)</text>
+  <text x="58" y="380" font-size="12" fill="#e2e8f0">Unauthorized access detected in hosted HCP Terraform</text>
+  <text x="58" y="398" font-size="12" fill="#e2e8f0">(Terraform Cloud) &amp; HCP Waypoint environments.</text>
+  <text x="58" y="424" font-size="11.5" fill="#fbbf24">&#x2022; Full SaaS suspension: API, UI, and remote runs halted</text>
+  <text x="58" y="444" font-size="11.5" fill="#e2e8f0">&#x2022; Small subset of impacted customers notified directly</text>
+  <text x="58" y="464" font-size="11.5" fill="#94a3b8">&#x2022; Services remained offline through Dec 11 for hardening</text>
+  <text x="58" y="484" font-size="11.5" fill="#4ade80">&#x2022; Self-managed Vault/Terraform/Consul: out of scope</text>
+
+  <rect x="580" y="330" width="500" height="175" rx="10" fill="#111827" stroke="#4ade80" stroke-width="1.5"/>
+  <text x="598" y="356" font-size="14" font-weight="700" fill="#4ade80">5. Release Integrity &amp; Verification Status</text>
+  <text x="598" y="380" font-size="12" fill="#e2e8f0">HashiCorp forensic validation (Dec 7–11, 2026):</text>
+  <text x="598" y="404" font-size="11.5" fill="#e2e8f0">&#x2022; No unauthorized release signing recorded Dec 4–8</text>
+  <text x="598" y="424" font-size="11.5" fill="#e2e8f0">&#x2022; Vault Community/Enterprise binaries verified intact</text>
+  <text x="598" y="444" font-size="11.5" fill="#e2e8f0">&#x2022; AWS, Azure, GCP provider releases verified authentic</text>
+  <text x="598" y="464" font-size="11.5" fill="#e2e8f0">&#x2022; New releases restricted during credential rotation</text>
+  <text x="598" y="484" font-size="11.5" fill="#38bdf8">&#x2022; 30 HashiCorp GitHub Actions: 0 tag/SHA tampering</text>
+
+  <!-- Vertical Connectors from Phase 3 -->
+  <path d="M 930 286 L 930 308 L 290 308 L 290 324" fill="none" stroke="#f87171" stroke-width="1.8" marker-end="url(#arrow-red)"/>
+  <line x1="830" y1="286" x2="830" y2="324" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+
+  <!-- Bottom Row: Defender Blueprint -->
+  <rect x="40" y="540" width="1040" height="165" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="58" y="566" font-size="14" font-weight="700" fill="#38bdf8">6. Defender Mitigation &amp; CI/CD Hardening Controls</text>
+
+  <text x="58" y="594" font-size="12" font-weight="700" fill="#f8fafc">Dependency &amp; Artifact Safety</text>
+  <text x="58" y="614" font-size="11.5" fill="#94a3b8">&#x2022; Pin pre-Dec 5 versions in .terraform.lock.hcl</text>
+  <text x="58" y="634" font-size="11.5" fill="#94a3b8">&#x2022; Pause Dependabot / Renovate / init -upgrade</text>
+  <text x="58" y="654" font-size="11.5" fill="#94a3b8">&#x2022; Pin GitHub Actions to full 40-char commit SHAs</text>
+  <text x="58" y="674" font-size="11.5" fill="#94a3b8">&#x2022; Use -lockfile=readonly in CI Terraform runs</text>
+
+  <text x="415" y="594" font-size="12" font-weight="700" fill="#f8fafc">CI/CD &amp; Identity Isolation</text>
+  <text x="415" y="614" font-size="11.5" fill="#94a3b8">&#x2022; Replace machine-user PATs with GitHub Apps</text>
+  <text x="415" y="634" font-size="11.5" fill="#94a3b8">&#x2022; Enforce egress allowlists (e.g. Harden-Runner)</text>
+  <text x="415" y="654" font-size="11.5" fill="#94a3b8">&#x2022; Block PR workflow runs from untrusted bots</text>
+  <text x="415" y="674" font-size="11.5" fill="#94a3b8">&#x2022; Rotate cloud &amp; HCP workspace credentials</text>
+
+  <text x="765" y="594" font-size="12" font-weight="700" fill="#f8fafc">Detection &amp; IOC Hunting</text>
+  <text x="765" y="614" font-size="11.5" fill="#94a3b8">&#x2022; Alert on anomalous commit author emails</text>
+  <text x="765" y="634" font-size="11.5" fill="#94a3b8">&#x2022; Audit Go test init() hooks in PR diffs</text>
+  <text x="765" y="654" font-size="11.5" fill="#94a3b8">&#x2022; Hunt IPs: 154.192.25.245, 32.197.127.15</text>
+  <text x="765" y="674" font-size="11.5" fill="#94a3b8">&#x2022; Hunt domains: euploading.com, app.lhr.life</text>
+</svg>
