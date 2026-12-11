@@ -288,6 +288,7 @@ Follow-up sources: [LiveOverflow: php2shell 24 hours later](https://www.youtube.
 ---
 
 **Related:**
+- [NemesIIS: ASP.NET Dynamic Compilation RCE (CVE-2026-142748)](NemesIIS-ASPNET-Compilation-RCE-CVE-2026-142748-Dec-2026.md) — Compare another internet-facing web runtime RCE (`ASP.NET` `CodeDom` injection) and AI-assisted vulnerability discovery.
 - [Java4Shell: OpenJDK Base64 Intrinsic RCE](Java4Shell-OpenJDK-Base64-AVX512-RCE-CVE-2026-114938-Nov-2026.md) — Follow-up research by Calif disclosing an AVX-512 SIMD memory corruption and Remote Heap Feng Shui RCE in OpenJDK.
 - [Ubuntu Server and CVE-2026-98432](Ubuntu-Server-CVE-2026-98432-Kernel-UAF-And-Patch-Lag-Nov-2026.md) — Compare application-layer Use-After-Free and ASLR bypasses with an unauthenticated kernel TCP option race condition.
 - [Linux Kernel ZDI Public Reports](Linux-Kernel-ZDI-Public-Reports-KSMBD-Oct-2026.md) — Separate same-week kernel disclosures; distinguish reported RCE impact from demonstrated memory corruption.
