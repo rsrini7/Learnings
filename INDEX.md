@@ -21,7 +21,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [✍️ Content Creation](#content) (43 articles)
 - [📰 News & Updates](#news) (79 articles)
 - [📚 References & Guides](#references) (3 articles)
-- [💼 Finance & Tax Compliance](#finance) (1 articles)
+- [💼 Finance & Tax Compliance](#finance) (2 articles)
 
 ---
 
@@ -609,6 +609,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 
 [📂 Open Dedicated Domain Hub (Finance/README.md)](Finance/README.md)
 
+- [BESCOM Ownership Transfer Workflow Guide 2026](Finance/BESCOM-Ownership-Transfer-Workflow-Guide-2026.md)
 - [FADS 2026 Disclosure Workflow Guide](Finance/FADS-2026-Disclosure-Workflow-Guide.md)
 
 

@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 790" width="1200" height="790" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8" />
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24" />
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399" />
+    </marker>
+  </defs>
+
+  
+  <rect width="1200" height="790" fill="url(#bgGrad)" rx="12" />
+  <rect x="12" y="12" width="1176" height="766" fill="none" stroke="#1E293B" stroke-width="2" rx="10" />
+
+  
+  <rect x="40" y="28" width="1120" height="78" rx="10" fill="url(#headerGrad)" stroke="#334155" stroke-width="1.5" />
+  <text x="64" y="61" fill="#F8FAFC" font-size="21" font-weight="700" letter-spacing="0.2">BESCOM Online Ownership &amp; Name Transfer Architecture (Bengaluru)</text>
+  <text x="64" y="87" fill="#94A3B8" font-size="13.5">End-to-End DIY Lifecycle (With EPID vs. Without EPID) · Cost Optimization · Portal Glitch Recovery</text>
+
+  
+  <rect x="860" y="43" width="276" height="48" rx="8" fill="#064E3B" stroke="#10B981" stroke-width="1.5" />
+  <text x="998" y="63" fill="#6EE7B7" font-size="12" font-weight="700" text-anchor="middle">100% DIY COST: ₹1,294 TOTAL</text>
+  <text x="998" y="81" fill="#A7F3D0" font-size="11.5" text-anchor="middle">Saves ₹2,700–₹3,700+ vs. Broker + 2-MMD</text>
+
+  
+  
+  <rect x="40" y="128" width="356" height="154" rx="10" fill="#111827" stroke="#38BDF8" stroke-width="1.5" />
+  <rect x="40" y="128" width="356" height="32" rx="10" fill="#0C4A6E" />
+  <text x="56" y="149" fill="#E0F2FE" font-size="13" font-weight="700">STAGE 0 · Prerequisites &amp; Zero-Dues Gate</text>
+  <text x="56" y="180" fill="#E2E8F0" font-size="12.5">• Pay pending bill → verify <tspan fill="#34D399" font-weight="600">Due Amount = ₹0</tspan></text>
+  <text x="56" y="201" fill="#CBD5E1" font-size="12">• BBPS payments take 2–3 working days to sync</text>
+  <text x="56" y="222" fill="#CBD5E1" font-size="12">• Unlock PDFs &amp; Ghostscript compress <tspan fill="#38BDF8" font-weight="600">&lt; 4 MB</tspan></text>
+  <text x="56" y="243" fill="#CBD5E1" font-size="12">• Desktop Chrome + allow pop-ups on <tspan fill="#F8FAFC" font-weight="600">www.</tspan></text>
+  <text x="56" y="264" fill="#94A3B8" font-size="11.5">Docs: PAN (Non-Aadhaar), Sale Deed/e-Khata, NOC</text>
+
+  
+  <line x1="396" y1="205" x2="417" y2="205" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowBlue)" />
+
+  
+  <rect x="421" y="128" width="356" height="154" rx="10" fill="#111827" stroke="#38BDF8" stroke-width="1.5" />
+  <rect x="421" y="128" width="356" height="32" rx="10" fill="#0C4A6E" />
+  <text x="437" y="149" fill="#E0F2FE" font-size="13" font-weight="700">STAGE 1 · Auth &amp; Master Account Isolation</text>
+  <text x="437" y="180" fill="#E2E8F0" font-size="12.5">• Log in on <tspan fill="#38BDF8" font-weight="600">www.bescom.co.in</tspan> (keep www.)</text>
+  <text x="437" y="201" fill="#FBBF24" font-size="12" font-weight="600">• Trap: Builder master profile holds 300+ meters</text>
+  <text x="437" y="222" fill="#CBD5E1" font-size="12">• Switch dropdown from builder ID to <tspan fill="#34D399" font-weight="600">Flat 10-digit ID</tspan></text>
+  <text x="437" y="243" fill="#CBD5E1" font-size="12">• Broken Forgot-Password mailer → email IT desk:</text>
+  <text x="437" y="264" fill="#94A3B8" font-size="11.5">  helpline@bescom.co.in (attach Bill + e-Khata)</text>
+
+  
+  <line x1="777" y1="205" x2="798" y2="205" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowBlue)" />
+
+  
+  <rect x="802" y="128" width="358" height="154" rx="10" fill="#111827" stroke="#38BDF8" stroke-width="1.5" />
+  <rect x="802" y="128" width="358" height="32" rx="10" fill="#0C4A6E" />
+  <text x="818" y="149" fill="#E0F2FE" font-size="13" font-weight="700">STAGE 2 · UIDAI Aadhaar eKYC Execution</text>
+  <text x="818" y="180" fill="#E2E8F0" font-size="12.5">• Click <tspan fill="#38BDF8" font-weight="600">FOR Ekyc verification</tspan> → Aadhaar OTP</text>
+  <text x="818" y="201" fill="#CBD5E1" font-size="12">• Joint owners: use primary applicant on Sale Deed</text>
+  <text x="818" y="222" fill="#FBBF24" font-size="12" font-weight="600">• Glitch: OTP redirects to blank non-www page</text>
+  <text x="818" y="243" fill="#CBD5E1" font-size="12">• Fix: Return to <tspan fill="#F8FAFC" font-weight="600">www.</tspan> tab → enter last 4 Aadhaar</text>
+  <text x="818" y="264" fill="#34D399" font-size="11.5" font-weight="600">  digits → click Fetch Ekyc to load verified KYC</text>
+
+  
+  <path d="M 981 282 L 981 295 L 312 295 L 312 306" fill="none" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrowBlue)" />
+  <path d="M 981 282 L 981 295 L 887 295 L 887 306" fill="none" stroke="#FBBF24" stroke-width="1.8" marker-end="url(#arrowAmber)" />
+
+  
+  
+  <rect x="40" y="310" width="545" height="178" rx="10" fill="#111827" stroke="#38BDF8" stroke-width="1.5" />
+  <rect x="40" y="310" width="545" height="32" rx="10" fill="#1E3A8A" />
+  <text x="56" y="331" fill="#DBEAFE" font-size="13" font-weight="700">STAGE 3A · Path A: Name Change With EPID (Automated GBA Sync)</text>
+  <text x="56" y="361" fill="#E2E8F0" font-size="12.5">• <tspan fill="#FBBF24" font-weight="600">Status Note:</tspan> Periodically disabled by BESCOM during portal maintenance</text>
+  <text x="56" y="382" fill="#CBD5E1" font-size="12">• Enter 10-digit GBA / BBMP <tspan fill="#38BDF8" font-weight="600">EPID</tspan> → auto-populates owner name &amp; property details</text>
+  <text x="56" y="403" fill="#CBD5E1" font-size="12">• Upload 1 non-Aadhaar ID Proof (PAN / Voter ID / DL) &amp; pay <tspan fill="#34D399" font-weight="600">₹100</tspan> processing fee</text>
+  <text x="56" y="424" fill="#CBD5E1" font-size="12">• <tspan fill="#34D399" font-weight="600">No Officer Hold:</tspan> Unlocks ₹1,194 e-Stamp &amp; final Aadhaar e-Sign immediately</text>
+  <text x="56" y="445" fill="#CBD5E1" font-size="12">• Automatically transfers 2-MMD security deposit via linked e-Khata title</text>
+  <text x="56" y="468" fill="#93C5FD" font-size="11.5" font-weight="600">Turnaround: Same-day completion (~20–30 minutes end-to-end)</text>
+
+  
+  <rect x="615" y="310" width="545" height="178" rx="10" fill="#111827" stroke="#FBBF24" stroke-width="1.5" />
+  <rect x="615" y="310" width="545" height="32" rx="10" fill="#78350F" />
+  <text x="631" y="331" fill="#FEF3C7" font-size="13" font-weight="700">STAGE 3B · Path B: Name Change Without EPID (Standard Fallback)</text>
+  <text x="631" y="361" fill="#E2E8F0" font-size="12.5">• Set <tspan fill="#34D399" font-weight="600">Transfer Existing Deposit (2-MMD) = Yes</tspan> (saves ₹3k–₹8k+ fresh deposit)</text>
+  <text x="631" y="382" fill="#CBD5E1" font-size="12">• Reason field: <tspan fill="#FBBF24" font-weight="600">Alphabets &amp; spaces ONLY</tspan> (no digits/hyphens, e.g., B block flat)</text>
+  <text x="631" y="403" fill="#CBD5E1" font-size="12">• Upload 3 PDFs (≤4 MB total): <tspan fill="#F8FAFC">PAN (No Aadhaar)</tspan> + <tspan fill="#F8FAFC">Sale Deed/e-Khata</tspan> + <tspan fill="#F8FAFC">Builder NOC</tspan></text>
+  <text x="631" y="424" fill="#CBD5E1" font-size="12">• Pay <tspan fill="#34D399" font-weight="600">₹100</tspan> fee → record SMS Request ID (ignore frozen post-payment spinner)</text>
+  <text x="631" y="445" fill="#FBBF24" font-size="12" font-weight="600">• Sub-Division Officer (AEE) Verification: 7–15 working days before e-Sign unlocks</text>
+  <text x="631" y="468" fill="#FDE68A" font-size="11.5" font-weight="600">Tip: Blank Document Status column is normal if filename shows next to Choose File</text>
+
+  
+  <path d="M 312 488 L 312 502 L 218 502 L 218 516" fill="none" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrowBlue)" />
+  <path d="M 887 488 L 887 502 L 218 502 L 218 516" fill="none" stroke="#FBBF24" stroke-width="1.8" marker-end="url(#arrowAmber)" />
+
+  
+  
+  <rect x="40" y="520" width="356" height="146" rx="10" fill="#111827" stroke="#34D399" stroke-width="1.5" />
+  <rect x="40" y="520" width="356" height="32" rx="10" fill="#065F46" />
+  <text x="56" y="541" fill="#D1FAE5" font-size="13" font-weight="700">STAGE 4 · Resume &amp; ₹1,194 e-Stamp Duty</text>
+  <text x="56" y="571" fill="#E2E8F0" font-size="12.5">• Open <tspan fill="#34D399" font-weight="600">Track Name Change</tspan> (not Track Complaints)</text>
+  <text x="56" y="592" fill="#CBD5E1" font-size="12">• Enter SMS <tspan fill="#F8FAFC" font-weight="600">Request ID</tspan> + 10-digit Account ID</text>
+  <text x="56" y="613" fill="#CBD5E1" font-size="12">• Preview Power Supply Agreement (Form 13)</text>
+  <text x="56" y="634" fill="#CBD5E1" font-size="12">  &amp; Indemnity Bond → Pay <tspan fill="#34D399" font-weight="600">₹1,194</tspan> via BillDesk</text>
+  <text x="56" y="654" fill="#94A3B8" font-size="11.5">Save Submitted Form, Demand Letter &amp; ₹100 PDFs</text>
+
+  
+  <line x1="396" y1="593" x2="417" y2="593" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)" />
+
+  
+  <rect x="421" y="520" width="356" height="146" rx="10" fill="#111827" stroke="#34D399" stroke-width="1.5" />
+  <rect x="421" y="520" width="356" height="32" rx="10" fill="#065F46" />
+  <text x="437" y="541" fill="#D1FAE5" font-size="13" font-weight="700">STAGE 5 · Final Aadhaar OTP e-Sign</text>
+  <text x="437" y="571" fill="#E2E8F0" font-size="12.5">• Complete <tspan fill="#34D399" font-weight="600">Aadhaar e-Sign</tspan> pop-up via 6-digit OTP</text>
+  <text x="437" y="592" fill="#CBD5E1" font-size="12">• Digitally executes both Form 13 &amp; Indemnity Bond</text>
+  <text x="437" y="613" fill="#FBBF24" font-size="12" font-weight="600">• Glitch: Blank screen / logout after OTP submit</text>
+  <text x="437" y="634" fill="#CBD5E1" font-size="12">• Fix: Click portal Back button or reopen Request ID</text>
+  <text x="437" y="654" fill="#94A3B8" font-size="11.5">  in Track Name Change on www.bescom.co.in</text>
+
+  
+  <line x1="777" y1="593" x2="798" y2="593" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)" />
+
+  
+  <rect x="802" y="520" width="358" height="146" rx="10" fill="#111827" stroke="#34D399" stroke-width="1.5" />
+  <rect x="802" y="520" width="358" height="32" rx="10" fill="#065F46" />
+  <text x="818" y="541" fill="#D1FAE5" font-size="13" font-weight="700">STAGE 6 · Official Memorandum &amp; Audit</text>
+  <text x="818" y="571" fill="#E2E8F0" font-size="12.5">• Download <tspan fill="#34D399" font-weight="600">e-Signed Agreements</tspan> &amp; <tspan fill="#34D399" font-weight="600">Official Memo (OM)</tspan></text>
+  <text x="818" y="592" fill="#CBD5E1" font-size="12">• Dashboard header caches builder name until next bill</text>
+  <text x="818" y="613" fill="#CBD5E1" font-size="12">• Verify live ledger immediately via unauthenticated</text>
+  <text x="818" y="634" fill="#38BDF8" font-size="12" font-weight="600">  Quick Pay / View Bill → enter 10-digit Account ID</text>
+  <text x="818" y="654" fill="#94A3B8" font-size="11.5">2-MMD security deposit transfers automatically</text>
+
+  
+  <rect x="40" y="688" width="356" height="72" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1" />
+  <text x="56" y="711" fill="#34D399" font-size="12.5" font-weight="700">💰 Direct Fee Savings: ₹2,700 – ₹3,700+</text>
+  <text x="56" y="731" fill="#CBD5E1" font-size="11.5">Pay ₹100 + ₹1,194 online instead of ₹4,000–₹5,000</text>
+  <text x="56" y="748" fill="#94A3B8" font-size="11.5">to agents, stamp vendors, or notary middlemen.</text>
+
+  <rect x="421" y="688" width="356" height="72" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1" />
+  <text x="437" y="711" fill="#38BDF8" font-size="12.5" font-weight="700">🛡️ Deposit Retention: Saves ₹3,000 – ₹8,000+</text>
+  <text x="437" y="731" fill="#CBD5E1" font-size="11.5">Select 2-MMD Transfer = Yes + attach Builder NOC</text>
+  <text x="437" y="748" fill="#94A3B8" font-size="11.5">so BESCOM does not bill a fresh security deposit.</text>
+
+  <rect x="802" y="688" width="358" height="72" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1" />
+  <text x="818" y="711" fill="#FBBF24" font-size="12.5" font-weight="700">⚡ Golden Portal Rules</text>
+  <text x="818" y="731" fill="#CBD5E1" font-size="11.5">Keep www. in URL · Never upload Aadhaar in ID slot ·</text>
+  <text x="818" y="748" fill="#94A3B8" font-size="11.5">Resume via Track Name Change using SMS Request ID.</text>
+</svg>

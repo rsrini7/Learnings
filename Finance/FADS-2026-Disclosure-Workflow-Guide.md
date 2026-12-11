@@ -202,6 +202,7 @@ Under [Section 133 of the Finance Act, 2026](https://egazette.gov.in/WriteReadDa
 ---
 
 **Related:**
+- [BESCOM-Ownership-Transfer-Workflow-Guide-2026](BESCOM-Ownership-Transfer-Workflow-Guide-2026.md) — Indian statutory utility portal workflow (`₹100` + `₹1,194` e-Stamp), Aadhaar eKYC/e-Sign execution, and session-drop troubleshooting.
 - [Passkeys-WebAuthn-Authentication-And-Security-2026](../References/Passkeys-WebAuthn-Authentication-And-Security-2026.md) — Modern authentication, session boundary, and credential security models relevant to high-assurance portal logins.
 - [EMudhra-Weak-CA-Keys-And-PKI-Trust-Oct-2026](../News/Security/EMudhra-Weak-CA-Keys-And-PKI-Trust-Oct-2026.md) — Indian PKI trust anchor and digital signature certificate infrastructure context.
 - [AI-Blockchain-and-the-Hidden-Frictions-of-Real-World-Asset-Tokenization](../Blockchain/enterprise/AI-Blockchain-and-the-Hidden-Frictions-of-Real-World-Asset-Tokenization.md) — Cross-border asset reporting, compliance, and settlement friction comparisons.

@@ -14,6 +14,7 @@ Structured guides and architectural troubleshooting blueprints for personal fina
 
 ## 📑 Articles & Subcategories
 
+- [BESCOM Ownership Transfer Workflow Guide 2026](BESCOM-Ownership-Transfer-Workflow-Guide-2026.md)
 - [FADS 2026 Disclosure Workflow Guide](FADS-2026-Disclosure-Workflow-Guide.md)
 
 ---
