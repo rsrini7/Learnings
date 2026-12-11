@@ -75,6 +75,7 @@ While BESCOM offers an automated **With EPID** flow linked to the Greater Bengal
           -sOutputFile=SaleDeed_Final.pdf SaleDeedOriginal.pdf
        ```
 3. **Browser Setup:** Use **Google Chrome on a laptop/desktop** (mobile browsers break e-Sign pop-ups) and **disable pop-up blockers** for both `www.bescom.co.in` and `bescom.co.in`.
+4. **Create a Dedicated Google Drive Folder for This Transfer:** Keep all source documents (PAN, compressed Sale Deed / e-Khata, Builder NOC, latest BESCOM bill) and every newly downloaded portal artifact (`₹100` Payment Receipt, Submitted Form, Demand Letter, `₹1,194` e-Stamp Receipt, e-Signed Agreements, and Official Memorandum) in a single organized Google Drive folder (e.g., `Property/BESCOM-Ownership-Transfer-<FlatNo>/`). Having everything in one cloud folder makes it trivial to resume after the 7–15 working day wait, print documents if an AEE sub-division escalation is needed, or produce proof for future resale/tax audits.
 
 ### Stage 1 — Portal Login & Builder Master Account Isolation
 
@@ -96,10 +97,21 @@ While BESCOM offers an automated **With EPID** flow linked to the Greater Bengal
    - **Specify Reason:** Use **only alphabets, spaces, `.`, `,`, and `'`** (e.g., `Purchased B block flat via registered Sale Deed`). Numbers and hyphens will fail validation.
 5. **Attach Documents & Submit:** Upload your non-Aadhaar ID Proof, Property Document, and NOC (keeping total size **≤ 4 MB** and preferring PDFs), tick both undertaking checkboxes, and click **Submit**.
 
-### Stage 3 — Initial Fee Payment (`₹100`) & Request ID Capture
+### Stage 3 — Initial Fee Payment (`₹100`) & Downloading the 3 Core Artifacts
 
-1. Complete the **₹100** application processing fee via BillDesk.
-2. **Immediately save the PDF receipt** and record the **Request ID** sent via BESCOM SMS (`Ownership Change application with Request ID <ID> is created for BESCOM Acc.ID <Account_ID>`).
+1. **Wait Patiently on the Same Tab After Clicking `Submit`:**
+   - Do **not** refresh the page, click Back, or open another tab while the submission processes.
+   - Sometimes BESCOM displays an on-page `Loading...` overlay, while at other times **the page appears completely static with no visible spinner—the only indicator that work is in progress is the browser tab's reload/stop (`×`) icon spinning**. Wait until the portal finishes redirecting to the BillDesk payment screen (and record the **Request ID** sent via BESCOM SMS).
+2. **Pay the `₹100` Application Fee & Wait Again on the Same Tab:**
+   - Complete the `₹100` payment via BillDesk. Once BillDesk finishes, **stay on the same tab and watch the browser tab's reload icon** until BESCOM loads the **`₹100` Payment Receipt** screen.
+   - Click **Print** (top right) and save the **`₹100` Bill Receipt** as a PDF.
+3. **Click `Go Back And E-Sign` to Download the Submitted Form & Demand Letter:**
+   - Click **`Go Back And E-Sign`** in the center of the receipt page and let the same tab finish loading the **Name Change Service Request (`CONS`)** summary page.
+   - Click both **Print Submitted Form** and **Print Demand Letter** at the bottom of that page and save both as PDFs.
+   - You now have all **3 core proof documents** saved locally (upload them to your dedicated Google Drive transfer folder immediately so they are backed up for Stage 4/5):
+     1. **`₹100` Payment Receipt** (`Transaction Status: Success`)
+     2. **`Submitted Form`** (full application snapshot with Request ID)
+     3. **`Demand Letter`** (fee demand and payment confirmation)
 
 ### Stage 4 — Sub-Division Verification (*Without EPID* Route)
 
@@ -107,12 +119,17 @@ While BESCOM offers an automated **With EPID** flow linked to the Greater Bengal
 - Typical turnaround is **7–15 working days**. Once verified, BESCOM dispatches an SMS prompting you to pay the agreement e-Stamp fee and complete e-Signing.
 - *(Escalation fallback: If status remains `Open` beyond 15 working days, visit the jurisdictional BESCOM Sub-Division office with printouts of your Submitted Form, Demand Letter, `₹100` receipt, and property documents so the caseworker can advance the file).*
 
-### Stage 5 — e-Stamp Duty (`₹1,194`), Final Aadhaar e-Sign & Official Memorandum
+### Stage 5 — Sub-Division Approval, `₹1,194` e-Stamp Duty & Final Aadhaar e-Sign
 
-1. Open **[Track Name Change](https://www.bescom.co.in/bescom/main/track-name-change)** (`https://www.bescom.co.in/bescom/main/track-name-change`), enter your **Request ID** and **10-digit Account ID**, and click the action button next to your request.
-2. Preview the auto-generated **Power Supply Agreement (Form 13)** and **Indemnity Bond**, click **Proceed to Pay**, and pay **₹1,194** (non-judicial e-Stamp duty + e-Sign charges) via BillDesk.
-3. Complete the **Aadhaar OTP e-Sign** pop-up using the primary applicant's Aadhaar-linked mobile number.
-4. Reopen **Track Name Change** and download the **e-Signed Agreements** and **Official Memorandum (OM)** PDF.
+1. **Wait for SMS Approval (*Without EPID* Route):**
+   - Because *Without EPID* applications undergo manual document verification by the jurisdictional Sub-Division Officer (AEE), the `₹1,194` agreement payment and e-Sign step remains locked until officer approval (typically **7–15 working days**).
+   - Once approved, BESCOM sends an SMS prompting you to complete the agreement fee and e-Sign.
+2. **Resume via Track Name Change:**
+   - Open [Track Name Change](https://www.bescom.co.in/bescom/main/track-name-change), enter your **Request ID** and **10-digit Account ID**, and click the action button next to your request.
+3. **Pay `₹1,194` e-Stamp Duty & Complete Aadhaar OTP e-Sign:**
+   - Preview the auto-generated **Power Supply Agreement (Form 13)** and **Indemnity Bond**, click **Proceed to Pay**, and pay **₹1,194** (non-judicial e-Stamp duty + e-Sign charges) via BillDesk.
+   - **Stay on the same tab** (watching the browser reload icon until the callback completes) and finish the **Aadhaar OTP e-Sign** pop-up using the primary applicant's Aadhaar-linked mobile number.
+   - Download the **e-Signed Agreements** and **Official Memorandum (OM)** PDF once the page finishes reloading, and save them alongside your `₹1,194` receipt in your Google Drive transfer folder.
 
 ---
 
@@ -147,12 +164,14 @@ While BESCOM offers an automated **With EPID** flow linked to the Greater Bengal
   1. Check `chrome://password-manager/passwords` for saved credentials, or test logging in with your email address if the builder pre-mapped your email to their master profile.
   2. Otherwise, email **`helpline@bescom.co.in`** with Subject `Account Login & User ID Reset Request - Account ID: <10-Digit ID>`, attaching your latest BESCOM bill and e-Khata. BESCOM's IT helpdesk manually maps the Account ID and replies with your User ID and password reset link within a few hours.
 
-### Issue #2 — Blank Screen & Session Loss After Aadhaar eKYC or BillDesk Payment
+### Issue #2 — Silent Browser Wait & Redirect Quirks After Aadhaar eKYC or BillDesk Payment
 
-- *Symptom:* Immediately after entering the UIDAI Aadhaar OTP (or completing BillDesk payment), BESCOM redirects from `www.bescom.co.in` to `bescom.co.in` (dropping `www.`), which lacks your session cookie and renders an empty page with a *Login* button or a frozen `Loading...` spinner.
+- *Symptom:*
+  1. **After UIDAI Aadhaar OTP:** BESCOM redirects from `www.bescom.co.in` to `bescom.co.in` (dropping `www.`), which lacks your session cookie and shows a blank page with a *Login* button.
+  2. **After Form Submit or BillDesk Payment:** The page either shows `Loading...` or **appears completely frozen with no on-page spinner while only the browser tab's reload icon keeps spinning**.
 - *Resolution:*
-  1. **After eKYC redirect:** Do **not** re-run eKYC. Switch back to your logged-in `www.bescom.co.in` tab, enter the **last 4 digits of your Aadhaar** in the box labeled *"If you already completed eKYC once..."*, and click **`Fetch Ekyc`** to pull your verified KYC instantly.
-  2. **After ₹100 / ₹1,194 payment hang:** Do not pay twice. Close the frozen spinner tab, open **[Track Name Change](https://www.bescom.co.in/bescom/main/track-name-change)** on `www.bescom.co.in`, and query your **Request ID** and **Account ID** to resume or download receipts.
+  1. **After eKYC redirect to blank page:** Do **not** re-run eKYC. Switch back to your logged-in `www.bescom.co.in` tab, enter the **last 4 digits of your Aadhaar** in the box labeled *"If you already completed eKYC once..."*, and click **`Fetch Ekyc`** to pull your verified KYC instantly.
+  2. **After Submit or BillDesk payment:** **Wait patiently on the same tab** as long as the browser tab's reload icon is spinning—do not refresh or pay twice. Once it settles, download your **`₹100` Payment Receipt**, click **`Go Back And E-Sign`**, and save both the **Submitted Form** and **Demand Letter** PDFs. Use [Track Name Change](https://www.bescom.co.in/bescom/main/track-name-change) only if the tab actually errors out or after receiving the SMS for the later `₹1,194` e-Sign step.
 
 ### Issue #3 — Form Validation & Upload Rejections
 

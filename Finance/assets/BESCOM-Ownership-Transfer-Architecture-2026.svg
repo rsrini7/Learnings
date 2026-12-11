@@ -40,7 +40,7 @@
   <text x="56" y="149" fill="#E0F2FE" font-size="13" font-weight="700">STAGE 0 · Prerequisites &amp; Zero-Dues Gate</text>
   <text x="56" y="180" fill="#E2E8F0" font-size="12.5">• Pay pending bill → verify <tspan fill="#34D399" font-weight="600">Due Amount = ₹0</tspan></text>
   <text x="56" y="201" fill="#CBD5E1" font-size="12">• BBPS payments take 2–3 working days to sync</text>
-  <text x="56" y="222" fill="#CBD5E1" font-size="12">• Unlock PDFs &amp; Ghostscript compress <tspan fill="#38BDF8" font-weight="600">&lt; 4 MB</tspan></text>
+  <text x="56" y="222" fill="#CBD5E1" font-size="12">• Unlock PDFs &amp; Ghostscript 120 DPI <tspan fill="#38BDF8" font-weight="600">&lt; 4 MB</tspan></text>
   <text x="56" y="243" fill="#CBD5E1" font-size="12">• Desktop Chrome + allow pop-ups on <tspan fill="#F8FAFC" font-weight="600">www.</tspan></text>
   <text x="56" y="264" fill="#94A3B8" font-size="11.5">Docs: PAN (Non-Aadhaar), Sale Deed/e-Khata, NOC</text>
 
@@ -93,9 +93,9 @@
   <text x="631" y="361" fill="#E2E8F0" font-size="12.5">• Set <tspan fill="#34D399" font-weight="600">Transfer Existing Deposit (2-MMD) = Yes</tspan> (saves ₹3k–₹8k+ fresh deposit)</text>
   <text x="631" y="382" fill="#CBD5E1" font-size="12">• Reason field: <tspan fill="#FBBF24" font-weight="600">Alphabets &amp; spaces ONLY</tspan> (no digits/hyphens, e.g., B block flat)</text>
   <text x="631" y="403" fill="#CBD5E1" font-size="12">• Upload 3 PDFs (≤4 MB total): <tspan fill="#F8FAFC">PAN (No Aadhaar)</tspan> + <tspan fill="#F8FAFC">Sale Deed/e-Khata</tspan> + <tspan fill="#F8FAFC">Builder NOC</tspan></text>
-  <text x="631" y="424" fill="#CBD5E1" font-size="12">• Pay <tspan fill="#34D399" font-weight="600">₹100</tspan> fee → record SMS Request ID (ignore frozen post-payment spinner)</text>
+  <text x="631" y="424" fill="#CBD5E1" font-size="12">• <tspan fill="#34D399" font-weight="600">Wait on same tab</tspan> (watch browser reload icon) → pay <tspan fill="#34D399" font-weight="600">₹100</tspan> → download 3 PDFs</text>
   <text x="631" y="445" fill="#FBBF24" font-size="12" font-weight="600">• Sub-Division Officer (AEE) Verification: 7–15 working days before e-Sign unlocks</text>
-  <text x="631" y="468" fill="#FDE68A" font-size="11.5" font-weight="600">Tip: Blank Document Status column is normal if filename shows next to Choose File</text>
+  <text x="631" y="468" fill="#FDE68A" font-size="11.5" font-weight="600">3 PDFs: ₹100 Bill Receipt + Submitted Form + Demand Letter (via Go Back And E-Sign)</text>
 
   
   <path d="M 312 488 L 312 502 L 218 502 L 218 516" fill="none" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrowBlue)" />
@@ -110,7 +110,7 @@
   <text x="56" y="592" fill="#CBD5E1" font-size="12">• Enter SMS <tspan fill="#F8FAFC" font-weight="600">Request ID</tspan> + 10-digit Account ID</text>
   <text x="56" y="613" fill="#CBD5E1" font-size="12">• Preview Power Supply Agreement (Form 13)</text>
   <text x="56" y="634" fill="#CBD5E1" font-size="12">  &amp; Indemnity Bond → Pay <tspan fill="#34D399" font-weight="600">₹1,194</tspan> via BillDesk</text>
-  <text x="56" y="654" fill="#94A3B8" font-size="11.5">Save Submitted Form, Demand Letter &amp; ₹100 PDFs</text>
+  <text x="56" y="654" fill="#94A3B8" font-size="11.5">Wait on same tab until BillDesk callback finishes</text>
 
   
   <line x1="396" y1="593" x2="417" y2="593" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)" />
@@ -121,8 +121,8 @@
   <text x="437" y="541" fill="#D1FAE5" font-size="13" font-weight="700">STAGE 5 · Final Aadhaar OTP e-Sign</text>
   <text x="437" y="571" fill="#E2E8F0" font-size="12.5">• Complete <tspan fill="#34D399" font-weight="600">Aadhaar e-Sign</tspan> pop-up via 6-digit OTP</text>
   <text x="437" y="592" fill="#CBD5E1" font-size="12">• Digitally executes both Form 13 &amp; Indemnity Bond</text>
-  <text x="437" y="613" fill="#FBBF24" font-size="12" font-weight="600">• Glitch: Blank screen / logout after OTP submit</text>
-  <text x="437" y="634" fill="#CBD5E1" font-size="12">• Fix: Click portal Back button or reopen Request ID</text>
+  <text x="437" y="613" fill="#FBBF24" font-size="12" font-weight="600">• Glitch: Silent wait or blank screen after OTP</text>
+  <text x="437" y="634" fill="#CBD5E1" font-size="12">• Wait for tab reload icon; if blank, reopen ID</text>
   <text x="437" y="654" fill="#94A3B8" font-size="11.5">  in Track Name Change on www.bescom.co.in</text>
 
   
@@ -150,7 +150,7 @@
   <text x="437" y="748" fill="#94A3B8" font-size="11.5">so BESCOM does not bill a fresh security deposit.</text>
 
   <rect x="802" y="688" width="358" height="72" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1" />
-  <text x="818" y="711" fill="#FBBF24" font-size="12.5" font-weight="700">⚡ Golden Portal Rules</text>
-  <text x="818" y="731" fill="#CBD5E1" font-size="11.5">Keep www. in URL · Never upload Aadhaar in ID slot ·</text>
-  <text x="818" y="748" fill="#94A3B8" font-size="11.5">Resume via Track Name Change using SMS Request ID.</text>
+  <text x="818" y="711" fill="#FBBF24" font-size="12.5" font-weight="700">⏳ Same-Tab Patience Rule</text>
+  <text x="818" y="731" fill="#CBD5E1" font-size="11.5">If page looks idle, watch the tab's reload icon spin—</text>
+  <text x="818" y="748" fill="#94A3B8" font-size="11.5">wait to download Receipt, Form &amp; Demand PDFs.</text>
 </svg>
