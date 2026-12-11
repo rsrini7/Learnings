@@ -140,3 +140,4 @@ Financial payment networks like Zelle rely on bilateral clearing protocols betwe
 - [AWS-IAM-Identity-Center-Console-Outage-Nov-2026.md](AWS-IAM-Identity-Center-Console-Outage-Nov-2026.md) — Single-cell networking failure locking out cloud administrators.
 - [FAA-FTI-Router-Telecommunications-Ground-Stop-Nov-2026.md](FAA-FTI-Router-Telecommunications-Ground-Stop-Nov-2026.md) — Network flooding disrupted national air traffic communications.
 - [Scaling-Java-Services-To-1-Million-RPS-2026.md](../../Engineering/Architecture/Scaling-Java-Services-To-1-Million-RPS-2026.md) — Engineering transactional outbox patterns and lock-free concurrency.
+- [GitHub-Sponsors-One-Time-Donation-Fee-Bug-Dec-2026.md](GitHub-Sponsors-One-Time-Donation-Fee-Bug-Dec-2026.md) — Payment ledger fee-inversion defect illustrating how balanced double-entry ledgers can mask semantic payout errors.

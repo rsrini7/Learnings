@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 610" width="100%" height="auto" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1100" height="610" fill="#0b0f19" rx="12"/>
+
+  <!-- Header -->
+  <text x="550" y="38" text-anchor="middle" fill="#f8fafc" font-size="20" font-weight="700">GitHub Sponsors One-Time Donation Fee Inversion (2024–2026)</text>
+  <text x="550" y="62" text-anchor="middle" fill="#94a3b8" font-size="13">Comparison of intended Stripe Connect split vs. inverted fee/payout ledger mapping and silent CSV suppression</text>
+
+  <!-- Top-Left Card: Intended Organization Flow -->
+  <rect x="40" y="88" width="490" height="230" rx="10" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="40" y="88" width="490" height="36" rx="10" fill="#1e293b"/>
+  <rect x="40" y="112" width="490" height="12" fill="#1e293b"/>
+  <text x="60" y="111" fill="#4ade80" font-size="14" font-weight="700">1. Intended Flow: Organization One-Time ($1,000)</text>
+
+  <!-- Boxes inside Top-Left -->
+  <rect x="60" y="144" width="135" height="68" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="127" y="166" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">Org Sponsor</text>
+  <text x="127" y="184" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="700">Charged $1,060</text>
+  <text x="127" y="201" text-anchor="middle" fill="#94a3b8" font-size="10">$1,000 + 6% fee</text>
+
+  <line x1="195" y1="178" x2="225" y2="178" stroke="#4ade80" stroke-width="2" marker-end="url(#arrow-green)"/>
+
+  <rect x="230" y="144" width="135" height="68" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="297" y="166" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">Billing Split</text>
+  <text x="297" y="184" text-anchor="middle" fill="#4ade80" font-size="11">payout = $1,000</text>
+  <text x="297" y="201" text-anchor="middle" fill="#94a3b8" font-size="11">fee = $60 (6%)</text>
+
+  <line x1="365" y1="164" x2="395" y2="156" stroke="#4ade80" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <line x1="365" y1="192" x2="395" y2="200" stroke="#4ade80" stroke-width="2" marker-end="url(#arrow-green)"/>
+
+  <rect x="400" y="136" width="110" height="40" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="455" y="153" text-anchor="middle" fill="#ecfdf5" font-size="11" font-weight="600">Maintainer</text>
+  <text x="455" y="169" text-anchor="middle" fill="#6ee7b7" font-size="11" font-weight="700">+$1,000.00</text>
+
+  <rect x="400" y="184" width="110" height="40" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
+  <text x="455" y="201" text-anchor="middle" fill="#cbd5e1" font-size="11" font-weight="600">GitHub + Card</text>
+  <text x="455" y="217" text-anchor="middle" fill="#94a3b8" font-size="11">+$60.00 (3%+3%)</text>
+
+  <text x="60" y="254" fill="#cbd5e1" font-size="12">• 3% credit card processing + 3% GitHub service fee (max 6%).</text>
+  <text x="60" y="274" fill="#cbd5e1" font-size="12">• Invoiced organization billing waives the 3% card fee.</text>
+  <text x="60" y="294" fill="#94a3b8" font-size="11">Invariant: charge ($1,060) == payout ($1,000) + fee ($60)</text>
+
+  <!-- Top-Right Card: Inverted Organization Flow -->
+  <rect x="570" y="88" width="490" height="230" rx="10" fill="#111827" stroke="#7f1d1d" stroke-width="1.5"/>
+  <rect x="570" y="88" width="490" height="36" rx="10" fill="#450a0a"/>
+  <rect x="570" y="112" width="490" height="12" fill="#450a0a"/>
+  <text x="590" y="111" fill="#fca5a5" font-size="14" font-weight="700">2. Bugged Flow: Field Inversion ($1,000 One-Time)</text>
+
+  <!-- Boxes inside Top-Right -->
+  <rect x="590" y="144" width="135" height="68" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="657" y="166" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">Org Sponsor</text>
+  <text x="657" y="184" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="700">Charged $1,060</text>
+  <text x="657" y="201" text-anchor="middle" fill="#94a3b8" font-size="10">Receipt looks normal</text>
+
+  <line x1="725" y1="178" x2="755" y2="178" stroke="#f87171" stroke-width="2" marker-end="url(#arrow-red)"/>
+
+  <rect x="760" y="144" width="135" height="68" rx="6" fill="#2a0a0a" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="827" y="166" text-anchor="middle" fill="#fecaca" font-size="12" font-weight="600">Swapped Fields</text>
+  <text x="827" y="184" text-anchor="middle" fill="#f87171" font-size="11">payout = $60</text>
+  <text x="827" y="201" text-anchor="middle" fill="#fbbf24" font-size="11">fee = $1,000</text>
+
+  <line x1="895" y1="164" x2="925" y2="156" stroke="#f87171" stroke-width="2" marker-end="url(#arrow-red)"/>
+  <line x1="895" y1="192" x2="925" y2="200" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)"/>
+
+  <rect x="930" y="136" width="110" height="40" rx="6" fill="#450a0a" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="985" y="153" text-anchor="middle" fill="#fecaca" font-size="11" font-weight="600">Maintainer</text>
+  <text x="985" y="169" text-anchor="middle" fill="#f87171" font-size="11" font-weight="700">+$60.00 (6%)</text>
+
+  <rect x="930" y="184" width="110" height="40" rx="6" fill="#451a03" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="985" y="201" text-anchor="middle" fill="#fef3c7" font-size="11" font-weight="600">Booked as Fee</text>
+  <text x="985" y="217" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="700">+$1,000.00</text>
+
+  <text x="590" y="254" fill="#fecaca" font-size="12">• Donation amount and fee variables were swapped on one-time path.</text>
+  <text x="590" y="274" fill="#cbd5e1" font-size="12">• Maintainer received only $60 of $1,000 intended sponsorship.</text>
+  <text x="590" y="294" fill="#fbbf24" font-size="11">Charge ($1,060) still balanced internally, masking ledger errors.</text>
+
+  <!-- Bottom-Left Card: Personal Donation Failure -->
+  <rect x="40" y="344" width="490" height="236" rx="10" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="40" y="344" width="490" height="36" rx="10" fill="#1e293b"/>
+  <rect x="40" y="368" width="490" height="12" fill="#1e293b"/>
+  <text x="60" y="367" fill="#38bdf8" font-size="14" font-weight="700">3. Personal One-Time Failure &amp; Silent CSV Filtering</text>
+
+  <rect x="60" y="398" width="135" height="66" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="127" y="419" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">Personal Donor</text>
+  <text x="127" y="437" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="700">Charged $200</text>
+  <text x="127" y="453" text-anchor="middle" fill="#94a3b8" font-size="10">0% published fee</text>
+
+  <line x1="195" y1="431" x2="225" y2="431" stroke="#f87171" stroke-width="2" marker-end="url(#arrow-red)"/>
+
+  <rect x="230" y="398" width="135" height="66" rx="6" fill="#2a0a0a" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="297" y="419" text-anchor="middle" fill="#fecaca" font-size="12" font-weight="600">Inverted Values</text>
+  <text x="297" y="437" text-anchor="middle" fill="#f87171" font-size="11">payout = $0.00</text>
+  <text x="297" y="453" text-anchor="middle" fill="#fbbf24" font-size="11">fee = $200.00</text>
+
+  <line x1="365" y1="431" x2="395" y2="431" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)"/>
+
+  <rect x="400" y="398" width="110" height="66" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="455" y="419" text-anchor="middle" fill="#fef3c7" font-size="11" font-weight="600">CSV Export</text>
+  <text x="455" y="437" text-anchor="middle" fill="#fbbf24" font-size="11">Row Omitted</text>
+  <text x="455" y="453" text-anchor="middle" fill="#94a3b8" font-size="10">payout == $0</text>
+
+  <text x="60" y="492" fill="#cbd5e1" font-size="12">• Personal accounts pay 0% fee, so swapping turns payout into $0.00.</text>
+  <text x="60" y="514" fill="#cbd5e1" font-size="12">• Payout CSV exports omit $0 rows, hiding missing donations entirely.</text>
+  <text x="60" y="536" fill="#cbd5e1" font-size="12">• OpenFreeMap lost ~$5,482 across ~2 years of one-time gifts.</text>
+  <text x="60" y="558" fill="#94a3b8" font-size="11">Recurring monthly tiers used a separate billing path and were unaffected.</text>
+
+  <!-- Bottom-Right Card: Systemic Gaps & Resolution -->
+  <rect x="570" y="344" width="490" height="236" rx="10" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="570" y="344" width="490" height="36" rx="10" fill="#1e293b"/>
+  <rect x="570" y="368" width="490" height="12" fill="#1e293b"/>
+  <text x="590" y="367" fill="#fbbf24" font-size="14" font-weight="700">4. Observability Gaps &amp; December 2026 Resolution</text>
+
+  <text x="590" y="406" fill="#e2e8f0" font-size="12" font-weight="700">Why the Defect Persisted (~2 Years: Sep 2024 – Dec 2026)</text>
+  <text x="590" y="428" fill="#cbd5e1" font-size="12">1. No Fee-Ratio Alerting: Systems never flagged fees &gt; 6% of charge.</text>
+  <text x="590" y="448" fill="#cbd5e1" font-size="12">2. Asymmetric Receipts: Donor saw $200 gift; maintainer saw $0.</text>
+  <text x="590" y="468" fill="#cbd5e1" font-size="12">3. Support Triage Gap: Dec 2024 report (#146835) could not reproduce.</text>
+
+  <line x1="590" y1="484" x2="1040" y2="484" stroke="#334155" stroke-width="1"/>
+
+  <text x="590" y="508" fill="#4ade80" font-size="12" font-weight="700">Remediation &amp; Verified Scope (Dec 11, 2026)</text>
+  <text x="590" y="530" fill="#cbd5e1" font-size="12">• Scope: Fewer than 20 maintainers globally; &lt; $20,000 total impact.</text>
+  <text x="590" y="550" fill="#cbd5e1" font-size="12">• Fix: Billing logic patched; direct Stripe reimbursements issued.</text>
+  <text x="590" y="570" fill="#94a3b8" font-size="11">OpenFreeMap confirmed full $5,482 payout via Stripe on Dec 11, 2026.</text>
+</svg>

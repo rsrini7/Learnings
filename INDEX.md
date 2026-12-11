@@ -19,7 +19,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [📄 Research Papers](#papers) (19 articles)
 - [🛠️ Development Setup](#devsetup) (8 articles)
 - [✍️ Content Creation](#content) (43 articles)
-- [📰 News & Updates](#news) (81 articles)
+- [📰 News & Updates](#news) (82 articles)
 - [📚 References & Guides](#references) (3 articles)
 - [💼 Finance & Tax Compliance](#finance) (2 articles)
 
@@ -549,6 +549,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [Chase Zelle Transaction Processing Outage Nov 2026](News/Outages/Chase-Zelle-Transaction-Processing-Outage-Nov-2026.md)
 - [Cloudflare Global Outage ClickHouse Config Nov 2025](News/Outages/Cloudflare-Global-Outage-ClickHouse-Config-Nov-2025.md)
 - [FAA FTI Router Telecommunications Ground Stop Nov 2026](News/Outages/FAA-FTI-Router-Telecommunications-Ground-Stop-Nov-2026.md)
+- [GitHub Sponsors One Time Donation Fee Bug Dec 2026](News/Outages/GitHub-Sponsors-One-Time-Donation-Fee-Bug-Dec-2026.md)
 - [Microsoft 365 Outlook Cascading Outage Nov 2026](News/Outages/Microsoft-365-Outlook-Cascading-Outage-Nov-2026.md)
 - [NSA NSANet Classified Network Outage Nov 2026](News/Outages/NSA-NSANet-Classified-Network-Outage-Nov-2026.md)
 - [Supabase Outage Feb 2026](News/Outages/Supabase-Outage-Feb-2026.md)
