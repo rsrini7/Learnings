@@ -76,6 +76,9 @@ While BESCOM offers an automated **With EPID** flow linked to the Greater Bengal
        ```
 3. **Browser Setup:** Use **Google Chrome on a laptop/desktop** (mobile browsers break e-Sign pop-ups) and **disable pop-up blockers** for both `www.bescom.co.in` and `bescom.co.in`.
 4. **Create a Dedicated Google Drive Folder for This Transfer:** Keep all source documents (PAN, compressed Sale Deed / e-Khata, Builder NOC, latest BESCOM bill) and every newly downloaded portal artifact (`₹100` Payment Receipt, Submitted Form, Demand Letter, `₹1,194` e-Stamp Receipt, e-Signed Agreements, and Official Memorandum) in a single organized Google Drive folder (e.g., `Property/BESCOM-Ownership-Transfer-<FlatNo>/`). Having everything in one cloud folder makes it trivial to resume after the 7–15 working day wait, print documents if an AEE sub-division escalation is needed, or produce proof for future resale/tax audits.
+5. **Download & Archive Your Meter, Load & Ledger Baseline (3 Billing PDFs):**
+   - **Download Bill Statement vs. Itemized Monthly Bill PDF:** Clicking **Download Bill Statement** only exports a 3-month billing history summary without meter or load headers. To capture your full technical baseline, open **View Bill** and download the **Itemized Monthly Bill PDF**, which records **`Sanctioned Load (kW)`**, **`MD Recorded (kW)`** (peak demand), **Meter ID**, **RR Number**, and the `Domestic - LT2A` fixed charge (`₹150/kW/month`).
+   - **Archive All 3 Billing PDFs & Audit Load Headroom:** Save the **Itemized Bill PDF**, **Bill History PDF**, and **Payment History PDF** into your Google Drive transfer folder. Verifying that `Sanctioned Load` (typically `4.00 kW–5.00 kW` in new apartments) already exceeds `MD Recorded` prevents paying unnecessary Load Enhancement charges (`₹150/kW/month` recurring fixed fee + incremental `2-MMD` security deposit).
 
 ### Stage 1 — Portal Login & Builder Master Account Isolation
 
@@ -211,14 +214,20 @@ Under Karnataka's *Bhu-Guarantee ("My Khata – My Right")* initiative, the **Gr
 - *Root Cause:* On the unauthenticated public tracker, BESCOM sends the lookup OTP to the *existing consumer contact* registered on the Account ID—which is still the **builder's / previous owner's** phone and email until the transfer finishes—and BESCOM's outbound email OTP gateway frequently drops messages.
 - *Resolution:* Log into `https://www.bescom.co.in/` first, switch the dashboard Account ID dropdown from the builder's master ID to your flat's 10-digit Account ID, and open **`My Raised Request`** in the left sidebar (`.../consumer-dashboard/track-service-request`) to view your application directly without triggering the public OTP pop-up.
 
+### Issue #7 — Load Enhancement / Meter Services Blocked by "Case of Same Type" Banner
+
+- *Symptom:* Opening **My Services → Load Enhancement** (or *Load Reduction* / *Meter Shift*) shows a red warning banner claiming a *"case of same type"* is already open, even though no load request was ever submitted.
+- *Root Cause:* BESCOM locks **all** service modification workflows on an Account ID while an Ownership / Name Transfer (`NAME-CHG-DEP`) application is in `Open` state, reusing a generic *"case of same type"* error banner.
+- *Resolution:* Wait until the ownership transfer completes and the **Official Memorandum (OM)** is issued before submitting any Load Enhancement request so all new deposit credits (`2-MMD`) and charges are recorded directly under the new homeowner's name.
+
 ---
 
 ## Primary Sources & References
 
 1. **BESCOM Consumer Portal (`https://www.bescom.co.in/`)** — *Janasnehi Vidyuth Sevegalu (Fast Track Services)* online Name Change / Ownership Transfer (`With EPID` & `Without EPID`), *My Raised Request*, and *Track E-sign Service Request* modules.
 2. **Greater Bengaluru Authority (GBA) & 5 Bengaluru City Corporations (`https://gbaeaasthi.karnataka.gov.in`)** — *Bhu-Guarantee ("My Khata – My Right")* digital e-Khata and 10-digit ePID issuance and QR verification portal.
-2. **Karnataka Electricity Regulatory Commission (KERC) — Conditions of Supply of Electricity of Distribution Licensees in the State of Karnataka** — Governing rules for ownership transfer, Power Supply Agreement (Form 13), Indemnity Bond, and `2-MMD` security deposit transfer.
-3. **Karnataka Apartment (Ownership and Management) Act, 2026 (Karnataka Act No. 45 of 2026)** — Statutory framework governing apartment ownership transfer and common utility handovers in Karnataka (effective Dec 5, 2026).
+3. **Karnataka Electricity Regulatory Commission (KERC) — Conditions of Supply of Electricity of Distribution Licensees in the State of Karnataka** — Governing rules for ownership transfer, Power Supply Agreement (Form 13), Indemnity Bond, and `2-MMD` security deposit transfer.
+4. **Karnataka Apartment (Ownership and Management) Act, 2026 (Karnataka Act No. 45 of 2026)** — Statutory framework governing apartment ownership transfer and common utility handovers in Karnataka (effective Dec 5, 2026).
 
 ---
 
