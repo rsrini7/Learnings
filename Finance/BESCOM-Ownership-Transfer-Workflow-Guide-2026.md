@@ -43,7 +43,7 @@ While BESCOM offers an automated **With EPID** flow linked to the Greater Bengal
 | *2* | *UIDAI Aadhaar eKYC & Form Entry* | Homeowner | Complete Aadhaar OTP eKYC, select `2-MMD Transfer = Yes`, enter alphabets-only reason, attach docs | Validated Draft Application |
 | *3* | *Initial Fee Payment (`₹100`)* | Homeowner | Pay `₹100` processing fee via BillDesk and record SMS **Request ID** | Request ID (`NAME-CHG-DEP`) + `₹100` Receipt |
 | *4* | *Sub-Division Document Verification* | BESCOM AEE / SDO | *(Without EPID only)* Sub-division officer verifies Sale Deed, e-Khata, and Builder NOC | SMS Approval Alert for Agreement e-Sign |
-| *5* | *e-Stamp (`₹1,194`) & Aadhaar e-Sign* | Homeowner | Resume via **Track Name Change**, pay `₹1,194` e-Stamp duty, e-Sign Form 13 & Indemnity Bond | e-Signed Agreement + Official Memorandum (OM) |
+| *5* | *e-Stamp (`₹1,194`) & Aadhaar e-Sign* | Homeowner | Resume via **`My Raised Request`** (logged-in) or **`Track E-sign Service Request`**, pay `₹1,194` e-Stamp duty, e-Sign Form 13 & Indemnity Bond | e-Signed Agreement + Official Memorandum (OM) |
 
 ### Stage 0 — Prerequisites & Document Preparation
 
@@ -116,20 +116,31 @@ While BESCOM offers an automated **With EPID** flow linked to the Greater Bengal
 ### Stage 4 — Sub-Division Verification (*Without EPID* Route)
 
 - For **Without EPID** applications, BESCOM routes the case (`NAME-CHG-DEP`) to the jurisdictional **Assistant Executive Engineer (AEE) / Sub-Division Officer** to verify the uploaded Sale Deed, e-Khata, and Builder NOC.
-- Typical turnaround is **7–15 working days**. Once verified, BESCOM dispatches an SMS prompting you to pay the agreement e-Stamp fee and complete e-Signing.
+- **Automated WhatsApp Intake Alerts ≠ Officer Approval:** BESCOM's automated WhatsApp bot often dispatches an intake/routing message shortly after submission (even on weekends). This confirms portal intake only—it is **not** the Sub-Division Officer's document approval.
+- **Hidden `₹1,194` Button & Blank `Mobile No*` Quirk:** While verification is pending, the `₹1,194` e-Stamp duty and **Proceed to Pay / e-Sign** button remain hidden. Additionally, on the read-only `Name Change Service Request (CONS)` summary screen (`view-name-change`), the `Mobile No*` field normally displays blank for *Without EPID* applications—your verified mobile number is already stored in the UIDAI eKYC record and will automatically receive the final Aadhaar e-Sign OTP once unlocked.
+- Typical turnaround is **7–15 working days**. Once the jurisdictional AEE approves the documents on a working day, BESCOM dispatches an approval SMS prompting you to pay the agreement e-Stamp fee and complete e-Signing.
 - *(Escalation fallback: If status remains `Open` beyond 15 working days, visit the jurisdictional BESCOM Sub-Division office with printouts of your Submitted Form, Demand Letter, `₹100` receipt, and property documents so the caseworker can advance the file).*
 
 ### Stage 5 — Sub-Division Approval, `₹1,194` e-Stamp Duty & Final Aadhaar e-Sign
 
 1. **Wait for SMS Approval (*Without EPID* Route):**
-   - Because *Without EPID* applications undergo manual document verification by the jurisdictional Sub-Division Officer (AEE), the `₹1,194` agreement payment and e-Sign step remains locked until officer approval (typically **7–15 working days**).
+   - Because *Without EPID* applications undergo manual document verification by the jurisdictional Sub-Division Officer (AEE), the `₹1,194` agreement payment and e-Sign step remains locked until officer approval on a working day (typically **7–15 working days**).
    - Once approved, BESCOM sends an SMS prompting you to complete the agreement fee and e-Sign.
-2. **Resume via Track Name Change:**
-   - Open [Track Name Change](https://www.bescom.co.in/bescom/main/track-name-change), enter your **Request ID** and **10-digit Account ID**, and click the action button next to your request.
+2. **Resume While Logged In (Strongly Preferred):**
+   - **Preferred (`My Raised Request`):** Log into `https://www.bescom.co.in/` first, switch the dashboard Account ID dropdown to your flat's 10-digit Account ID, and open **`My Raised Request`** in the left sidebar (`.../consumer-dashboard/track-service-request`) to view your application directly without triggering an unauthenticated OTP pop-up.
+   - **Alternative (`Track E-sign Service Request`):** In the *Janasnehi Vidyuth Sevegalu (Fast Track Services)* menu, BESCOM renamed *Track Name Change* to **[Track E-sign Service Request](https://www.bescom.co.in/bescom/main/track-name-change)** (`https://www.bescom.co.in/bescom/main/track-name-change`). Enter your **Request ID** and **10-digit Account ID** (note: if used while logged out, the public tracker may send an OTP to the builder's/previous owner's registered contact—see *Issue #6*).
 3. **Pay `₹1,194` e-Stamp Duty & Complete Aadhaar OTP e-Sign:**
    - Preview the auto-generated **Power Supply Agreement (Form 13)** and **Indemnity Bond**, click **Proceed to Pay**, and pay **₹1,194** (non-judicial e-Stamp duty + e-Sign charges) via BillDesk.
    - **Stay on the same tab** (watching the browser reload icon until the callback completes) and finish the **Aadhaar OTP e-Sign** pop-up using the primary applicant's Aadhaar-linked mobile number.
    - Download the **e-Signed Agreements** and **Official Memorandum (OM)** PDF once the page finishes reloading, and save them alongside your `₹1,194` receipt in your Google Drive transfer folder.
+
+### Leveraging GBA *Bhu-Guarantee* WhatsApp e-Khata & ePID Delivery
+
+Under Karnataka's *Bhu-Guarantee ("My Khata – My Right")* initiative, the **Greater Bengaluru Authority (GBA)** and the **5 Bengaluru City Corporations** (`https://gbaeaasthi.karnataka.gov.in`) proactively deliver free **e-Khata PDFs** and **10-digit ePID numbers** via WhatsApp to property owners. When this arrives during or around your meter transfer:
+
+1. **Do Not Confuse Municipal & Utility Alerts:** A WhatsApp message from *GBA & 5-Bengaluru City Corporations* delivers your municipal property Khata/ePID—it is completely separate from BESCOM's electricity ownership transfer workflow.
+2. **Verify `FINAL` vs. `Draft` e-Khata:** Inspect the attached PDF for the **`FINAL`** watermark, officer digital signature, and scannable 2D QR code (which resolves to `gbaeaasthi.karnataka.gov.in`). If it says `Draft` or has spelling or area discrepancies, upgrade or submit a correction online using the 10-digit ePID.
+3. **Archive & Use as BESCOM Backup:** Export both the e-Khata PDF and the WhatsApp message transcript to your property transfer folder in Google Drive. Having the official 10-digit ePID and latest GBA e-Khata ready serves as authoritative backup if the BESCOM Sub-Division Officer requests updated Khata verification (or if BESCOM re-enables the *With EPID* route).
 
 ---
 
@@ -171,7 +182,7 @@ While BESCOM offers an automated **With EPID** flow linked to the Greater Bengal
   2. **After Form Submit or BillDesk Payment:** The page either shows `Loading...` or **appears completely frozen with no on-page spinner while only the browser tab's reload icon keeps spinning**.
 - *Resolution:*
   1. **After eKYC redirect to blank page:** Do **not** re-run eKYC. Switch back to your logged-in `www.bescom.co.in` tab, enter the **last 4 digits of your Aadhaar** in the box labeled *"If you already completed eKYC once..."*, and click **`Fetch Ekyc`** to pull your verified KYC instantly.
-  2. **After Submit or BillDesk payment:** **Wait patiently on the same tab** as long as the browser tab's reload icon is spinning—do not refresh or pay twice. Once it settles, download your **`₹100` Payment Receipt**, click **`Go Back And E-Sign`**, and save both the **Submitted Form** and **Demand Letter** PDFs. Use [Track Name Change](https://www.bescom.co.in/bescom/main/track-name-change) only if the tab actually errors out or after receiving the SMS for the later `₹1,194` e-Sign step.
+  2. **After Submit or BillDesk payment:** **Wait patiently on the same tab** as long as the browser tab's reload icon is spinning—do not refresh or pay twice. Once it settles, download your **`₹100` Payment Receipt**, click **`Go Back And E-Sign`**, and save both the **Submitted Form** and **Demand Letter** PDFs. Use **`My Raised Request`** (logged-in dashboard) or **[Track E-sign Service Request](https://www.bescom.co.in/bescom/main/track-name-change)** only if the tab actually errors out or after receiving the SMS for the later `₹1,194` e-Sign step.
 
 ### Issue #3 — Form Validation & Upload Rejections
 
@@ -186,7 +197,7 @@ While BESCOM offers an automated **With EPID** flow linked to the Greater Bengal
 
 - *Symptom:* Opening **My Services Tracker** (`.../consumer-dashboard/my-services-tracker`) and searching your Account ID returns *"No Request Found"*.
 - *Root Cause:* That dashboard tab tracks power outage and billing complaints (`Track Complaints`), not ownership transfers.
-- *Resolution:* Track ownership applications under **My Raised Request** (`.../consumer-dashboard/track-service-request`) or the dedicated **[Track Name Change](https://www.bescom.co.in/bescom/main/track-name-change)** page.
+- *Resolution:* Track ownership applications while logged in under **`My Raised Request`** (`.../consumer-dashboard/track-service-request`)—strongly preferred—or via **[Track E-sign Service Request](https://www.bescom.co.in/bescom/main/track-name-change)** in the Fast Track Services menu.
 
 ### Issue #5 — Dashboard Header Still Displays Builder Name After Completion
 
@@ -194,11 +205,18 @@ While BESCOM offers an automated **With EPID** flow linked to the Greater Bengal
 - *Root Cause:* Frontend profile banner caching until the next monthly billing batch runs.
 - *Verification:* Open the BESCOM homepage without logging in, click **Quick Pay / View Bill**, and enter your 10-digit Account ID—the live billing ledger immediately reflects your updated owner name.
 
+### Issue #6 — Unauthenticated Tracker Sends OTP to Builder's Contact (or Fails on Email)
+
+- *Symptom:* Opening **`Track E-sign Service Request`** while logged out and entering a Request ID prompts for an OTP sent to the "registered email or phone," which never arrives on the buyer's phone/email.
+- *Root Cause:* On the unauthenticated public tracker, BESCOM sends the lookup OTP to the *existing consumer contact* registered on the Account ID—which is still the **builder's / previous owner's** phone and email until the transfer finishes—and BESCOM's outbound email OTP gateway frequently drops messages.
+- *Resolution:* Log into `https://www.bescom.co.in/` first, switch the dashboard Account ID dropdown from the builder's master ID to your flat's 10-digit Account ID, and open **`My Raised Request`** in the left sidebar (`.../consumer-dashboard/track-service-request`) to view your application directly without triggering the public OTP pop-up.
+
 ---
 
 ## Primary Sources & References
 
-1. **BESCOM Consumer Portal (`https://www.bescom.co.in/`)** — *Janasnehi Vidyuth Sevegalu (Fast Track)* online Name Change / Ownership Transfer (`With EPID` & `Without EPID`) and *Track Name Change* modules.
+1. **BESCOM Consumer Portal (`https://www.bescom.co.in/`)** — *Janasnehi Vidyuth Sevegalu (Fast Track Services)* online Name Change / Ownership Transfer (`With EPID` & `Without EPID`), *My Raised Request*, and *Track E-sign Service Request* modules.
+2. **Greater Bengaluru Authority (GBA) & 5 Bengaluru City Corporations (`https://gbaeaasthi.karnataka.gov.in`)** — *Bhu-Guarantee ("My Khata – My Right")* digital e-Khata and 10-digit ePID issuance and QR verification portal.
 2. **Karnataka Electricity Regulatory Commission (KERC) — Conditions of Supply of Electricity of Distribution Licensees in the State of Karnataka** — Governing rules for ownership transfer, Power Supply Agreement (Form 13), Indemnity Bond, and `2-MMD` security deposit transfer.
 3. **Karnataka Apartment (Ownership and Management) Act, 2026 (Karnataka Act No. 45 of 2026)** — Statutory framework governing apartment ownership transfer and common utility handovers in Karnataka (effective Dec 5, 2026).
 
