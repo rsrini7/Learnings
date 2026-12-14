@@ -22,9 +22,10 @@ Explore focused technical hubs with dedicated roadmaps, architecture diagrams, a
 | 📰 **News & Updates** | [News/README.md](News/README.md) | In-depth security advisories (CVEs/RCEs), major cloud outage postmortems, and weekly industry briefings. | 82 |
 | 📚 **References & Guides** | [References/README.md](References/README.md) | Gang of Four (GoF) design patterns, Passkeys / WebAuthn authentication, and paper discovery guides. | 3 |
 | 💼 **Finance & Tax Compliance** | [Finance/README.md](Finance/README.md) | Personal finance, cross-border tax compliance, statutory disclosure schemes (FADS 2026), and regulatory workflows. | 2 |
+| 🔬 **Physics & Natural Sciences** | [Physics/README.md](Physics/README.md) | Plain-language physics explainers, plasma & many-body dynamics, and AI-driven scientific discovery. | 1 |
 
 > 📖 **Prefer a single-page list for searching?**  
-> Open the **[Complete Repository Index (INDEX.md)](INDEX.md)** to browse or search (`Ctrl+F` / `Cmd+F`) all 337 articles across all domains.
+> Open the **[Complete Repository Index (INDEX.md)](INDEX.md)** to browse or search (`Ctrl+F` / `Cmd+F`) all 338 articles across all domains.
 
 ---
 
@@ -90,6 +91,7 @@ Learnings/
 ├── News/                        # Security advisories, outages & weekly updates (82 articles)
 ├── References/                  # Quick references, GoF, Passkeys (3 articles)
 ├── Finance/                     # Personal finance, tax compliance & regulatory workflows (2 articles)
+├── Physics/                     # Physics & natural sciences (1 articles)
 ├── Scripts/                     # Utility scripts & verification tools
 └── assets/                      # Shared styling & chart libraries
 ```

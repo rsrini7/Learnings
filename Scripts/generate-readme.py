@@ -405,6 +405,16 @@ def build_finance_content(rel_to='.', emitted=None, h_offset=0):
     return content
 
 
+def build_physics_content(rel_to='.', emitted=None, h_offset=0):
+    files = get_md_files('Physics', recursive=True)
+    content = ""
+    for f in files:
+        full_repo = f"Physics/{f}"
+        content += make_file_link(full_repo, rel_to=rel_to, emitted=emitted)
+    content += "\n"
+    return content
+
+
 # ==============================================================================
 # Domain Hub Metadata Configuration
 # ==============================================================================
@@ -540,6 +550,18 @@ DOMAINS = [
         'desc': (
             'Structured guides and architectural troubleshooting blueprints for personal finance, cross-border asset '
             'reporting, Indian tax compliance, statutory disclosure schemes (FADS 2026), and regulatory portal workflows.'
+        ),
+    },
+    {
+        'id': 'Physics',
+        'name': 'Physics & Natural Sciences',
+        'icon': '🔬',
+        'hub_file': 'Physics/README.md',
+        'builder': build_physics_content,
+        'summary': 'Plain-language physics explainers, plasma & many-body dynamics, and AI-driven scientific discovery.',
+        'desc': (
+            'Accessible, intuition-first guides to fundamental and modern physics—covering plasma dynamics, '
+            'non-reciprocal forces, and how physics-tailored machine learning uncovers new natural laws.'
         ),
     },
 ]
@@ -711,6 +733,7 @@ Explore focused technical hubs with dedicated roadmaps, architecture diagrams, a
 | 📰 **News & Updates** | [News/README.md](News/README.md) | {DOMAINS[7]['summary']} | {domain_counts['News']} |
 | 📚 **References & Guides** | [References/README.md](References/README.md) | {DOMAINS[8]['summary']} | {domain_counts['References']} |
 | 💼 **Finance & Tax Compliance** | [Finance/README.md](Finance/README.md) | {DOMAINS[9]['summary']} | {domain_counts['Finance']} |
+| 🔬 **Physics & Natural Sciences** | [Physics/README.md](Physics/README.md) | {DOMAINS[10]['summary']} | {domain_counts['Physics']} |
 
 > 📖 **Prefer a single-page list for searching?**  
 > Open the **[Complete Repository Index (INDEX.md)](INDEX.md)** to browse or search (`Ctrl+F` / `Cmd+F`) all {len(inventory)} articles across all domains.
@@ -779,6 +802,7 @@ Learnings/
 ├── News/                        # Security advisories, outages & weekly updates ({domain_counts['News']} articles)
 ├── References/                  # Quick references, GoF, Passkeys ({domain_counts['References']} articles)
 ├── Finance/                     # Personal finance, tax compliance & regulatory workflows ({domain_counts['Finance']} articles)
+├── Physics/                     # Physics & natural sciences ({domain_counts['Physics']} articles)
 ├── Scripts/                     # Utility scripts & verification tools
 └── assets/                      # Shared styling & chart libraries
 ```

@@ -22,6 +22,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [📰 News & Updates](#news) (82 articles)
 - [📚 References & Guides](#references) (3 articles)
 - [💼 Finance & Tax Compliance](#finance) (2 articles)
+- [🔬 Physics & Natural Sciences](#physics) (1 articles)
 
 ---
 
@@ -617,6 +618,21 @@ A complete, fully expanded single-page index of all technical articles and resea
 
 - [BESCOM Ownership Transfer Workflow Guide 2026](Finance/BESCOM-Ownership-Transfer-Workflow-Guide-2026.md)
 - [FADS 2026 Disclosure Workflow Guide](Finance/FADS-2026-Disclosure-Workflow-Guide.md)
+
+
+[↑ Back to Quick Jump](#quick-jump) · [← Back to Root Hub](README.md)
+
+---
+
+<a id="physics"></a>
+
+## 🔬 Physics & Natural Sciences
+
+*Accessible, intuition-first guides to fundamental and modern physics—covering plasma dynamics, non-reciprocal forces, and how physics-tailored machine learning uncovers new natural laws.*
+
+[📂 Open Dedicated Domain Hub (Physics/README.md)](Physics/README.md)
+
+- [AI Discovering Dusty Plasma Physics Laws 2026](Physics/AI-Discovering-Dusty-Plasma-Physics-Laws-2026.md)
 
 
 [↑ Back to Quick Jump](#quick-jump) · [← Back to Root Hub](README.md)
