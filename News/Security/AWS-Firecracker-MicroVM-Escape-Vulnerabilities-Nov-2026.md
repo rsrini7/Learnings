@@ -262,3 +262,4 @@ Material technical claims, commit diffs, and historical milestones were checked 
 - [Ubuntu Server CVE-2026-98432 Kernel UAF and Patch Lag](Ubuntu-Server-CVE-2026-98432-Kernel-UAF-And-Patch-Lag-Nov-2026.md) — Comparing Linux kernel-level memory corruption with microVM device emulation vulnerabilities.
 - [Local AI and Agent Security Threat Model](Local-AI-And-Agent-Security-Threat-Model-Nov-2026.md) — MicroVM and container execution sandboxes for untrusted agent workflows.
 - [HTTP Egress Credential Proxies vs MCP Gateways](HTTP-Egress-Credential-Proxies-Vs-MCP-Gateways-Nov-2026.md) — Sandboxing techniques and multi-layer isolation boundaries.
+- [Apple iOS "hotd0g" Zero-Day: Unchecked Bookmark Resolution and FileProvider Sandbox Escape](Apple-iOS-Hotd0g-Sandbox-Escape-Zero-Day-Dec-2026.md) — Local iOS App Sandbox escape via XPC logic flaws and FileProvider path traversal.
