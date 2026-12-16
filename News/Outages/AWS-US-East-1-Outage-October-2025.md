@@ -307,3 +307,4 @@ The following diagram illustrates the original incident timeline, affected cloud
 - [Supabase Outage Feb 2026](Supabase-Outage-Feb-2026.md) — Demonstrates how a single regional AWS VPC control-plane kill-switch isolated production databases.
 - [AWS-vs-Hetzner-Compute-Economics-And-Architecture-2026](../../Engineering/Cloud/AWS-vs-Hetzner-Compute-Economics-And-Architecture-2026.md) — Examines cloud blast radius dynamics, managed dependency coupling, and multi-region cost trade-offs.
 - [Scaling-Cpp-Services-To-1-Million-RPS-2026](../../Engineering/Architecture/Scaling-Cpp-Services-To-1-Million-RPS-2026.md) — Explores zero-copy networking and asynchronous backpressure to avoid thundering herd queue exhaustion.
+- [Microsoft-Azure-Storage-And-M365-DNS-Outages-Dec-2026](Microsoft-Azure-Storage-And-M365-DNS-Outages-Dec-2026.md) — December 2026 back-to-back Azure Storage host-agent (`YG6T-SK8`) and West Europe Azure DNS (`MO1591835`) outages.

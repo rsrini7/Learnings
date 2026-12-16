@@ -649,6 +649,7 @@ Nov 12, 01:20 UTC     Nov 12, 16:20 UTC     Nov 12, 17:15 UTC     Nov 13, 04:00 
 ---
 
 **Related:**
+- [Microsoft-Azure-Storage-And-M365-DNS-Outages-Dec-2026.md](Microsoft-Azure-Storage-And-M365-DNS-Outages-Dec-2026.md) — Back-to-back December 2026 Azure Storage (`YG6T-SK8`) and M365 West Europe DNS (`MO1591835`) outages one month later.
 - [FAA-FTI-Router-Telecommunications-Ground-Stop-Nov-2026.md](FAA-FTI-Router-Telecommunications-Ground-Stop-Nov-2026.md) — Nationwide FAA ground stop following network flooding the day after the M365 cascade.
 - [AWS-IAM-Identity-Center-Console-Outage-Nov-2026.md](AWS-IAM-Identity-Center-Console-Outage-Nov-2026.md) — Single availability zone network fault locking out cloud administrators on Nov 15, 2026.
 - [Cloudflare Global Outage ClickHouse Config Nov 2025](Cloudflare-Global-Outage-ClickHouse-Config-Nov-2025.md) — Case study of homogeneous fleet crash loops caused by un-canaried configuration propagation.

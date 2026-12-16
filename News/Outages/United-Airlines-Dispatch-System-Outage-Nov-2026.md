@@ -146,3 +146,4 @@ In standard enterprise software, a server timeout might result in a temporary us
 - [Chase-Zelle-Transaction-Processing-Outage-Nov-2026.md](Chase-Zelle-Transaction-Processing-Outage-Nov-2026.md) — Parallel on-premise software defect paralyzing banking transfers on the same day.
 - [AWS-IAM-Identity-Center-Console-Outage-Nov-2026.md](AWS-IAM-Identity-Center-Console-Outage-Nov-2026.md) — Single availability zone network failure locking out cloud administrators.
 - [Microsoft-365-Outlook-Cascading-Outage-Nov-2026.md](Microsoft-365-Outlook-Cascading-Outage-Nov-2026.md) — High-core lock contention and gateway collapse in M365.
+- [Microsoft-Azure-Storage-And-M365-DNS-Outages-Dec-2026.md](Microsoft-Azure-Storage-And-M365-DNS-Outages-Dec-2026.md) — December 2026 Azure Storage (`YG6T-SK8`) outage causing 287 IndiGo flight cancellations and M365 DNS disruption.
