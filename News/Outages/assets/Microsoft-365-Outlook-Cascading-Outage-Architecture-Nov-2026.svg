@@ -78,7 +78,7 @@
 
     <!-- Sub-card 2A: Teams Failover -->
     <rect x="15" y="54" width="320" height="110" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
-    <text x="25" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#38bdf8">01:20 UTC: Teams Failover (15h Prior)</text>
+    <text x="25" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#38bdf8">01:07 UTC: Teams Failover (~15h Prior)</text>
     <text x="25" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">Microsoft Teams traffic shifted away from its</text>
     <text x="25" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">secondary gateway onto the primary gateway pool.</text>
     <text x="25" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#fca5a5">Cross-tenant blast radius: Exchange and Teams</text>
@@ -87,7 +87,7 @@
 
     <!-- Sub-card 2B: 14% Capacity Loss -->
     <rect x="15" y="174" width="320" height="120" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
-    <text x="25" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#fbbf24">03:00 UTC: 14% Capacity Offline</text>
+    <text x="25" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#fbbf24">Planned Maintenance: ~14% Offline</text>
     <text x="25" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">Routine maintenance and prior-day upgrade tasks</text>
     <text x="25" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">took ~14% of gateway nodes out of active rotation.</text>
     <text x="25" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">Surviving 86% fleet absorbed full baseline load.</text>
@@ -119,7 +119,7 @@
     <text x="25" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">Load balancers remove them from active rotation.</text>
     <text x="25" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#fca5a5">Evicted capacity shifts arriving load onto survivors.</text>
     <text x="25" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">Survivors may then exceed their capacity.</text>
-    <text x="25" y="155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#ef4444">Reportedly, more than 80% of gateway nodes were evicted.</text>
+    <text x="25" y="155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#ef4444">Over 80% of NA gateway servers went unresponsive.</text>
 
     <!-- Sub-card 3B: Thundering Herd -->
     <rect x="15" y="174" width="320" height="120" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
@@ -149,8 +149,8 @@
     <!-- Sub-card 4A: Resolution Strategy -->
     <rect x="18" y="50" width="536" height="215" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
     <text x="32" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#4ade80">Recovery &amp; Traffic-Shedding Blueprint</text>
-    <text x="32" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">1. Logic Bypass: Deployed emergency hotfix disabling July lock-contended code.</text>
-    <text x="32" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">2. Decouple Gateways: Diverted Microsoft Teams traffic back to separate tier.</text>
+    <text x="32" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">1. Revert &amp; Restart: 5-step capacity-unit drain, double-restart, and patch.</text>
+    <text x="32" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">2. Decouple Gateways: Moved Teams, SharePoint, OneDrive off affected pool.</text>
     <text x="32" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">3. Edge Ingress Shedding: Azure Front Door rate-limited incoming connections</text>
     <text x="48" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#94a3b8">at edge PoPs to allow gateway nodes to initialize connection tables safely.</text>
     <text x="32" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" fill="#cbd5e1">4. Phased Canary Ingress: Reintroduced traffic in controlled cohorts,</text>
