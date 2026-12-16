@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+  <defs>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171" />
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="760" fill="#0b0f19" />
+
+  <!-- Header -->
+  <text x="40" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">ClickFix (Fake CAPTCHA) Attack Chain &amp; Infostealer Execution</text>
+  <text x="40" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94a3b8">MITRE ATT&amp;CK T1204.004: Bypassing Browser Sandboxes via User-Assisted Clipboard Execution</text>
+
+  <!-- Stage 1: Lure & Clipboard Poisoning -->
+  <rect x="40" y="96" width="340" height="230" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+  <text x="58" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">1. Lure &amp; Clipboard Poisoning</text>
+  <text x="58" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#e2e8f0">Compromised CMS / Malvertising / SEO Poisoning</text>
+  <text x="58" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Fake Cloudflare Turnstile / "Verify Human" UI</text>
+  <text x="58" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Server-side fingerprinting filters out sandboxes</text>
+  <text x="58" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• JS calls navigator.clipboard.writeText()</text>
+  <rect x="58" y="220" width="304" height="88" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+  <text x="70" y="242" font-family="monospace" font-size="11" fill="#fbbf24">powershell -w hidden -c "iwr ...</text>
+  <text x="70" y="260" font-family="monospace" font-size="11" fill="#94a3b8">  # padded with spaces + fake Ray ID</text>
+  <text x="70" y="278" font-family="monospace" font-size="11" fill="#94a3b8">  # "Cloudflare Verification #8f3a"</text>
+  <text x="70" y="296" font-family="monospace" font-size="11" fill="#64748b">Hidden off-screen in Win+R input box</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="380" y1="211" x2="424" y2="211" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" />
+
+  <!-- Stage 2: User-Assisted Execution -->
+  <rect x="430" y="96" width="340" height="230" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5" />
+  <text x="448" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#fbbf24">2. User Execution (T1204.004)</text>
+  <text x="448" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#e2e8f0">Victim Manually Escapes Browser Sandbox</text>
+  <text x="448" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Windows: Win + R -&gt; Ctrl + V -&gt; Enter</text>
+  <text x="448" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• macOS: Terminal / applescript:// -&gt; zsh</text>
+  <text x="448" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Bypasses email gateways &amp; download scans</text>
+  <rect x="448" y="220" width="304" height="88" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+  <text x="460" y="242" font-family="monospace" font-size="11" fill="#38bdf8">explorer.exe (RunMRU Registry)</text>
+  <text x="460" y="260" font-family="monospace" font-size="11" fill="#e2e8f0">  +-- powershell.exe / mshta.exe</text>
+  <text x="460" y="278" font-family="monospace" font-size="11" fill="#94a3b8">  +-- curl / irm (fetches Stage 2)</text>
+  <text x="460" y="296" font-family="monospace" font-size="11" fill="#64748b">No malicious file ever touched disk yet</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="770" y1="211" x2="814" y2="211" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)" />
+
+  <!-- Stage 3: Staging & Evasion -->
+  <rect x="820" y="96" width="340" height="230" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5" />
+  <text x="838" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#f87171">3. Staging, Injection &amp; Persistence</text>
+  <text x="838" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#e2e8f0">Trusted Cloud Hosting &amp; Process Hollowing</text>
+  <text x="838" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Payloads pulled from OneDrive / GitHub / CDN</text>
+  <text x="838" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Hollows RegSvcs.exe or explorer.exe</text>
+  <text x="838" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• DLL Sideloading (T1574.002) via signed apps</text>
+  <rect x="838" y="220" width="304" height="88" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+  <text x="850" y="242" font-family="monospace" font-size="11" fill="#f87171">OneDrive.exe (Signed Binary)</text>
+  <text x="850" y="260" font-family="monospace" font-size="11" fill="#e2e8f0">  +-- Malicious DLL in same folder</text>
+  <text x="850" y="278" font-family="monospace" font-size="11" fill="#94a3b8">  +-- Scheduled Task / Run Key</text>
+  <text x="850" y="296" font-family="monospace" font-size="11" fill="#64748b">Executes inside trusted process context</text>
+
+  <!-- Arrow 3 -> 4 (vertical down on right, or routed cleanly) -->
+  <line x1="990" y1="326" x2="990" y2="374" stroke="#f87171" stroke-width="2" marker-end="url(#arrow-red)" />
+
+  <!-- Stage 4: Infostealer Harvesting & Exfiltration -->
+  <rect x="610" y="380" width="550" height="200" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5" />
+  <text x="628" y="408" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#f87171">4. Infostealer Harvesting &amp; ABE Bypass (Lumma / AMOS)</text>
+  <text x="628" y="432" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#e2e8f0">Bypassing Chrome App-Bound Encryption (ABE) &amp; DPAPI</text>
+  <text x="628" y="452" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Spawns headless browser with --remote-debugging-port to read cookies</text>
+  <text x="628" y="470" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Injects into browser helpers / abuses COM endpoints for ABE keys</text>
+  <text x="628" y="488" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Harvests session tokens, saved passwords, crypto wallets, SSH keys</text>
+  <rect x="628" y="504" width="514" height="58" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+  <text x="640" y="526" font-family="monospace" font-size="11" fill="#fbbf24">Exfiltration: Encrypted archive -&gt; C2 / Telegram / MaaS Panel</text>
+  <text x="640" y="546" font-family="monospace" font-size="11" fill="#94a3b8">Session cookies allow MFA bypass without knowing the user password</text>
+
+  <!-- Stage 5: Defensive Chokepoints (Bottom Left) -->
+  <rect x="40" y="380" width="540" height="200" rx="10" fill="#1e293b" stroke="#4ade80" stroke-width="1.5" />
+  <text x="58" y="408" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#4ade80">5. Defensive Chokepoints &amp; Detection Telemetry</text>
+  <text x="58" y="432" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#e2e8f0">Breaking the Chain at OS &amp; Endpoint Boundaries</text>
+  <text x="58" y="454" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Policy: Disable Win+R (NoRun GPO) for non-admin workstations</text>
+  <text x="58" y="474" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• EDR Rule: Alert on explorer.exe -&gt; powershell/mshta with hidden flags</text>
+  <text x="58" y="494" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Forensics: Audit HKCU\...\Explorer\RunMRU &amp; PS Event ID 4104</text>
+  <text x="58" y="514" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Browser: Block --remote-debugging-port anomalies &amp; untrusted domains</text>
+  <text x="58" y="534" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">• Response: Revoke active OAuth/session cookies immediately, not just passwords</text>
+
+  <!-- Bottom Legend / Key Takeaways -->
+  <rect x="40" y="608" width="1120" height="116" rx="10" fill="#111827" stroke="#334155" stroke-width="1" />
+  <text x="58" y="636" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Key Architectural Takeaway</text>
+  <text x="58" y="660" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#cbd5e1">ClickFix does not exploit a browser or Cloudflare Turnstile vulnerability. Instead, it turns the user into a human bridge across the</text>
+  <text x="58" y="680" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#cbd5e1">browser sandbox boundary—shifting execution from untrusted web JavaScript to native OS interpreters (PowerShell, mshta, zsh).</text>
+  <text x="58" y="704" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#38bdf8">Primary Chokepoints: Restrict RunMRU / Win+R  |  Monitor Explorer-&gt;Shell Trees  |  Enforce AppLocker / WDAC  |  Revoke Sessions</text>
+</svg>

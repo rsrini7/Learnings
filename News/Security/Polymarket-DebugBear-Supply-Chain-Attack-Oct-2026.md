@@ -341,3 +341,4 @@ All recorded timestamps are in **UTC**.
 - [Notepad++ Targeted Attack](Notepad++-Targeted-Attack-Nov-2026.md) — Compare how a trusted software-delivery route can be abused.
 - [OpenCode Console API-Key Breach](OpenCode-Console-API-Key-Breach-And-Distillation-Oct-2026.md) — Compare the reach of credentials and authority available inside an application.
 - [Banks and Third-Party AI Agents](Banks-Third-Party-AI-Agents-Oct-2026.md) — A related trust-boundary question when external services act inside sensitive workflows.
+- [ClickFix (Fake CAPTCHA): Clipboard-Injected Infostealers and Sandbox Bypass](ClickFix-Fake-CAPTCHA-Infostealer-Attack-Chain-Dec-2026.md) — Compare in-browser session hijacking with user-assisted sandbox escape via fake Turnstile CAPTCHAs.
