@@ -330,3 +330,4 @@ Based on user-provided context, with material claims checked against official do
 - [Agentic Memory Governance](Agentic-Memory-Governance-Policy-Engines-And-Lifecycles-Nov-2026.md) — Policies for promoting, retrieving, expiring, and protecting reusable knowledge.
 - [Agent Memory Architectures](Agent-Memory-Architectures-5-Layer-Harness-And-Judgment-Memory-Nov-2026.md) — Deeper treatment of memory layers and their distinct responsibilities.
 - [AI Agent Evaluation Architectures](AI-Agent-Evaluation-Architectures-Multi-Tier-Graders-And-Harnesses-Nov-2026.md) — Outcome verification and evaluation beyond successful dispatch.
+- [OpenAI Skydive and Open-Source Computer-Use Alternatives](OpenAI-Skydive-And-Open-Source-Computer-Use-Alternatives-Dec-2026.md) — Real-time voice-and-screen desktop agents (Freefall, Opensky, localdive, Altitude) that run locally or via BYOM.

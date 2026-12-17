@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="auto">
+  <defs>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="720" fill="#0b0f19" rx="12"/>
+
+  <!-- Header -->
+  <text x="600" y="42" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Real-Time Voice &amp; Screen Computer-Use Agent Architectures (Dec 2026)</text>
+  <text x="600" y="66" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#94a3b8">Comparing OpenAI Skydive's proprietary cloud loop with open-source hybrid and fully local alternatives</text>
+
+  <!-- Column 1: Proprietary Cloud Loop (OpenAI Skydive) -->
+  <rect x="30" y="92" width="360" height="530" rx="10" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <rect x="30" y="92" width="360" height="44" rx="10" fill="#1e293b"/>
+  <text x="210" y="119" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#38bdf8">1. Proprietary Cloud Loop (Skydive)</text>
+
+  <rect x="55" y="156" width="310" height="76" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="210" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">macOS Desktop App (ChatGPT)</text>
+  <text x="210" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">Live screen stream + voice/text input</text>
+  <text x="210" y="217" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#94a3b8">Pro / Business Premium tiers only</text>
+
+  <line x1="210" y1="232" x2="210" y2="266" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <rect x="55" y="268" width="310" height="92" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+  <text x="210" y="292" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">OpenAI Cloud Multimodal Stream</text>
+  <text x="210" y="312" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">Continuous video + audio reasoning</text>
+  <text x="210" y="329" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">Avoids slow turn-by-turn screenshot loops</text>
+  <text x="210" y="346" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#94a3b8">Closed weights &amp; usage quotas</text>
+
+  <line x1="210" y1="360" x2="210" y2="394" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <rect x="55" y="396" width="310" height="84" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+  <text x="210" y="420" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">OS Actuation &amp; Visual Overlays</text>
+  <text x="210" y="440" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">Clicks, typing, scrolling, app navigation</text>
+  <text x="210" y="457" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">On-screen circles/annotations to teach user</text>
+
+  <rect x="55" y="502" width="310" height="96" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="210" y="524" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#38bdf8">Trade-offs</text>
+  <text x="72" y="546" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">+ Tightly tuned low-latency UX</text>
+  <text x="72" y="564" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">- macOS-only at launch (EEA/UK excluded)</text>
+  <text x="72" y="582" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">- Requires Pro/Business subscription</text>
+
+  <!-- Column 2: Hybrid Open-Source (Freefall / Opensky / Altitude / Spacedive / Opendive) -->
+  <rect x="420" y="92" width="360" height="530" rx="10" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <rect x="420" y="92" width="360" height="44" rx="10" fill="#1e293b"/>
+  <text x="600" y="119" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#4ade80">2. Hybrid BYOM (Freefall / Opensky)</text>
+
+  <rect x="445" y="156" width="310" height="76" rx="8" fill="#1e293b" stroke="#4ade80" stroke-width="1.2"/>
+  <text x="600" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Cross-OS / Native Client &amp; Local STT</text>
+  <text x="600" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">Swift / Electron / Python + Accessibility API</text>
+  <text x="600" y="217" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#94a3b8">Local Whisper STT + screen capture</text>
+
+  <line x1="600" y1="232" x2="600" y2="266" stroke="#4ade80" stroke-width="2" marker-end="url(#arrow-emerald)"/>
+
+  <rect x="445" y="268" width="310" height="92" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+  <text x="600" y="292" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Fast Decider + Planner Split</text>
+  <text x="600" y="312" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">Big model plans; fast decider handles clicks</text>
+  <text x="600" y="329" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">BYO API: Gemini Live, Claude, OpenAI, Codex</text>
+  <text x="600" y="346" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#94a3b8">Or local via Ollama / LM Studio / MLX</text>
+
+  <line x1="600" y1="360" x2="600" y2="394" stroke="#4ade80" stroke-width="2" marker-end="url(#arrow-emerald)"/>
+
+  <rect x="445" y="396" width="310" height="84" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+  <text x="600" y="420" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Safety Gates &amp; MCP Integration</text>
+  <text x="600" y="440" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">Dry-run mode, double-Esc kill switch</text>
+  <text x="600" y="457" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">MCP server for Cursor / Claude Code</text>
+
+  <rect x="445" y="502" width="310" height="96" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="600" y="524" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#4ade80">Projects in This Tier</text>
+  <text x="462" y="546" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">• Freefall, OpenSkydive, Altitude (macOS)</text>
+  <text x="462" y="564" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">• Opensky &amp; Opendive (Win / Mac / Linux)</text>
+  <text x="462" y="582" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">• Spacedive (Native Swift + Gemini Live)</text>
+
+  <!-- Column 3: Fully Local Offline Pipeline (localdive) -->
+  <rect x="810" y="92" width="360" height="530" rx="10" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <rect x="810" y="92" width="360" height="44" rx="10" fill="#1e293b"/>
+  <text x="990" y="119" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#fbbf24">3. Fully Local Stack (localdive)</text>
+
+  <rect x="835" y="156" width="310" height="76" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="990" y="180" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">On-Device Audio &amp; Screen Capture</text>
+  <text x="990" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">Moonshine local speech-to-text</text>
+  <text x="990" y="217" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#94a3b8">Zero audio or screen frames leave host</text>
+
+  <line x1="990" y1="232" x2="990" y2="266" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)"/>
+
+  <rect x="835" y="268" width="310" height="92" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+  <text x="990" y="292" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Modular 4-Part Local Inference</text>
+  <text x="990" y="312" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">1. Decision model (Ollama logprobs)</text>
+  <text x="990" y="329" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">2. Deixis UI grounder (points &amp; clicks)</text>
+  <text x="990" y="346" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#94a3b8">3. Local LLM + 4. VoxCPM local TTS</text>
+
+  <line x1="990" y1="360" x2="990" y2="394" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)"/>
+
+  <rect x="835" y="396" width="310" height="84" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+  <text x="990" y="420" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Cross-OS Execution (Apache-2.0)</text>
+  <text x="990" y="440" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">macOS, Windows (Scoop), Linux (X11)</text>
+  <text x="990" y="457" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">Use all 4 modules or clicker standalone</text>
+
+  <rect x="835" y="502" width="310" height="96" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="990" y="524" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#fbbf24">Trade-offs</text>
+  <text x="852" y="546" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">+ Complete data privacy &amp; $0 API cost</text>
+  <text x="852" y="564" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">- Higher local RAM/GPU requirements</text>
+  <text x="852" y="582" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#cbd5e1">- Linux Wayland capture/input limits</text>
+
+  <!-- Footer Banner -->
+  <rect x="30" y="640" width="1140" height="54" rx="8" fill="#111827" stroke="#334155" stroke-width="1"/>
+  <text x="600" y="663" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#f8fafc">Infrastructure &amp; Sandbox Layer: trycua/cua (Lume macOS/Linux VMs) · UI-TARS · Agent S · Browser-Use</text>
+  <text x="600" y="681" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#94a3b8">Isolate untrusted GUI agent execution from host filesystems using ephemeral VMs, dry-run previews, and confirmation gates.</text>
+</svg>

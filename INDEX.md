@@ -12,7 +12,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 
 ## 📑 Quick Jump by Domain
 
-- [🧠 AI & Machine Learning](#ai-ml) (131 articles)
+- [🧠 AI & Machine Learning](#ai-ml) (132 articles)
 - [☁️ Software Engineering](#engineering) (26 articles)
 - [⛓️ Blockchain & DLT](#blockchain) (17 articles)
 - [⚛️ Quantum Computing](#quantumcomputing) (6 articles)
@@ -85,6 +85,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [Enterprise Ontology For AI Agents And NVIDIA Auto Ontology Nov 2026](AI-ML/Agents/frameworks/Enterprise-Ontology-For-AI-Agents-And-NVIDIA-Auto-Ontology-Nov-2026.md)
 - [How Ralph Works with Amp](AI-ML/Agents/frameworks/How-Ralph-Works-with-Amp.md)
 - [InternetOfAgents](AI-ML/Agents/frameworks/InternetOfAgents.md)
+- [OpenAI Skydive And Open Source Computer Use Alternatives Dec 2026](AI-ML/Agents/frameworks/OpenAI-Skydive-And-Open-Source-Computer-Use-Alternatives-Dec-2026.md)
 - [Ralph Wiggum Loops And Ralph Mode 2026](AI-ML/Agents/frameworks/Ralph-Wiggum-Loops-And-Ralph-Mode-2026.md)
 - [Super Agent Vs Personal Agent Architecture Nov 2026](AI-ML/Agents/frameworks/Super-Agent-Vs-Personal-Agent-Architecture-Nov-2026.md)
 

@@ -65,6 +65,7 @@ In-depth research, architectural breakdowns, and hands-on implementations across
 - [Enterprise Ontology For AI Agents And NVIDIA Auto Ontology Nov 2026](Agents/frameworks/Enterprise-Ontology-For-AI-Agents-And-NVIDIA-Auto-Ontology-Nov-2026.md)
 - [How Ralph Works with Amp](Agents/frameworks/How-Ralph-Works-with-Amp.md)
 - [InternetOfAgents](Agents/frameworks/InternetOfAgents.md)
+- [OpenAI Skydive And Open Source Computer Use Alternatives Dec 2026](Agents/frameworks/OpenAI-Skydive-And-Open-Source-Computer-Use-Alternatives-Dec-2026.md)
 - [Ralph Wiggum Loops And Ralph Mode 2026](Agents/frameworks/Ralph-Wiggum-Loops-And-Ralph-Mode-2026.md)
 - [Super Agent Vs Personal Agent Architecture Nov 2026](Agents/frameworks/Super-Agent-Vs-Personal-Agent-Architecture-Nov-2026.md)
 

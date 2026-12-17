@@ -437,3 +437,4 @@ The original reference deployment visual is preserved below to illustrate the ba
 - [OpenClaw-Enterprise-Usecases-And-Workflows-2026.md](OpenClaw-Enterprise-Usecases-And-Workflows-2026.md) — Enterprise CRM, briefing, and multi-agent workflows to run safely on this hardened VPS architecture.
 - [OpenClaw-Autonomous-System-Whitepaper-2026.md](OpenClaw-Autonomous-System-Whitepaper-2026.md) — Architectural whitepaper detailing why autonomous agents must be managed as privileged enterprise infrastructure.
 - [ClawWork-Agent-Architecture-And-Economic-Survival-2026.md](ClawWork-Agent-Architecture-And-Economic-Survival-2026.md) — Multi-agent economic survival framework and execution boundary sandboxing.
+- [OpenAI-Skydive-And-Open-Source-Computer-Use-Alternatives-Dec-2026.md](../frameworks/OpenAI-Skydive-And-Open-Source-Computer-Use-Alternatives-Dec-2026.md) — Real-time voice-and-screen computer-use agents and VM isolation patterns (Cua / Lume, Freefall, localdive).
