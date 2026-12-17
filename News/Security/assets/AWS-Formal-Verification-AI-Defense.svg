@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="100%" height="auto" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1100" height="640" fill="#0b0f19" rx="12"/>
+
+  <!-- Header -->
+  <text x="40" y="42" fill="#f8fafc" font-size="22" font-weight="700">Formal Verification vs. AI-Assisted Exploitation (2026)</text>
+  <text x="40" y="66" fill="#94a3b8" font-size="13">Shifting from point-in-time fuzzing and manual audits to machine-checked mathematical invariants</text>
+
+  <!-- Left Panel: AI-Accelerated Offense -->
+  <rect x="40" y="92" width="310" height="330" rx="10" fill="#111827" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="60" y="122" fill="#fb7185" font-size="15" font-weight="700">1. AI-Accelerated Offense</text>
+  <text x="60" y="142" fill="#94a3b8" font-size="12">Static code faces rising model capability</text>
+
+  <rect x="60" y="160" width="270" height="72" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="74" y="182" fill="#f8fafc" font-size="12" font-weight="600">Continuous Re-Auditing Risk</text>
+  <text x="74" y="200" fill="#cbd5e1" font-size="11">Code passing audit in Aug failed against</text>
+  <text x="74" y="216" fill="#cbd5e1" font-size="11">newer security models in Dec (NemesIIS).</text>
+
+  <rect x="60" y="246" width="270" height="72" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="74" y="268" fill="#f8fafc" font-size="12" font-weight="600">Compressed Patch Windows</text>
+  <text x="74" y="286" fill="#cbd5e1" font-size="11">81 U.S. gov servers hit within ~24h of</text>
+  <text x="74" y="302" fill="#cbd5e1" font-size="11">Dec 8 patch via automated AI tooling.</text>
+
+  <rect x="60" y="332" width="270" height="72" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="74" y="354" fill="#f8fafc" font-size="12" font-weight="600">Testing Blind Spots</text>
+  <text x="74" y="372" fill="#cbd5e1" font-size="11">Unit tests &amp; fuzzers sample finite paths;</text>
+  <text x="74" y="388" fill="#cbd5e1" font-size="11">rare edge cases survive trillions of runs.</text>
+
+  <!-- Center Panel: AWS IAM Formal Verification Pipeline -->
+  <rect x="390" y="92" width="330" height="330" rx="10" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="410" y="122" fill="#38bdf8" font-size="15" font-weight="700">2. AWS IAM Verification Pipeline</text>
+  <text x="410" y="142" fill="#94a3b8" font-size="12">1B–1.2B authorization decisions / sec</text>
+
+  <rect x="410" y="160" width="290" height="68" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="424" y="182" fill="#f8fafc" font-size="12" font-weight="600">Formal Spec &amp; Rust Rewrite</text>
+  <text x="424" y="200" fill="#cbd5e1" font-size="11">Migrated Java logic to Rust + Dafny / Verus</text>
+  <text x="424" y="216" fill="#cbd5e1" font-size="11">with explicit-deny precedence invariants.</text>
+
+  <rect x="410" y="244" width="290" height="72" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.6"/>
+  <text x="424" y="266" fill="#38bdf8" font-size="12" font-weight="600">Deductive Proof Kernel</text>
+  <text x="424" y="284" fill="#cbd5e1" font-size="11">Proves no combination of allow policies</text>
+  <text x="424" y="300" fill="#cbd5e1" font-size="11">can override an explicit deny for any input.</text>
+
+  <rect x="410" y="332" width="290" height="72" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="424" y="354" fill="#4ade80" font-size="12" font-weight="600">Shadow Differential Replay</text>
+  <text x="424" y="372" fill="#cbd5e1" font-size="11">Old vs. new engines replayed on trillions</text>
+  <text x="424" y="388" fill="#cbd5e1" font-size="11">of live requests with zero discrepancies.</text>
+
+  <!-- Right Panel: Broader Verification Ecosystem -->
+  <rect x="760" y="92" width="300" height="330" rx="10" fill="#111827" stroke="#4ade80" stroke-width="1.5"/>
+  <text x="780" y="122" fill="#4ade80" font-size="15" font-weight="700">3. AI-Assisted Proof Ecosystem</text>
+  <text x="780" y="142" fill="#94a3b8" font-size="12">AI writes proofs; kernels enforce truth</text>
+
+  <rect x="780" y="160" width="260" height="72" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="794" y="182" fill="#f8fafc" font-size="12" font-weight="600">Microsoft SymCrypt + Lean</text>
+  <text x="794" y="200" fill="#cbd5e1" font-size="11">Aeneas extracts Rust (SHA-3, ML-KEM) to</text>
+  <text x="794" y="216" fill="#cbd5e1" font-size="11">Lean; AI agents draft &amp; repair proofs.</text>
+
+  <rect x="780" y="246" width="260" height="72" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="794" y="268" fill="#f8fafc" font-size="12" font-weight="600">Anthropic &amp; Theorem (Rocq)</text>
+  <text x="794" y="286" fill="#cbd5e1" font-size="11">239 OSS-Fuzz targets across 123 C libs</text>
+  <text x="794" y="302" fill="#cbd5e1" font-size="11">proven crash-free (&lt;64 MB, RISC-V).</text>
+
+  <rect x="780" y="332" width="260" height="72" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="794" y="354" fill="#fbbf24" font-size="12" font-weight="600">Agentic SOC Defense</text>
+  <text x="794" y="372" fill="#cbd5e1" font-size="11">CommBank 5-agent shield cut threat-intel</text>
+  <text x="794" y="388" fill="#cbd5e1" font-size="11">triage from 4 hours to 5 minutes.</text>
+
+  <!-- Connecting Arrows between Panels -->
+  <line x1="350" y1="257" x2="386" y2="257" stroke="#fb7185" stroke-width="2" marker-end="url(#arrow-rose)"/>
+  <line x1="720" y1="257" x2="756" y2="257" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <!-- Bottom Panel: Trusted Computing Base & Boundaries -->
+  <rect x="40" y="452" width="1020" height="156" rx="10" fill="#111827" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="60" y="482" fill="#fbbf24" font-size="15" font-weight="700">4. Scope Boundaries: What Formal Verification Guarantees (and What It Does Not)</text>
+
+  <rect x="60" y="500" width="310" height="90" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="74" y="522" fill="#4ade80" font-size="12" font-weight="600">Guaranteed Within Model</text>
+  <text x="74" y="540" fill="#cbd5e1" font-size="11">All inputs in the modeled domain obey the</text>
+  <text x="74" y="556" fill="#cbd5e1" font-size="11">proven invariant (e.g., explicit deny wins,</text>
+  <text x="74" y="572" fill="#cbd5e1" font-size="11">no memory corruption under 64 MB).</text>
+
+  <rect x="395" y="500" width="310" height="90" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="409" y="522" fill="#fbbf24" font-size="12" font-weight="600">Trusted Computing Base (TCB)</text>
+  <text x="409" y="540" fill="#cbd5e1" font-size="11">Proofs still trust the spec accuracy, the</text>
+  <text x="409" y="556" fill="#cbd5e1" font-size="11">proof-checker kernel (Lean/Rocq/Verus),</text>
+  <text x="409" y="572" fill="#cbd5e1" font-size="11">compiler, and underlying ISA/OS semantics.</text>
+
+  <rect x="730" y="500" width="310" height="90" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="744" y="522" fill="#fb7185" font-size="12" font-weight="600">Unmodeled Attack Surfaces</text>
+  <text x="744" y="540" fill="#cbd5e1" font-size="11">Misconfigured customer IAM policies,</text>
+  <text x="744" y="556" fill="#cbd5e1" font-size="11">x86/ARM build differences vs. RISC-V,</text>
+  <text x="744" y="572" fill="#cbd5e1" font-size="11">and side channels remain outside scope.</text>
+</svg>

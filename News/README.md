@@ -17,6 +17,8 @@ Exhaustive root-cause security advisories, major cloud outage postmortems, and t
 ## 🛡️ Security & Vulnerabilities
 - [AI Key Theft Railway Zeabur Oct 2026](Security/AI-Key-Theft-Railway-Zeabur-Oct-2026.md)
 - [AWS Firecracker MicroVM Escape Vulnerabilities Nov 2026](Security/AWS-Firecracker-MicroVM-Escape-Vulnerabilities-Nov-2026.md)
+- [AWS Formal Verification And AI Cyber Defense Dec 2026](Security/AWS-Formal-Verification-And-AI-Cyber-Defense-Dec-2026.md)
+- [Amazon Account Takeover And Locker Theft Rings Dec 2026](Security/Amazon-Account-Takeover-And-Locker-Theft-Rings-Dec-2026.md)
 - [Anthropic Lattice Cryptography And RSA Rumor Dec 2026](Security/Anthropic-Lattice-Cryptography-And-RSA-Rumor-Dec-2026.md)
 - [Apple iOS Hotd0g Sandbox Escape Zero Day Dec 2026](Security/Apple-iOS-Hotd0g-Sandbox-Escape-Zero-Day-Dec-2026.md)
 - [Autonomous Agentic Cyberattacks GTIG Exploit Agent Nov 2026](Security/Autonomous-Agentic-Cyberattacks-GTIG-Exploit-Agent-Nov-2026.md)

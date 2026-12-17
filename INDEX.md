@@ -19,7 +19,7 @@ A complete, fully expanded single-page index of all technical articles and resea
 - [📄 Research Papers](#papers) (19 articles)
 - [🛠️ Development Setup](#devsetup) (8 articles)
 - [✍️ Content Creation](#content) (43 articles)
-- [📰 News & Updates](#news) (85 articles)
+- [📰 News & Updates](#news) (87 articles)
 - [📚 References & Guides](#references) (3 articles)
 - [💼 Finance & Tax Compliance](#finance) (2 articles)
 - [🔬 Physics & Natural Sciences](#physics) (1 articles)
@@ -502,6 +502,8 @@ A complete, fully expanded single-page index of all technical articles and resea
 ### 🛡️ Security & Vulnerabilities
 - [AI Key Theft Railway Zeabur Oct 2026](News/Security/AI-Key-Theft-Railway-Zeabur-Oct-2026.md)
 - [AWS Firecracker MicroVM Escape Vulnerabilities Nov 2026](News/Security/AWS-Firecracker-MicroVM-Escape-Vulnerabilities-Nov-2026.md)
+- [AWS Formal Verification And AI Cyber Defense Dec 2026](News/Security/AWS-Formal-Verification-And-AI-Cyber-Defense-Dec-2026.md)
+- [Amazon Account Takeover And Locker Theft Rings Dec 2026](News/Security/Amazon-Account-Takeover-And-Locker-Theft-Rings-Dec-2026.md)
 - [Anthropic Lattice Cryptography And RSA Rumor Dec 2026](News/Security/Anthropic-Lattice-Cryptography-And-RSA-Rumor-Dec-2026.md)
 - [Apple iOS Hotd0g Sandbox Escape Zero Day Dec 2026](News/Security/Apple-iOS-Hotd0g-Sandbox-Escape-Zero-Day-Dec-2026.md)
 - [Autonomous Agentic Cyberattacks GTIG Exploit Agent Nov 2026](News/Security/Autonomous-Agentic-Cyberattacks-GTIG-Exploit-Agent-Nov-2026.md)

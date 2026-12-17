@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" width="100%" height="auto" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1100" height="620" fill="#0b0f19" rx="12"/>
+
+  <!-- Header -->
+  <text x="40" y="42" fill="#f8fafc" font-size="22" font-weight="700">Amazon Account Takeover (ATO) &amp; Locker Theft Ring Pipeline</text>
+  <text x="40" y="66" fill="#94a3b8" font-size="13">How credential stuffing, phishing, and session persistence feed physical pickup-locker laundering</text>
+
+  <!-- Stage 1: Initial Access -->
+  <rect x="40" y="92" width="235" height="270" rx="10" fill="#111827" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="58" y="120" fill="#fb7185" font-size="14" font-weight="700">1. Initial Access</text>
+
+  <rect x="58" y="138" width="199" height="62" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="70" y="159" fill="#f8fafc" font-size="12" font-weight="600">Credential Stuffing</text>
+  <text x="70" y="176" fill="#cbd5e1" font-size="11">Automated replay of leaked</text>
+  <text x="70" y="191" fill="#cbd5e1" font-size="11">passwords from past breaches.</text>
+
+  <rect x="58" y="212" width="199" height="62" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="70" y="233" fill="#f8fafc" font-size="12" font-weight="600">Prime Renewal Phishing</text>
+  <text x="70" y="250" fill="#cbd5e1" font-size="11">Fake price-hike alerts (2025)</text>
+  <text x="70" y="265" fill="#cbd5e1" font-size="11">harvesting login + OTPs.</text>
+
+  <rect x="58" y="286" width="199" height="60" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="70" y="307" fill="#f8fafc" font-size="12" font-weight="600">Infostealer Logs</text>
+  <text x="70" y="324" fill="#cbd5e1" font-size="11">Exfiltrated session cookies</text>
+  <text x="70" y="339" fill="#cbd5e1" font-size="11">bypassing login prompts.</text>
+
+  <!-- Stage 2: Persistence & Lockout -->
+  <rect x="305" y="92" width="235" height="270" rx="10" fill="#111827" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="323" y="120" fill="#fbbf24" font-size="14" font-weight="700">2. Persistence &amp; Lockout</text>
+
+  <rect x="323" y="138" width="199" height="62" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="335" y="159" fill="#f8fafc" font-size="12" font-weight="600">Trusted-Device Bypass</text>
+  <text x="335" y="176" fill="#cbd5e1" font-size="11">Long-lived session tokens</text>
+  <text x="335" y="191" fill="#cbd5e1" font-size="11">survive password changes.</text>
+
+  <rect x="323" y="212" width="199" height="62" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="335" y="233" fill="#f8fafc" font-size="12" font-weight="600">Email &amp; MFA Swap</text>
+  <text x="335" y="250" fill="#cbd5e1" font-size="11">Attackers alter account email</text>
+  <text x="335" y="265" fill="#cbd5e1" font-size="11">to lock out the real owner.</text>
+
+  <rect x="323" y="286" width="199" height="60" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="335" y="307" fill="#f8fafc" font-size="12" font-weight="600">Alert Suppression</text>
+  <text x="335" y="324" fill="#cbd5e1" font-size="11">Order emails routed or</text>
+  <text x="335" y="339" fill="#cbd5e1" font-size="11">archived to delay detection.</text>
+
+  <!-- Stage 3: Stored-Card Fraud -->
+  <rect x="570" y="92" width="235" height="270" rx="10" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="588" y="120" fill="#38bdf8" font-size="14" font-weight="700">3. High-Value Ordering</text>
+
+  <rect x="588" y="138" width="199" height="62" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="600" y="159" fill="#f8fafc" font-size="12" font-weight="600">Stored Payment Abuse</text>
+  <text x="600" y="176" fill="#cbd5e1" font-size="11">Saved cards &amp; gift balances</text>
+  <text x="600" y="191" fill="#cbd5e1" font-size="11">require no CVV re-entry.</text>
+
+  <rect x="588" y="212" width="199" height="62" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="600" y="233" fill="#f8fafc" font-size="12" font-weight="600">Liquid Electronics</text>
+  <text x="600" y="250" fill="#cbd5e1" font-size="11">AirPods Pro, Apple Pencil,</text>
+  <text x="600" y="265" fill="#cbd5e1" font-size="11">Starlink kits, &amp; gift cards.</text>
+
+  <rect x="588" y="286" width="199" height="60" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="600" y="307" fill="#f8fafc" font-size="12" font-weight="600">Locker Routing</text>
+  <text x="600" y="324" fill="#cbd5e1" font-size="11">Shipped to Whole Foods</text>
+  <text x="600" y="339" fill="#cbd5e1" font-size="11">lockers to avoid home trace.</text>
+
+  <!-- Stage 4: Physical Laundering -->
+  <rect x="835" y="92" width="225" height="270" rx="10" fill="#111827" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="853" y="120" fill="#c084fc" font-size="14" font-weight="700">4. Physical Laundering</text>
+
+  <rect x="853" y="138" width="189" height="62" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="865" y="159" fill="#f8fafc" font-size="12" font-weight="600">Recruited Couriers</text>
+  <text x="865" y="176" fill="#cbd5e1" font-size="11">Runners paid ~$2/package</text>
+  <text x="865" y="191" fill="#cbd5e1" font-size="11">collect bulk locker drops.</text>
+
+  <rect x="853" y="212" width="189" height="62" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="865" y="233" fill="#f8fafc" font-size="12" font-weight="600">Warehouse Staging</text>
+  <text x="865" y="250" fill="#cbd5e1" font-size="11">Consolidated in Newark, DE</text>
+  <text x="865" y="265" fill="#cbd5e1" font-size="11">($1M+ in Dec 2026 bust).</text>
+
+  <rect x="853" y="286" width="189" height="60" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="865" y="307" fill="#f8fafc" font-size="12" font-weight="600">Cross-Border Resale</text>
+  <text x="865" y="324" fill="#cbd5e1" font-size="11">Relabeled &amp; shipped to</text>
+  <text x="865" y="339" fill="#cbd5e1" font-size="11">overseas grey markets.</text>
+
+  <!-- Stage Arrows -->
+  <line x1="275" y1="227" x2="301" y2="227" stroke="#fb7185" stroke-width="2" marker-end="url(#arrow-rose)"/>
+  <line x1="540" y1="227" x2="566" y2="227" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)"/>
+  <line x1="805" y1="227" x2="831" y2="227" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)"/>
+
+  <!-- Bottom Defense Panel -->
+  <rect x="40" y="392" width="1020" height="196" rx="10" fill="#111827" stroke="#4ade80" stroke-width="1.5"/>
+  <text x="60" y="422" fill="#4ade80" font-size="15" font-weight="700">5. Defense-in-Depth: Breaking Every Link in the ATO Chain</text>
+
+  <rect x="60" y="440" width="230" height="130" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="74" y="464" fill="#4ade80" font-size="12" font-weight="600">Passkeys (FIDO2/WebAuthn)</text>
+  <text x="74" y="484" fill="#cbd5e1" font-size="11">Origin-bound cryptography</text>
+  <text x="74" y="500" fill="#cbd5e1" font-size="11">blocks lookalike phishing</text>
+  <text x="74" y="516" fill="#cbd5e1" font-size="11">portals and credential</text>
+  <text x="74" y="532" fill="#cbd5e1" font-size="11">stuffing simultaneously.</text>
+
+  <rect x="310" y="440" width="230" height="130" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="324" y="464" fill="#4ade80" font-size="12" font-weight="600">TOTP App (Not SMS)</text>
+  <text x="324" y="484" fill="#cbd5e1" font-size="11">Use an authenticator app</text>
+  <text x="324" y="500" fill="#cbd5e1" font-size="11">instead of SMS OTPs to</text>
+  <text x="324" y="516" fill="#cbd5e1" font-size="11">resist SIM-swap attacks;</text>
+  <text x="324" y="532" fill="#cbd5e1" font-size="11">never check "Skip OTP".</text>
+
+  <rect x="560" y="440" width="230" height="130" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="574" y="464" fill="#4ade80" font-size="12" font-weight="600">Session &amp; App Hygiene</text>
+  <text x="574" y="484" fill="#cbd5e1" font-size="11">After any compromise,</text>
+  <text x="574" y="500" fill="#cbd5e1" font-size="11">explicitly revoke trusted</text>
+  <text x="574" y="516" fill="#cbd5e1" font-size="11">devices, active sessions,</text>
+  <text x="574" y="532" fill="#cbd5e1" font-size="11">and third-party OAuth apps.</text>
+
+  <rect x="810" y="440" width="230" height="130" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="824" y="464" fill="#4ade80" font-size="12" font-weight="600">Message Center Verification</text>
+  <text x="824" y="484" fill="#cbd5e1" font-size="11">Ignore email/SMS links.</text>
+  <text x="824" y="500" fill="#cbd5e1" font-size="11">Verify billing or Prime</text>
+  <text x="824" y="516" fill="#cbd5e1" font-size="11">notices inside the official</text>
+  <text x="824" y="532" fill="#cbd5e1" font-size="11">app's Message Center.</text>
+</svg>
