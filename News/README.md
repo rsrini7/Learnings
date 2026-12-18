@@ -45,6 +45,7 @@ Exhaustive root-cause security advisories, major cloud outage postmortems, and t
 - [NemesIIS ASPNET Compilation RCE CVE 2026 142748 Dec 2026](Security/NemesIIS-ASPNET-Compilation-RCE-CVE-2026-142748-Dec-2026.md)
 - [NodeJS Async Hooks Stack Exhaustion DoS CVE 2025 59466 2026](Security/NodeJS-Async-Hooks-Stack-Exhaustion-DoS-CVE-2025-59466-2026.md)
 - [NodeJS Brotli Node2Shell RCE Oct 2026](Security/NodeJS-Brotli-Node2Shell-RCE-Oct-2026.md)
+- [NodeJS V8 JSON Parse UAF CVE 2026 143945 Dec 2026](Security/NodeJS-V8-JSON-Parse-UAF-CVE-2026-143945-Dec-2026.md)
 - [Notepad++ Targeted Attack Nov 2026](Security/Notepad%2B%2B-Targeted-Attack-Nov-2026.md)
 - [OpenAI 948 Linux Kernel LPEs Autonomous Exploits Nov 2026](Security/OpenAI-948-Linux-Kernel-LPEs-Autonomous-Exploits-Nov-2026.md)
 - [OpenCode Console API Key Breach And Distillation Oct 2026](Security/OpenCode-Console-API-Key-Breach-And-Distillation-Oct-2026.md)

@@ -331,3 +331,4 @@ All recorded timestamps are in **October 2026**.
 - [GitLab CVE-2026-110264](GitLab-Regex-Compiler-RCE-Oct-2026.md) — Same-week unauthenticated RCE in developer infrastructure rather than the application runtime.
 - [LiteLLM 1.107.0 Supply-Chain Compromise](LiteLLM-1.107.0-Supply-Chain-Compromise-Oct-2026.md) — Shows the other direction: a package release, not a runtime binary, as the compromised artifact.
 - [Node.js Async Hooks DoS (CVE-2025-59466)](NodeJS-Async-Hooks-Stack-Exhaustion-DoS-CVE-2025-59466-2026.md) — Earlier Node.js failure mode where request handling becomes a process-level problem.
+- [Node.js 26 V8 JSON.parse() UAF (CVE-2026-143945)](NodeJS-V8-JSON-Parse-UAF-CVE-2026-143945-Dec-2026.md) — Subsequent Node.js 26 bundled-V8 memory corruption vulnerability also invisible to `npm audit`.
