@@ -19,38 +19,38 @@
 
   <!-- Header -->
   <text x="580" y="36" text-anchor="middle" fill="#f8fafc" font-size="20" font-weight="700">Microsoft Back-to-Back Cloud Outages (Dec 13–14, 2026)</text>
-  <text x="580" y="58" text-anchor="middle" fill="#94a3b8" font-size="12">Two Distinct Failure Planes Within 48 Hours: Host Storage Agent (YG6T-SK8) vs. Regional DNS/Edge (MO1591835)</text>
+  <text x="580" y="58" text-anchor="middle" fill="#94a3b8" font-size="12">Two Distinct Failure Planes Within 48 Hours: Security-Scan Host Agent (YG6T-SK8) vs. Regional DNS/Edge (MO1591835)</text>
 
   <!-- LEFT PANEL: INCIDENT 1 -->
   <rect x="30" y="78" width="530" height="468" rx="12" fill="#111827" stroke="#334155" stroke-width="1.5"/>
   <rect x="30" y="78" width="530" height="48" rx="12" fill="#1e293b"/>
   <rect x="30" y="114" width="530" height="12" fill="#1e293b"/>
   <text x="48" y="99" fill="#f87171" font-size="14" font-weight="700">Incident 1 (YG6T-SK8): Azure Storage Multi-Region</text>
-  <text x="48" y="116" fill="#94a3b8" font-size="11">Window: Dec 13 17:20 – Dec 14 04:30 UTC (~11 hours)</text>
+  <text x="48" y="116" fill="#94a3b8" font-size="11">Dec 13 17:20 – Dec 14 11:55 UTC (18h 35m total; 99.9%+ at 04:30)</text>
 
   <!-- L1: Trigger -->
   <rect x="52" y="134" width="486" height="64" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
-  <text x="68" y="156" fill="#fbbf24" font-size="12" font-weight="700">1. Trigger: Recent Software / Config Rollout</text>
-  <text x="68" y="174" fill="#cbd5e1" font-size="11">Standard deployments hit physical storage host fleet.</text>
-  <text x="68" y="190" fill="#94a3b8" font-size="11">Pausing global rollouts stabilized new server failures.</text>
+  <text x="68" y="156" fill="#fbbf24" font-size="12" font-weight="700">1. Trigger: Internal Authorized Security Scan</text>
+  <text x="68" y="174" fill="#cbd5e1" font-size="11">Scan ended ~18:25 UTC before deploy pause (18:43 UTC).</text>
+  <text x="68" y="190" fill="#94a3b8" font-size="11">No cyberattack; deploy pause was purely precautionary.</text>
 
   <line x1="295" y1="198" x2="295" y2="218" stroke="#f87171" stroke-width="2" marker-end="url(#arrow-red)"/>
 
-  <!-- L2: RDAgent -->
+  <!-- L2: Host Agent -->
   <rect x="52" y="222" width="486" height="78" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
-  <text x="68" y="244" fill="#f87171" font-size="12" font-weight="700">2. Root Fault: RDAgent (Host Agent) Memory Corruption</text>
-  <text x="68" y="262" fill="#cbd5e1" font-size="11">Host Agent managing storage servers crashed or failed</text>
-  <text x="68" y="278" fill="#cbd5e1" font-size="11">to start; affected nodes marked unhealthy by fabric.</text>
-  <text x="68" y="294" fill="#94a3b8" font-size="11">Mitigation: Clear agent state &amp; restart (no host reboot).</text>
+  <text x="68" y="244" fill="#f87171" font-size="12" font-weight="700">2. Fault + Fail-Safe: Host Agent Defect &amp; Self-Eviction</text>
+  <text x="68" y="262" fill="#cbd5e1" font-size="11">Latent defect stopped Host Agent; safety guard took</text>
+  <text x="68" y="278" fill="#cbd5e1" font-size="11">servers offline to protect customer data durability.</text>
+  <text x="68" y="294" fill="#94a3b8" font-size="11">Fix: Clear state &amp; restart (no reboot); ETA Apr 2027.</text>
 
   <line x1="295" y1="300" x2="295" y2="320" stroke="#f87171" stroke-width="2" marker-end="url(#arrow-red)"/>
 
   <!-- L3: Downstream Cloud Cascade -->
   <rect x="52" y="324" width="486" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
-  <text x="68" y="346" fill="#38bdf8" font-size="12" font-weight="700">3. Blast Radius: 12+ Dependent Azure Services</text>
-  <text x="68" y="364" fill="#cbd5e1" font-size="11">Compute &amp; Data: VMs, VMSS, Azure SQL, Cosmos DB</text>
-  <text x="68" y="380" fill="#cbd5e1" font-size="11">Platform &amp; Security: App Service, Key Vault, Backup</text>
-  <text x="68" y="396" fill="#cbd5e1" font-size="11">Messaging &amp; Containers: Service Bus, Event Hubs, ACR</text>
+  <text x="68" y="346" fill="#38bdf8" font-size="12" font-weight="700">3. Blast Radius: 26 Azure &amp; Microsoft Services</text>
+  <text x="68" y="364" fill="#cbd5e1" font-size="11">Compute &amp; Data: VMs, VMSS, AKS, SQL, Cosmos, Fabric</text>
+  <text x="68" y="380" fill="#cbd5e1" font-size="11">Platform &amp; Sec: App Service, Key Vault, DevOps, Backup</text>
+  <text x="68" y="396" fill="#cbd5e1" font-size="11">Recovery tail: 7h 25m (04:30 to 11:55) for final &lt;0.1%.</text>
 
   <line x1="295" y1="414" x2="295" y2="434" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)"/>
 
@@ -103,6 +103,6 @@
   <!-- FOOTER: ARCHITECTURAL TAKEAWAYS -->
   <rect x="30" y="562" width="1100" height="78" rx="10" fill="#111827" stroke="#334155" stroke-width="1.5"/>
   <text x="48" y="586" fill="#4ade80" font-size="13" font-weight="700">Key Architectural Lessons Across Both Planes</text>
-  <text x="48" y="606" fill="#cbd5e1" font-size="11">• Shared Substrate Risk: Storage host agents and regional DNS sit below app-level HA; isolate control-plane rollouts with strict rings.</text>
-  <text x="48" y="624" fill="#cbd5e1" font-size="11">• Workload Resilience: Use RA-GRS read fallbacks, bounded retries with jitter, and active-active multi-region DNS/origin failover.</text>
+  <text x="48" y="606" fill="#cbd5e1" font-size="11">• Non-Deploy Changes &amp; Safety Caps: Apply SDP rings to security scans, and cap fleet-wide fail-safe evictions to contain blast radius.</text>
+  <text x="48" y="624" fill="#cbd5e1" font-size="11">• Recovery &amp; Workloads: Rehearse break-glass permissions before incidents; use RA-GRS read fallbacks and track 100% recovery (P100).</text>
 </svg>
